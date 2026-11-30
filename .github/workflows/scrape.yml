@@ -16,8 +16,9 @@ on:
         required: false
         default: "25"
   schedule:
-    - cron: "0 6,16 * * *" # Klo 08:00 ja 18:00 Suomen talviaikaa
-
+    - cron: "23 6 * * *"   # klo 08:23 Suomen talviaikaa
+    - cron: "37 16 * * *"  # klo 18:37 Suomen talviaikaa
+    
 permissions:
   contents: write
 
