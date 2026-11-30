@@ -10,7 +10,13 @@ from bs4 import BeautifulSoup
 from playwright.sync_api import sync_playwright
 
 MIN_DISCOUNT_SAVE = int(os.getenv("MIN_DISCOUNT", "50"))
+ALERT_MIN_DISCOUNT = int(os.getenv("ALERT_MIN_DISCOUNT", "75"))
 MAX_PAGES_KARKKAINEN = int(os.getenv("MAX_PAGES_KARKKAINEN", "25"))
+PAGES_URL = os.getenv("PAGES_URL", "https://avaragane.github.io/mobiili_python/")
+
+NTFY_TOPIC = os.getenv("NTFY_TOPIC", "").strip()
+DISCORD_WEBHOOK_URL = os.getenv("DISCORD_WEBHOOK_URL", "").strip()
+NOTIFIED_FILE = "notified.json"
 
 HEADERS = {
     "User-Agent": (
@@ -18,6 +24,19 @@ HEADERS = {
         "AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36"
     ),
     "Accept-Language": "fi-FI,fi;q=0.9,en;q=0.8",
+}
+
+SAASTOKUOPPA_SECTIONS = {
+    2: "autoilu-ja-koneet",
+    3: "tyokalut",
+    4: "rakentaminen-ja-remontointi",
+    5: "piha-ja-puutarha",
+    6: "koti-ja-sisustus",
+    7: "kodintekniikka",
+    8: "vapaa-aika",
+    9: "vaatteet",
+    10: "kauneus-ja-terveys",
+    11: "elintarvike",
 }
 
 WOOCOMMERCE_SHOPS = [
@@ -29,11 +48,6 @@ WOOCOMMERCE_SHOPS = [
     {
         "name": "Moposport",
         "base_url": "https://moposport.fi",
-        "outlet_fallback": None,
-    },
-    {
-        "name": "Hi5Bikes",
-        "base_url": "https://www.hi5bikes.fi",
         "outlet_fallback": None,
     },
 ]
@@ -55,6 +69,94 @@ def parse_price(text: str) -> float:
         return float(val)
     except ValueError:
         return 0.0
+
+
+def scrape_saastokuoppa() -> list[dict]:
+    items = []
+    seen = set()
+    page = 1
+
+    while page <= 20:
+        url = (
+            "https://www.saastokuoppa.fi/backend/api/v1/products"
+            f"?inStock=0&page={page}&orderBy=DISCOUNT&order=DESC"
+            "&hasCampaign=1&excludeContent=1&optimizeResponse=1&lang=fi"
+        )
+        try:
+            r = requests.get(url, headers=HEADERS, timeout=25)
+            if r.status_code != 200:
+                print(f"[Säästökuoppa] HTTP {r.status_code} sivulla {page}")
+                break
+            payload = r.json()
+            data = payload.get("data") or []
+            if not data:
+                break
+
+            reached_cutoff = False
+            for p in data:
+                price_info = p.get("price_info") or {}
+                sale = float((price_info.get("price") or {}).get("with_tax") or 0)
+                reg = float((price_info.get("normal_price") or {}).get("with_tax") or 0)
+                disc_raw = price_info.get("discount_percentage")
+
+                if disc_raw is not None:
+                    disc = round(float(disc_raw))
+                elif reg > 0 and 0 < sale < reg:
+                    disc = round((1 - sale / reg) * 100)
+                else:
+                    disc = 0
+
+                if disc < MIN_DISCOUNT_SAVE:
+                    reached_cutoff = True
+                    continue
+
+                pid = str(p.get("id") or "").strip()
+                slug = str(p.get("slug") or "").strip()
+                if not slug or not pid:
+                    continue
+
+                sec_id = p.get("main_section_id")
+                section_slug = SAASTOKUOPPA_SECTIONS.get(sec_id, "tuote")
+                link = f"https://www.saastokuoppa.fi/{section_slug}/{slug}/p/{pid}/"
+
+                if link in seen or sale <= 0:
+                    continue
+                seen.add(link)
+
+                name = (p.get("name") or "").strip()
+                model = (p.get("model") or "").strip()
+                if model and model.lower() not in name.lower():
+                    name = f"{name} {model}".strip()
+
+                imgs = p.get("images") or []
+                img_path = ""
+                if imgs:
+                    sizes = imgs[0].get("sizes") or {}
+                    img_path = sizes.get("medium") or sizes.get("small") or sizes.get("large") or ""
+                img = urljoin("https://www.saastokuoppa.fi", img_path) if img_path else ""
+
+                items.append({
+                    "shop": "Säästökuoppa",
+                    "name": name[:140],
+                    "disc": disc,
+                    "sale": round(sale, 2),
+                    "reg": round(reg, 2),
+                    "inStock": bool(p.get("available_online")),
+                    "link": link,
+                    "img": img,
+                })
+
+            last_page = int(payload.get("last_page") or page)
+            if reached_cutoff or page >= last_page:
+                break
+            page += 1
+            time.sleep(0.25)
+        except Exception as e:
+            print(f"[Säästökuoppa] Virhe sivulla {page}: {e}")
+            break
+
+    print(f"[Säästökuoppa] API valmis: {len(items)} tuotetta")
+    return items
 
 
 def scrape_woocommerce_shop(cfg: dict) -> list[dict]:
@@ -209,7 +311,6 @@ def parse_extracted_items(extracted: list[dict], shop_name: str, base_domain: st
             continue
 
         text = raw["text"].replace("\xa0", " ")
-
         price_matches = re.findall(r"(\d[\d\s]*[.,]\d{2})\s*€|(\d[\d\s]*)\s*(?:€|,-)", text)
         prices = []
         for m1, m2 in price_matches:
@@ -340,9 +441,132 @@ def scrape_playwright_shops() -> dict[str, list[dict]]:
     return results_by_shop
 
 
+def send_ntfy(title: str, lines: list[str], click_url: str):
+    if not NTFY_TOPIC:
+        return
+    body = "\n".join(lines)
+    safe_title = title.encode("ascii", "ignore").decode("ascii").strip() or "Ale-tutka"
+    try:
+        r = requests.post(
+            f"https://ntfy.sh/{NTFY_TOPIC}",
+            data=body.encode("utf-8"),
+            headers={
+                "Title": safe_title,
+                "Priority": "default",
+                "Click": click_url,
+            },
+            timeout=15,
+        )
+        print(f"[ntfy] Lähetetty (HTTP {r.status_code})")
+    except Exception as e:
+        print(f"[ntfy] Virhe: {e}")
+
+
+def send_discord(header_text: str, deals: list[dict]):
+    if not DISCORD_WEBHOOK_URL:
+        return
+    shown = deals[:20]
+    for i in range(0, len(shown), 10):
+        chunk = shown[i:i + 10]
+        embeds = []
+        for item in chunk:
+            embed = {
+                "title": f"-{item['disc']}% | {item['name'][:200]}",
+                "url": item["link"],
+                "description": (
+                    f"**{item['sale']:.2f} €** ~~{item['reg']:.2f} €~~ • **{item['shop']}**"
+                ),
+                "color": 0xEF4444,
+            }
+            if item.get("img"):
+                embed["thumbnail"] = {"url": item["img"]}
+            embeds.append(embed)
+
+        payload = {"embeds": embeds}
+        if i == 0:
+            extra = f" (näytetään 20 kovinta, loput: {PAGES_URL})" if len(deals) > 20 else ""
+            payload["content"] = f"{header_text}{extra}"
+
+        try:
+            r = requests.post(DISCORD_WEBHOOK_URL, json=payload, timeout=15)
+            print(f"[Discord] Erä {i // 10 + 1} lähetetty (HTTP {r.status_code})")
+            time.sleep(1.0)
+        except Exception as e:
+            print(f"[Discord] Virhe: {e}")
+
+
+def handle_alerts(all_items: list[dict]):
+    qualifying = [
+        item for item in all_items
+        if item["disc"] >= ALERT_MIN_DISCOUNT and item["inStock"]
+    ]
+
+    if os.path.exists(NOTIFIED_FILE):
+        try:
+            with open(NOTIFIED_FILE, "r", encoding="utf-8") as f:
+                notified_links = set(json.load(f))
+        except Exception:
+            notified_links = set()
+    else:
+        notified_links = set()
+
+    has_channel = bool(NTFY_TOPIC or DISCORD_WEBHOOK_URL)
+
+    if not has_channel:
+        if not os.path.exists(NOTIFIED_FILE):
+            with open(NOTIFIED_FILE, "w", encoding="utf-8") as f:
+                json.dump([], f)
+        print(f"[Hälytykset] Kanavaa ei asetettu (≥{ALERT_MIN_DISCOUNT}% varastossa: {len(qualifying)} kpl).")
+        return
+
+    if not notified_links:
+        notified_links = {item["link"] for item in qualifying}
+        with open(NOTIFIED_FILE, "w", encoding="utf-8") as f:
+            json.dump(sorted(notified_links), f, ensure_ascii=False, indent=2)
+
+        top5 = qualifying[:5]
+        lines = [
+            f"Seuranta aktivoitu! Nyt varastossa {len(qualifying)} kpl >={ALERT_MIN_DISCOUNT}% tuotteita. Top 5:"
+        ]
+        for it in top5:
+            lines.append(f"-{it['disc']}% | {it['sale']:.2f} € ({it['shop']}): {it['name']}")
+        send_ntfy(f"Ale-tutka aktivoitu ({len(qualifying)} kpl)", lines, PAGES_URL)
+        send_discord(
+            f"**Ale-tutka aktivoitu!** Seurannassa nyt {len(qualifying)} kpl ≥{ALERT_MIN_DISCOUNT}% tarjousta. Tässä 5 kovinta:",
+            top5,
+        )
+        print(f"[Hälytykset] Ensiajo alustettu ({len(notified_links)} tuotetta).")
+        return
+
+    new_deals = [item for item in qualifying if item["link"] not in notified_links]
+    print(f"[Hälytykset] Uusia ≥{ALERT_MIN_DISCOUNT}% tarjouksia: {len(new_deals)} kpl")
+
+    if not new_deals:
+        return
+
+    ntfy_lines = [
+        f"-{it['disc']}% | {it['sale']:.2f} € (norm. {it['reg']:.2f} €) | {it['shop']}: {it['name']}"
+        for it in new_deals[:15]
+    ]
+    if len(new_deals) > 15:
+        ntfy_lines.append(f"...ja {len(new_deals) - 15} muuta sivulla!")
+
+    click_target = new_deals[0]["link"] if len(new_deals) == 1 else PAGES_URL
+    send_ntfy(f"Uusia >={ALERT_MIN_DISCOUNT}% aleja ({len(new_deals)} kpl)", ntfy_lines, click_target)
+    send_discord(f"**{len(new_deals)} uutta ≥{ALERT_MIN_DISCOUNT}% tarjousta löytyi!**", new_deals)
+
+    notified_links.update(item["link"] for item in new_deals)
+    with open(NOTIFIED_FILE, "w", encoding="utf-8") as f:
+        json.dump(sorted(notified_links), f, ensure_ascii=False, indent=2)
+
+
 def main():
     all_items = []
     counts = {}
+
+    sk_items = scrape_saastokuoppa()
+    all_items.extend(sk_items)
+    counts["Säästökuoppa"] = len(sk_items)
 
     for wc_cfg in WOOCOMMERCE_SHOPS:
         wc_items = scrape_woocommerce_shop(wc_cfg)
@@ -367,8 +591,8 @@ def main():
         json.dump(payload, f, ensure_ascii=False, indent=2)
 
     print(f"Tallennettu deals.json: {counts}")
+    handle_alerts(all_items)
 
 
 if __name__ == "__main__":
     main()
-    
