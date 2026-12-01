@@ -309,6 +309,8 @@ def parse_extracted_items(extracted: list[dict], shop_name: str, base_domain: st
 
         if not name or not link or link in seen_links or name_key in seen_names:
             continue
+        if "lahjakortti" in link.lower() or "lahjakortti" in name_key:
+            continue
 
         text = raw["text"].replace("\xa0", " ")
         price_matches = re.findall(r"(\d[\d\s]*[.,]\d{2})\s*€|(\d[\d\s]*)\s*(?:€|,-)", text)
@@ -373,10 +375,10 @@ def scrape_playwright_shops() -> dict[str, list[dict]]:
         {
             "name": "Verkkokauppa.com",
             "domain": "https://www.verkkokauppa.com",
-            "selector": 'a[href*="/fi/product/"]',
-            "max_pages": 2,
+            "selector": 'a[href*="/fi/product/"], a[href*="/fi/outlet/yksittaiskappaleet/"]',
+            "max_pages": 5,
             "urls": [
-                ("https://www.verkkokauppa.com/fi/blackfriday", "page", 1),
+                ("https://www.verkkokauppa.com/fi/outlet/", "page", 1),
             ],
         },
     ]
@@ -424,6 +426,10 @@ def scrape_playwright_shops() -> dict[str, list[dict]]:
                         new_items = parse_extracted_items(extracted, shop, cfg["domain"], seen_links, seen_names)
                         results_by_shop[shop].extend(new_items)
                         print(f"[{shop}] Kortteja: {len(extracted)}, uusia ≥{MIN_DISCOUNT_SAVE}%: {len(new_items)} (yht. {len(results_by_shop[shop])})")
+
+                        if idx == 0 and extracted and len(new_items) == 0:
+                            sample = extracted[0]["text"].replace("\n", " | ")[:160]
+                            print(f"[{shop} SAMPLE] {sample}")
 
                         if len(new_items) == 0:
                             empty_streak += 1
