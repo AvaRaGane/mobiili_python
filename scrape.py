@@ -456,4 +456,447 @@ def extract_cards_from_page(page, link_selector: str) -> list[dict]:
                 if (!name) {
                     const candidates = [
                         a.getAttribute('title'),
-             
+                        a.innerText,
+                        imgEl ? imgEl.getAttribute('alt') : '',
+                        ...text.split('\\n'),
+                    ];
+                    for (const c of candidates) {
+                        if (!c) continue;
+                        for (const line of c.split('\\n')) {
+                            if (!isBadTitle(line)) {
+                                name = line.trim();
+                                break;
+                            }
+                        }
+                        if (name) break;
+                    }
+                }
+
+                results.push({ href, name, img, text });
+            }
+            return results;
+        }""",
+        link_selector,
+    )
+
+
+def parse_extracted_items(
+    extracted: list[dict],
+    shop_name: str,
+    base_domain: str,
+    seen_links: set,
+    seen_names: set,
+    default_category: str = "Muut",
+    force_category: bool = False,
+) -> list[dict]:
+    found = []
+    for raw in extracted:
+        link = clean_url(urljoin(base_domain, raw["href"]))
+        name = clean_text(raw["name"])[:140]
+        name_key = name.lower()
+
+        if not name or not link or link in seen_links or name_key in seen_names:
+            continue
+        if "lahjakortti" in link.lower() or "lahjakortti" in name_key:
+            continue
+
+        text = raw["text"].replace("\xa0", " ")
+        price_matches = re.findall(r"(\d[\d\s]*[.,]\d{2})\s*€|(\d[\d\s]*)\s*(?:€|,-)", text)
+        prices = []
+        for m1, m2 in price_matches:
+            val = parse_price(m1 or m2)
+            if val > 0:
+                prices.append(val)
+        prices = sorted(set(prices))
+
+        disc_match = re.search(r"-\s*(\d{1,2})\s*%", text)
+        disc = int(disc_match.group(1)) if disc_match else 0
+
+        save_match = re.search(r"säästä\s*(\d[\d\s]*(?:[.,]\d{2})?)", text, re.I)
+        saved_eur = parse_price(save_match.group(1)) if save_match else 0.0
+
+        sale, reg = 0.0, 0.0
+        if len(prices) >= 2:
+            sale = prices[0]
+            reg = prices[-1]
+            if saved_eur > 0 and abs(sale - saved_eur) < 0.05 and len(prices) >= 3:
+                sale = prices[1]
+            if disc == 0 and reg > sale:
+                disc = round((1 - sale / reg) * 100)
+        elif len(prices) == 1:
+            sale = prices[0]
+            if disc > 0:
+                reg = round(sale / (1 - disc / 100), 2)
+            elif saved_eur > 0:
+                reg = round(sale + saved_eur, 2)
+                disc = round((saved_eur / reg) * 100)
+
+        if disc >= MIN_DISCOUNT_SAVE and sale > 0:
+            seen_links.add(link)
+            seen_names.add(name_key)
+            in_stock = not bool(re.search(r"loppu|ei saatavilla|sold out", text, re.I))
+            category = (
+                default_category
+                if force_category
+                else classify_category(name, default=default_category)
+            )
+            found.append({
+                "shop": shop_name,
+                "category": category,
+                "name": name,
+                "disc": disc,
+                "sale": round(sale, 2),
+                "reg": round(reg, 2),
+                "inStock": in_stock,
+                "link": link,
+                "img": raw["img"],
+            })
+    return found
+
+
+def scrape_playwright_shops() -> dict[str, list[dict]]:
+    shop_configs = [
+        {
+            "name": "Kärkkäinen",
+            "domain": "https://www.karkkainen.com",
+            "selector": 'a[href*="/verkkokauppa/"]',
+            "max_pages": MAX_PAGES_KARKKAINEN,
+            "urls": [
+                {"url": "https://www.karkkainen.com/verkkokauppa/outlet-tuotteet", "mode": "offset", "step": 48},
+            ],
+        },
+        {
+            "name": "Verkkokauppa.com",
+            "domain": "https://www.verkkokauppa.com",
+            "selector": 'a[href*="/fi/product/"], a[href*="/fi/outlet/yksittaiskappaleet/"]',
+            "max_pages": 5,
+            "urls": [
+                {"url": "https://www.verkkokauppa.com/fi/outlet/", "mode": "page", "step": 1},
+            ],
+        },
+        {
+            "name": "Outlet PC",
+            "domain": "https://outlet-pc.com",
+            "selector": 'a[href*="/products/"]',
+            "max_scrolls": 15,
+            "urls": [
+                {
+                    "url": "https://outlet-pc.com/FI/collections/panales-desechables",
+                    "mode": "scroll",
+                    "default_category": "Lapset & vauvat",
+                    "force_category": True,
+                },
+                {
+                    "url": "https://outlet-pc.com/FI/collections/supermercado",
+                    "mode": "scroll",
+                    "default_category": "Elintarvikkeet",
+                },
+                {
+                    "url": "https://outlet-pc.com/FI/collections/bricolaje-y-jardin",
+                    "mode": "scroll",
+                    "default_category": "Työkalut & rakentaminen",
+                },
+            ],
+        },
+    ]
+
+    results_by_shop = {cfg["name"]: [] for cfg in shop_configs}
+
+    with sync_playwright() as p:
+        browser = p.chromium.launch(headless=True)
+        context = browser.new_context(
+            user_agent=HEADERS["User-Agent"],
+            locale="fi-FI",
+            viewport={"width": 1280, "height": 900},
+        )
+        page = context.new_page()
+
+        for cfg in shop_configs:
+            shop = cfg["name"]
+            seen_links = set()
+            seen_names = set()
+            max_pages = cfg.get("max_pages", 10)
+            max_scrolls = cfg.get("max_scrolls", 12)
+
+            for entry in cfg["urls"]:
+                base_url = entry["url"]
+                mode = entry.get("mode", "page")
+                step = entry.get("step", 1)
+                default_cat = entry.get("default_category", "Muut")
+                force_cat = bool(entry.get("force_category", False))
+
+                if mode == "scroll":
+                    print(f"[{shop}] Haetaan (scroll): {base_url}")
+                    try:
+                        page.goto(base_url, wait_until="domcontentloaded", timeout=35000)
+                        page.wait_for_timeout(3000)
+
+                        prev_count = 0
+                        stagnant = 0
+                        for s_idx in range(max_scrolls):
+                            cur_count = page.locator(cfg["selector"]).count()
+                            if cur_count <= prev_count and s_idx > 0:
+                                stagnant += 1
+                                if stagnant >= 2:
+                                    break
+                            else:
+                                stagnant = 0
+                                prev_count = cur_count
+
+                            page.evaluate(
+                                """(sel) => {
+                                    const els = document.querySelectorAll(sel);
+                                    if (els.length > 0) {
+                                        els[els.length - 1].scrollIntoView({ behavior: 'instant', block: 'end' });
+                                    }
+                                    window.scrollBy(0, 600);
+                                }""",
+                                cfg["selector"],
+                            )
+                            page.wait_for_timeout(1800)
+
+                        extracted = extract_cards_from_page(page, cfg["selector"])
+                        if not extracted:
+                            print(f"[{shop} DEBUG] Title: {page.title()!r} | URL: {page.url}")
+                            continue
+
+                        new_items = parse_extracted_items(
+                            extracted,
+                            shop,
+                            cfg["domain"],
+                            seen_links,
+                            seen_names,
+                            default_category=default_cat,
+                            force_category=force_cat,
+                        )
+                        results_by_shop[shop].extend(new_items)
+                        print(
+                            f"[{shop}] Kortteja: {len(extracted)}, uusia ≥{MIN_DISCOUNT_SAVE}%: "
+                            f"{len(new_items)} (yht. {len(results_by_shop[shop])})"
+                        )
+                        if len(new_items) == 0:
+                            sample = extracted[0]["text"].replace("\n", " | ")[:160]
+                            print(f"[{shop} SAMPLE] {sample}")
+                    except Exception as e:
+                        print(f"[{shop}] Virhe sivulla {base_url}: {e}")
+                    continue
+
+                empty_streak = 0
+                for idx in range(max_pages):
+                    if idx == 0:
+                        url = base_url
+                    elif mode == "offset":
+                        url = f"{base_url}?offset={idx * step}"
+                    else:
+                        sep = "&" if "?" in base_url else "?"
+                        url = f"{base_url}{sep}{mode}={idx + 1}"
+
+                    print(f"[{shop}] Haetaan: {url}")
+                    try:
+                        page.goto(url, wait_until="domcontentloaded", timeout=35000)
+                        page.wait_for_timeout(2500)
+                        page.evaluate("window.scrollTo(0, document.body.scrollHeight / 2)")
+                        page.wait_for_timeout(800)
+
+                        extracted = extract_cards_from_page(page, cfg["selector"])
+                        if idx == 0 and not extracted:
+                            print(f"[{shop} DEBUG] Title: {page.title()!r} | URL: {page.url}")
+                            break
+
+                        new_items = parse_extracted_items(
+                            extracted,
+                            shop,
+                            cfg["domain"],
+                            seen_links,
+                            seen_names,
+                            default_category=default_cat,
+                            force_category=force_cat,
+                        )
+                        results_by_shop[shop].extend(new_items)
+                        print(
+                            f"[{shop}] Kortteja: {len(extracted)}, uusia ≥{MIN_DISCOUNT_SAVE}%: "
+                            f"{len(new_items)} (yht. {len(results_by_shop[shop])})"
+                        )
+
+                        if idx == 0 and extracted and len(new_items) == 0:
+                            sample = extracted[0]["text"].replace("\n", " | ")[:160]
+                            print(f"[{shop} SAMPLE] {sample}")
+
+                        if len(new_items) == 0:
+                            empty_streak += 1
+                            if empty_streak >= 2:
+                                print(f"[{shop}] 2 tyhjää sivua peräkkäin, lopetetaan osio.")
+                                break
+                        else:
+                            empty_streak = 0
+                    except Exception as e:
+                        print(f"[{shop}] Virhe sivulla {url}: {e}")
+                        break
+
+        browser.close()
+
+    return results_by_shop
+
+
+def send_ntfy(title: str, lines: list[str], click_url: str):
+    if not NTFY_TOPIC:
+        return
+    body = "\n".join(lines)
+    safe_title = title.encode("ascii", "ignore").decode("ascii").strip() or "Ale-tutka"
+    try:
+        r = requests.post(
+            f"https://ntfy.sh/{NTFY_TOPIC}",
+            data=body.encode("utf-8"),
+            headers={
+                "Title": safe_title,
+                "Priority": "default",
+                "Click": click_url,
+            },
+            timeout=15,
+        )
+        print(f"[ntfy] Lähetetty (HTTP {r.status_code})")
+    except Exception as e:
+        print(f"[ntfy] Virhe: {e}")
+
+
+def send_discord(header_text: str, deals: list[dict]):
+    if not DISCORD_WEBHOOK_URL:
+        return
+    shown = deals[:20]
+    for i in range(0, len(shown), 10):
+        chunk = shown[i:i + 10]
+        embeds = []
+        for item in chunk:
+            embed = {
+                "title": f"-{item['disc']}% | {item['name'][:200]}",
+                "url": item["link"],
+                "description": (
+                    f"**{item['sale']:.2f} €** ~~{item['reg']:.2f} €~~ • **{item['shop']}** ({item.get('category', 'Muut')})"
+                ),
+                "color": 0xEF4444,
+            }
+            if item.get("img"):
+                embed["thumbnail"] = {"url": item["img"]}
+            embeds.append(embed)
+
+        payload = {"embeds": embeds}
+        if i == 0:
+            extra = f" (näytetään 20 kovinta, loput: {PAGES_URL})" if len(deals) > 20 else ""
+            payload["content"] = f"{header_text}{extra}"
+
+        try:
+            r = requests.post(DISCORD_WEBHOOK_URL, json=payload, timeout=15)
+            print(f"[Discord] Erä {i // 10 + 1} lähetetty (HTTP {r.status_code})")
+            time.sleep(1.0)
+        except Exception as e:
+            print(f"[Discord] Virhe: {e}")
+
+
+def handle_alerts(all_items: list[dict]):
+    qualifying = [
+        item for item in all_items
+        if item["disc"] >= ALERT_MIN_DISCOUNT and item["inStock"]
+    ]
+
+    if os.path.exists(NOTIFIED_FILE):
+        try:
+            with open(NOTIFIED_FILE, "r", encoding="utf-8") as f:
+                notified_links = set(json.load(f))
+        except Exception:
+            notified_links = set()
+    else:
+        notified_links = set()
+
+    has_channel = bool(NTFY_TOPIC or DISCORD_WEBHOOK_URL)
+
+    if not has_channel:
+        if not os.path.exists(NOTIFIED_FILE):
+            with open(NOTIFIED_FILE, "w", encoding="utf-8") as f:
+                json.dump([], f)
+        print(f"[Hälytykset] Kanavaa ei asetettu (≥{ALERT_MIN_DISCOUNT}% varastossa: {len(qualifying)} kpl).")
+        return
+
+    if not notified_links:
+        notified_links = {item["link"] for item in qualifying}
+        with open(NOTIFIED_FILE, "w", encoding="utf-8") as f:
+            json.dump(sorted(notified_links), f, ensure_ascii=False, indent=2)
+
+        top5 = qualifying[:5]
+        lines = [
+            f"Seuranta aktivoitu! Nyt varastossa {len(qualifying)} kpl >={ALERT_MIN_DISCOUNT}% tuotteita. Top 5:"
+        ]
+        for it in top5:
+            lines.append(f"-{it['disc']}% | {it['sale']:.2f} € ({it['shop']}): {it['name']}")
+        send_ntfy(f"Ale-tutka aktivoitu ({len(qualifying)} kpl)", lines, PAGES_URL)
+        send_discord(
+            f"**Ale-tutka aktivoitu!** Seurannassa nyt {len(qualifying)} kpl ≥{ALERT_MIN_DISCOUNT}% tarjousta. Tässä 5 kovinta:",
+            top5,
+        )
+        print(f"[Hälytykset] Ensiajo alustettu ({len(notified_links)} tuotetta).")
+        return
+
+    new_deals = [item for item in qualifying if item["link"] not in notified_links]
+    print(f"[Hälytykset] Uusia ≥{ALERT_MIN_DISCOUNT}% tarjouksia: {len(new_deals)} kpl")
+
+    if not new_deals:
+        return
+
+    ntfy_lines = [
+        f"-{it['disc']}% | {it['sale']:.2f} € (norm. {it['reg']:.2f} €) | {it['shop']}: {it['name']}"
+        for it in new_deals[:15]
+    ]
+    if len(new_deals) > 15:
+        ntfy_lines.append(f"...ja {len(new_deals) - 15} muuta sivulla!")
+
+    click_target = new_deals[0]["link"] if len(new_deals) == 1 else PAGES_URL
+    send_ntfy(f"Uusia >={ALERT_MIN_DISCOUNT}% aleja ({len(new_deals)} kpl)", ntfy_lines, click_target)
+    send_discord(f"**{len(new_deals)} uutta ≥{ALERT_MIN_DISCOUNT}% tarjousta löytyi!**", new_deals)
+
+    notified_links.update(item["link"] for item in new_deals)
+    with open(NOTIFIED_FILE, "w", encoding="utf-8") as f:
+        json.dump(sorted(notified_links), f, ensure_ascii=False, indent=2)
+
+
+def main():
+    now_iso = datetime.now(timezone.utc).isoformat()
+    prev_first_seen = load_previous_first_seen()
+
+    all_items = []
+    counts = {}
+
+    sk_items = scrape_saastokuoppa()
+    all_items.extend(sk_items)
+    counts["Säästökuoppa"] = len(sk_items)
+
+    for wc_cfg in WOOCOMMERCE_SHOPS:
+        wc_items = scrape_woocommerce_shop(wc_cfg)
+        all_items.extend(wc_items)
+        counts[wc_cfg["name"]] = len(wc_items)
+
+    pw_results = scrape_playwright_shops()
+    for shop_name, items in pw_results.items():
+        all_items.extend(items)
+        counts[shop_name] = len(items)
+
+    for item in all_items:
+        item["first_seen"] = prev_first_seen.get(item["link"]) or now_iso
+
+    all_items.sort(key=lambda x: (-x["disc"], x["sale"]))
+    counts["total"] = len(all_items)
+
+    payload = {
+        "updated_at": now_iso,
+        "counts": counts,
+        "items": all_items,
+    }
+
+    with open(DEALS_FILE, "w", encoding="utf-8") as f:
+        json.dump(payload, f, ensure_ascii=False, indent=2)
+
+    print(f"Tallennettu {DEALS_FILE}: {counts}")
+    handle_alerts(all_items)
+
+
+if __name__ == "__main__":
+    main()
+    
