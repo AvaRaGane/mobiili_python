@@ -123,6 +123,7 @@
     .shop-Moposport { background: #f97316; color: #0f172a; }
     .shop-Kärkkäinen { background: #f59e0b; color: #0f172a; }
     .shop-Verkkokauppa { background: #e11d48; color: #fff; }
+    .shop-OutletPC { background: #8b5cf6; color: #fff; }
     .info { padding: 10px; display: flex; flex-direction: column; gap: 6px; flex: 1; }
     .meta { font-size: 0.7rem; color: var(--muted); }
     .title { font-size: 0.84rem; line-height: 1.25; flex: 1; }
@@ -144,6 +145,7 @@
         <option value="Moposport">Moposport</option>
         <option value="Kärkkäinen">Kärkkäinen</option>
         <option value="Verkkokauppa.com">Verkkokauppa.com</option>
+        <option value="Outlet PC">Outlet PC</option>
       </select>
     </div>
     <div>
@@ -208,7 +210,7 @@
 
     function shopClass(name) {
       if (name.startsWith("Verkkokauppa")) return "shop-Verkkokauppa";
-      return `shop-${name}`;
+      return `shop-${name.replace(/[^a-zA-Z0-9äöåÄÖÅ]/g, "")}`;
     }
 
     function shortShopName(name) {
