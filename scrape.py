@@ -1,3 +1,4 @@
+import html
 import json
 import os
 import re
@@ -68,7 +69,7 @@ CATEGORY_RULES = [
     ),
     (
         "Elektroniikka",
-        r"puhelin|tabletti|tietokone|läppäri|näyttö|monitori|näppäimistö|\bhiiri\b|kuulok|kaiutin|televisio|\btv\b|kamera|laturi|kaapeli|\busb\b|\bhdmi\b|adapteri|virtapankki|reititin|kovalevy|\bssd\b|muistikortti|paristo|imuri|kahvinkeitin|vedenkeitin|mikroaaltouuni|leivänpaahdin|tehosekoitin|vatkain|airfryer|vaatehöyrystin|silitysrauta|partakone|hiustenkuiv|suoristus|sähköhammasharja|radio|älykello|panssarilasi|suojakuori|lompakkolaukku|samsung|apple|iphone|ipad|\bjbl\b|sony|philips|braun|garmin|polar|logitech|lenovo|asus|acer|duracell",
+        r"puhelin|tabletti|tietokone|läppäri|näyttö|monitori|näppäimistö|\bhiiri\b|kuulok|kaiutin|televisio|\btv\b|kamera|laturi|kaapeli|\busb\b|\bhdmi\b|adapteri|virtapankki|reititin|kovalevy|\bssd\b|muistikortti|paristo|imuri|kahvinkeitin|vedenkeitin|mikroaaltouuni|leivänpaahdin|tehosekoitin|vatkain|airfryer|vaatehöyrystin|silitysrauta|partakone|hiustenkuiv|suoristus|sähköhammasharja|radio|älykello|panssarilasi|suojakuori|lompakkolaukku|värikasetti|mustepatruuna|tulostin|tietoturvasuoja|samsung|apple|iphone|ipad|\bjbl\b|sony|philips|braun|garmin|polar|logitech|lenovo|asus|acer|duracell|xerox|kensington",
     ),
     (
         "Piha & puutarha",
@@ -83,18 +84,25 @@ CATEGORY_RULES = [
         r"hajuvesi|parfum|\bedp\b|\bedt\b|body mist|vartalosuihke|shampoo|hoitoaine|hius|meikki|huulipuna|ripsiväri|kynsilakka|kasvovoide|seerumi|kasvonaamio|kosteusvoide|deodorantti|saippua|suihkugeeli|kosteuspyyhe|hammastahna|suuvesi|vitamiini|kollageeni|magnesium|ravintolisä|laastari|desinfioi|parran|l300|biozell|lumene|nivea|loreal|essence|savett",
     ),
     (
-        "Elintarvikkeet",
-        r"hillo|makkara|laku|lakritsi|karkki|makein|suklaa|sipsi|pähkinä|\bkahvi\b|\btee\b|mehu|limsa|energiajuoma|keksi|kastike|ketsuppi|sinappi|mauste|pastilli|purukumi|elintarvike|kylmäsavu|paisti|kinkku|juusto",
-    ),
-    (
         "Vaatteet & kengät",
-        r"paita|pusero|tunika|mekko|\bhame\b|housut|farkut|takki|liivi|huppari|neule|villapaita|sukka|sukat|alusasu|bokseri|kenkä|kengät|lenkkari|saapas|sandaali|pipo|lippalakki|hattu|huivi|käsine|hanskat|laukku|lompakko|\bvyö\b|aurinkolasit|toppaliivi",
+        r"paita|pusero|tunika|mekko|\bhame\b|housut|farkut|takki|liivi|huppari|neule|villapaita|sukka|sukat|alusasu|bokseri|kenkä|kengät|lenkkari|saapas|sandaali|pipo|lippalakki|hattu|huivi|käsine|hanskat|laukku|lompakko|\bvyö\b|aurinkolasit|toppaliivi|\btee\b|t-shirt|hoodie|jacket|shirt|cap\b",
     ),
     (
         "Koti & sisustus",
-        r"lakana|pussilakana|tyynyliina|peitto|tyyny|viltti|matto|verho|pyyhe|paistinpannu|kattila|lautanen|muki|\blasi\b|veitsi|haarukka|lusikka|muotti|pakastus|säilytys|\bkori\b|henkari|valaisin|lamppu|kynttilä|maljakko|peili|tuoli|pöytä|hylly|kaappi|siivous|moppi|harja|pesuaine|astianpesu|pyykinpesu|wc-paperi|talouspaperi|jäteastia|sauna|kiuas|luhta|marimekko|vallila|iittala|arabia|fanni k|4living|\bsini\b",
+        r"lakana|pussilakana|tyynyliina|peitto|tyyny|viltti|matto|verho|pyyhe|paistinpannu|paistinlasta|paistimittari|kattila|lautanen|muki|\blasi\b|veitsi|haarukka|lusikka|juustohöylä|maustemylly|muotti|pakastus|säilytys|\bkori\b|henkari|valaisin|lamppu|kynttilä|maljakko|peili|tuoli|pöytä|hylly|kaappi|siivous|moppi|harja|pesuaine|astianpesu|pyykinpesu|wc-paperi|talouspaperi|jäteastia|sauna|kiuas|luhta|marimekko|vallila|iittala|arabia|fanni k|4living|\bsini\b",
+    ),
+    (
+        "Elintarvikkeet",
+        r"\bhillo\b|hillot\b|marmeladi|grillimakkara|lauantaimakkara|lenkkimakkara|metwursti|salami|nakki|\blaku(?:t|ja|pussi)?\b|lakritsi|karkki|makeinen|makeiset|suklaa|sipsi|perunalastu|pähkinä|\bkahvi\b|suodatinkahvi|papukahvi|pikakahvi|teepussi|irtotee|yrttitee|vihreä tee|musta tee|jäätee|\bmehu\b|pillimehu|tuoremehu|täysmehu|mehutiiviste|limsa|virvoitusjuoma|energiajuoma|urheilujuoma|\bkeksi\b|\bkeksit\b|täytekeksi|kaurakeksi|salaatinkastike|ketsuppi|sinappi|majoneesi|mausteseos|pastilli|purukumi|elintarvike|kylmäsavu|savupaisti|palvipaisti|\bkinkku\b|\bjuusto\b|proteiinipatukka",
     ),
 ]
+
+MOTO_EXCLUDE_CATEGORIES = {
+    "Elintarvikkeet",
+    "Koti & sisustus",
+    "Piha & puutarha",
+    "Kauneus & terveys",
+}
 
 WOOCOMMERCE_SHOPS = [
     {
@@ -102,12 +110,14 @@ WOOCOMMERCE_SHOPS = [
         "base_url": "https://www.emc24.fi",
         "outlet_fallback": "https://www.emc24.fi/tuote-osasto/outlet/page/{page}/",
         "default_category": "Auto & moto",
+        "exclude_categories": MOTO_EXCLUDE_CATEGORIES,
     },
     {
         "name": "Moposport",
         "base_url": "https://moposport.fi",
         "outlet_fallback": None,
         "default_category": "Auto & moto",
+        "exclude_categories": MOTO_EXCLUDE_CATEGORIES,
     },
 ]
 
@@ -115,6 +125,10 @@ WOOCOMMERCE_SHOPS = [
 def clean_url(url: str) -> str:
     parts = urlsplit(url)
     return urlunsplit((parts.scheme, parts.netloc, parts.path.rstrip("/"), "", ""))
+
+
+def clean_text(text: str) -> str:
+    return html.unescape(text or "").strip()
 
 
 def parse_price(text: str) -> float:
@@ -130,9 +144,16 @@ def parse_price(text: str) -> float:
         return 0.0
 
 
-def classify_category(name: str, extra_text: str = "", default: str = "Muut") -> str:
+def classify_category(
+    name: str,
+    extra_text: str = "",
+    default: str = "Muut",
+    exclude: set[str] | None = None,
+) -> str:
     haystack = f"{name} {extra_text}".lower()
     for cat_name, pattern in CATEGORY_RULES:
+        if exclude and cat_name in exclude:
+            continue
         if re.search(pattern, haystack):
             return cat_name
     return default
@@ -209,8 +230,8 @@ def scrape_saastokuoppa() -> list[dict]:
                     continue
                 seen.add(link)
 
-                name = (p.get("name") or "").strip()
-                model = (p.get("model") or "").strip()
+                name = clean_text(p.get("name"))
+                model = clean_text(p.get("model"))
                 if model and model.lower() not in name.lower():
                     name = f"{name} {model}".strip()
 
@@ -258,6 +279,7 @@ def scrape_woocommerce_shop(cfg: dict) -> list[dict]:
     shop = cfg["name"]
     base_url = cfg["base_url"].rstrip("/")
     default_cat = cfg.get("default_category", "Muut")
+    exclude_cats = cfg.get("exclude_categories")
     items = []
     seen = set()
 
@@ -289,11 +311,15 @@ def scrape_woocommerce_shop(cfg: dict) -> list[dict]:
                     link = clean_url(p.get("permalink", ""))
                     if disc >= MIN_DISCOUNT_SAVE and link and link not in seen:
                         seen.add(link)
-                        name = p.get("name", "")
+                        name = clean_text(p.get("name"))
                         raw_cats = " ".join(
-                            c.get("name", "") for c in (p.get("categories") or []) if isinstance(c, dict)
+                            clean_text(c.get("name"))
+                            for c in (p.get("categories") or [])
+                            if isinstance(c, dict)
                         )
-                        category = classify_category(name, raw_cats, default=default_cat)
+                        category = classify_category(
+                            name, raw_cats, default=default_cat, exclude=exclude_cats
+                        )
                         imgs = p.get("images") or []
                         items.append({
                             "shop": shop,
@@ -355,10 +381,10 @@ def scrape_woocommerce_shop(cfg: dict) -> list[dict]:
                 if not link or link in seen:
                     continue
                 seen.add(link)
-                name = title_el.get_text(strip=True) if title_el else ""
+                name = clean_text(title_el.get_text(strip=True) if title_el else "")
                 items.append({
                     "shop": shop,
-                    "category": classify_category(name, default=default_cat),
+                    "category": classify_category(name, default=default_cat, exclude=exclude_cats),
                     "name": name,
                     "disc": disc,
                     "sale": round(sale, 2),
@@ -408,7 +434,7 @@ def parse_extracted_items(extracted: list[dict], shop_name: str, base_domain: st
     found = []
     for raw in extracted:
         link = clean_url(urljoin(base_domain, raw["href"]))
-        name = raw["name"][:140].strip()
+        name = clean_text(raw["name"])[:140]
         name_key = name.lower()
 
         if not name or not link or link in seen_links or name_key in seen_names:
@@ -453,7 +479,7 @@ def parse_extracted_items(extracted: list[dict], shop_name: str, base_domain: st
             in_stock = not bool(re.search(r"loppu|ei saatavilla|sold out", text, re.I))
             found.append({
                 "shop": shop_name,
-                "category": classify_category(name, link),
+                "category": classify_category(name),
                 "name": name,
                 "disc": disc,
                 "sale": round(sale, 2),
