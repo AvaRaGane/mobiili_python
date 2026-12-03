@@ -17,6 +17,7 @@ PAGES_URL = os.getenv("PAGES_URL", "https://avaragane.github.io/mobiili_python/"
 NTFY_TOPIC = os.getenv("NTFY_TOPIC", "").strip()
 DISCORD_WEBHOOK_URL = os.getenv("DISCORD_WEBHOOK_URL", "").strip()
 NOTIFIED_FILE = "notified.json"
+DEALS_FILE = "deals.json"
 
 HEADERS = {
     "User-Agent": (
@@ -39,16 +40,74 @@ SAASTOKUOPPA_SECTIONS = {
     11: "elintarvike",
 }
 
+SAASTOKUOPPA_CATEGORY_MAP = {
+    2: "Auto & moto",
+    3: "Työkalut & rakentaminen",
+    4: "Työkalut & rakentaminen",
+    5: "Piha & puutarha",
+    6: "Koti & sisustus",
+    7: "Elektroniikka",
+    8: "Vapaa-aika & urheilu",
+    9: "Vaatteet & kengät",
+    10: "Kauneus & terveys",
+    11: "Elintarvikkeet",
+}
+
+CATEGORY_RULES = [
+    (
+        "Lelut & pelit",
+        r"lego|barbie|pehmolelu|nukke|leikki|palapeli|lautapeli|\blelu|nerf|brio|plasto|hot wheels|pokemon|playstation|xbox|nintendo|ps4|ps5|peliohjain",
+    ),
+    (
+        "Auto & moto",
+        r"rengas|vanne|kypärä|ajotakki|ajohousu|ajokenkä|ajohanska|crossi|mopo|moottoripyörä|skootteri|mönkijä|moottorikelkka|sylinteri|kaasutin|mäntä|ratas|jarru|iskunvaimennin|kytkin|sytytystulppa|suutin|moottoriöljy|hydrauliöljy|autolaturi|istuinlämmit|lisävalo|invertteri|akkulaturi|apukäynnist|autoshampoo|tuulilasi|pyyhkijä|peräkärry|vetokoukku|defa|calix|michelin|pirelli|dunlop|metzeler|dell.?orto|polini|malossi|stage6|\bngk\b|motul|castrol|\bmobil\b|\bklan\b|nexx|alpinestars",
+    ),
+    (
+        "Työkalut & rakentaminen",
+        r"porakone|poravasara|akkupora|kulmahioma|hiomakone|sirkkeli|pistosaha|puukkosaha|moottorisaha|ketjusaha|naulain|kompressori|hitsaus|plasma|hylsysarja|ruuvimeisseli|jakoavain|momenttiavain|työkalu|poranterä|sahanterä|reikäsaha|teräketju|tikkaat|rakennusteline|silikoni|uretaani|pikaliima|ruuvi|mutteri|automaali|työhousu|työtakki|työhaalari|riipputasku|turvakenkä|suojakäsine|työvalo|otsalamppu|taskulamppu|aggregaatti|painepesuri|teollisuusimuri|tunkki|vinssi|kuormaliina|makita|dewalt|bosch|milwaukee|ryobi|einhell|jonköping|robota|bahco|hikoki",
+    ),
+    (
+        "Elektroniikka",
+        r"puhelin|tabletti|tietokone|läppäri|näyttö|monitori|näppäimistö|\bhiiri\b|kuulok|kaiutin|televisio|\btv\b|kamera|laturi|kaapeli|\busb\b|\bhdmi\b|adapteri|virtapankki|reititin|kovalevy|\bssd\b|muistikortti|paristo|imuri|kahvinkeitin|vedenkeitin|mikroaaltouuni|leivänpaahdin|tehosekoitin|vatkain|airfryer|vaatehöyrystin|silitysrauta|partakone|hiustenkuiv|suoristus|sähköhammasharja|radio|älykello|panssarilasi|suojakuori|lompakkolaukku|samsung|apple|iphone|ipad|\bjbl\b|sony|philips|braun|garmin|polar|logitech|lenovo|asus|acer|duracell",
+    ),
+    (
+        "Piha & puutarha",
+        r"puutarha|ruohonleikkuri|trimmeri|pensasleikkuri|lehtipuhallin|oksasilppuri|halkomakone|klapi|lumikola|lumilapio|lannoite|siemen|rikkakasv|roundup|grilli|savustin|terassi|paviljonki|uppopumppu|vesiautomaatti|kastelu|hyttys|linnunruoka|koiran|kissan|lemmik",
+    ),
+    (
+        "Vapaa-aika & urheilu",
+        r"retki|teltta|makuupussi|makuualusta|termos|puukko|reppu|rinkka|kalastus|vaappu|jigi|virveli|pilkki|kaira|vene|köysi|ankkuri|polkupyörä|pyöräily|suksi|lumikenkä|pulkka|potkukelkka|rattikelkka|luistin|kuntoilu|jooga|käsipaino|kahvakuula|niskakeinu|metsästys|kiikari|kompassi|rapala|trangia",
+    ),
+    (
+        "Kauneus & terveys",
+        r"hajuvesi|parfum|\bedp\b|\bedt\b|body mist|vartalosuihke|shampoo|hoitoaine|hius|meikki|huulipuna|ripsiväri|kynsilakka|kasvovoide|seerumi|kasvonaamio|kosteusvoide|deodorantti|saippua|suihkugeeli|kosteuspyyhe|hammastahna|suuvesi|vitamiini|kollageeni|magnesium|ravintolisä|laastari|desinfioi|parran|l300|biozell|lumene|nivea|loreal|essence|savett",
+    ),
+    (
+        "Elintarvikkeet",
+        r"hillo|makkara|laku|lakritsi|karkki|makein|suklaa|sipsi|pähkinä|\bkahvi\b|\btee\b|mehu|limsa|energiajuoma|keksi|kastike|ketsuppi|sinappi|mauste|pastilli|purukumi|elintarvike|kylmäsavu|paisti|kinkku|juusto",
+    ),
+    (
+        "Vaatteet & kengät",
+        r"paita|pusero|tunika|mekko|\bhame\b|housut|farkut|takki|liivi|huppari|neule|villapaita|sukka|sukat|alusasu|bokseri|kenkä|kengät|lenkkari|saapas|sandaali|pipo|lippalakki|hattu|huivi|käsine|hanskat|laukku|lompakko|\bvyö\b|aurinkolasit|toppaliivi",
+    ),
+    (
+        "Koti & sisustus",
+        r"lakana|pussilakana|tyynyliina|peitto|tyyny|viltti|matto|verho|pyyhe|paistinpannu|kattila|lautanen|muki|\blasi\b|veitsi|haarukka|lusikka|muotti|pakastus|säilytys|\bkori\b|henkari|valaisin|lamppu|kynttilä|maljakko|peili|tuoli|pöytä|hylly|kaappi|siivous|moppi|harja|pesuaine|astianpesu|pyykinpesu|wc-paperi|talouspaperi|jäteastia|sauna|kiuas|luhta|marimekko|vallila|iittala|arabia|fanni k|4living|\bsini\b",
+    ),
+]
+
 WOOCOMMERCE_SHOPS = [
     {
         "name": "EMC24",
         "base_url": "https://www.emc24.fi",
         "outlet_fallback": "https://www.emc24.fi/tuote-osasto/outlet/page/{page}/",
+        "default_category": "Auto & moto",
     },
     {
         "name": "Moposport",
         "base_url": "https://moposport.fi",
         "outlet_fallback": None,
+        "default_category": "Auto & moto",
     },
 ]
 
@@ -69,6 +128,33 @@ def parse_price(text: str) -> float:
         return float(val)
     except ValueError:
         return 0.0
+
+
+def classify_category(name: str, extra_text: str = "", default: str = "Muut") -> str:
+    haystack = f"{name} {extra_text}".lower()
+    for cat_name, pattern in CATEGORY_RULES:
+        if re.search(pattern, haystack):
+            return cat_name
+    return default
+
+
+def load_previous_first_seen() -> dict[str, str]:
+    if not os.path.exists(DEALS_FILE):
+        return {}
+    try:
+        with open(DEALS_FILE, "r", encoding="utf-8") as f:
+            old = json.load(f)
+        fallback_ts = old.get("updated_at") or ""
+        seen_map = {}
+        for item in old.get("items") or []:
+            link = item.get("link")
+            ts = item.get("first_seen") or fallback_ts
+            if link and ts:
+                seen_map[link] = ts
+        return seen_map
+    except Exception as e:
+        print(f"[first_seen] Vanhan deals.json luku epäonnistui: {e}")
+        return {}
 
 
 def scrape_saastokuoppa() -> list[dict]:
@@ -128,6 +214,14 @@ def scrape_saastokuoppa() -> list[dict]:
                 if model and model.lower() not in name.lower():
                     name = f"{name} {model}".strip()
 
+                main_cat_id = str(p.get("main_category_id") or "")
+                if main_cat_id.startswith("67"):
+                    category = "Lelut & pelit"
+                elif sec_id in SAASTOKUOPPA_CATEGORY_MAP:
+                    category = SAASTOKUOPPA_CATEGORY_MAP[sec_id]
+                else:
+                    category = classify_category(name)
+
                 imgs = p.get("images") or []
                 img_path = ""
                 if imgs:
@@ -137,6 +231,7 @@ def scrape_saastokuoppa() -> list[dict]:
 
                 items.append({
                     "shop": "Säästökuoppa",
+                    "category": category,
                     "name": name[:140],
                     "disc": disc,
                     "sale": round(sale, 2),
@@ -162,6 +257,7 @@ def scrape_saastokuoppa() -> list[dict]:
 def scrape_woocommerce_shop(cfg: dict) -> list[dict]:
     shop = cfg["name"]
     base_url = cfg["base_url"].rstrip("/")
+    default_cat = cfg.get("default_category", "Muut")
     items = []
     seen = set()
 
@@ -193,10 +289,16 @@ def scrape_woocommerce_shop(cfg: dict) -> list[dict]:
                     link = clean_url(p.get("permalink", ""))
                     if disc >= MIN_DISCOUNT_SAVE and link and link not in seen:
                         seen.add(link)
+                        name = p.get("name", "")
+                        raw_cats = " ".join(
+                            c.get("name", "") for c in (p.get("categories") or []) if isinstance(c, dict)
+                        )
+                        category = classify_category(name, raw_cats, default=default_cat)
                         imgs = p.get("images") or []
                         items.append({
                             "shop": shop,
-                            "name": p.get("name", ""),
+                            "category": category,
+                            "name": name,
                             "disc": disc,
                             "sale": round(sale, 2),
                             "reg": round(reg, 2),
@@ -253,9 +355,11 @@ def scrape_woocommerce_shop(cfg: dict) -> list[dict]:
                 if not link or link in seen:
                     continue
                 seen.add(link)
+                name = title_el.get_text(strip=True) if title_el else ""
                 items.append({
                     "shop": shop,
-                    "name": title_el.get_text(strip=True) if title_el else "",
+                    "category": classify_category(name, default=default_cat),
+                    "name": name,
                     "disc": disc,
                     "sale": round(sale, 2),
                     "reg": round(reg, 2),
@@ -349,6 +453,7 @@ def parse_extracted_items(extracted: list[dict], shop_name: str, base_domain: st
             in_stock = not bool(re.search(r"loppu|ei saatavilla|sold out", text, re.I))
             found.append({
                 "shop": shop_name,
+                "category": classify_category(name, link),
                 "name": name,
                 "disc": disc,
                 "sale": round(sale, 2),
@@ -369,7 +474,6 @@ def scrape_playwright_shops() -> dict[str, list[dict]]:
             "max_pages": MAX_PAGES_KARKKAINEN,
             "urls": [
                 ("https://www.karkkainen.com/verkkokauppa/outlet-tuotteet", "offset", 48),
-                ("https://www.karkkainen.com/verkkokauppa/black-friday", "offset", 48),
             ],
         },
         {
@@ -480,7 +584,7 @@ def send_discord(header_text: str, deals: list[dict]):
                 "title": f"-{item['disc']}% | {item['name'][:200]}",
                 "url": item["link"],
                 "description": (
-                    f"**{item['sale']:.2f} €** ~~{item['reg']:.2f} €~~ • **{item['shop']}**"
+                    f"**{item['sale']:.2f} €** ~~{item['reg']:.2f} €~~ • **{item['shop']}** ({item.get('category', 'Muut')})"
                 ),
                 "color": 0xEF4444,
             }
@@ -567,6 +671,9 @@ def handle_alerts(all_items: list[dict]):
 
 
 def main():
+    now_iso = datetime.now(timezone.utc).isoformat()
+    prev_first_seen = load_previous_first_seen()
+
     all_items = []
     counts = {}
 
@@ -584,19 +691,22 @@ def main():
         all_items.extend(items)
         counts[shop_name] = len(items)
 
+    for item in all_items:
+        item["first_seen"] = prev_first_seen.get(item["link"]) or now_iso
+
     all_items.sort(key=lambda x: (-x["disc"], x["sale"]))
     counts["total"] = len(all_items)
 
     payload = {
-        "updated_at": datetime.now(timezone.utc).isoformat(),
+        "updated_at": now_iso,
         "counts": counts,
         "items": all_items,
     }
 
-    with open("deals.json", "w", encoding="utf-8") as f:
+    with open(DEALS_FILE, "w", encoding="utf-8") as f:
         json.dump(payload, f, ensure_ascii=False, indent=2)
 
-    print(f"Tallennettu deals.json: {counts}")
+    print(f"Tallennettu {DEALS_FILE}: {counts}")
     handle_alerts(all_items)
 
 
