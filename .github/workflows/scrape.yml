@@ -15,10 +15,7 @@ on:
         description: "Kärkkäisen sivumäärä per osasto (1 sivu = 48 tuotetta)"
         required: false
         default: "25"
-  schedule:
-    - cron: "23 6 * * *"   # klo 08:23 Suomen talviaikaa
-    - cron: "37 16 * * *"  # klo 18:37 Suomen talviaikaa
-    
+
 permissions:
   contents: write
 
