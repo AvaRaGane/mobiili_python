@@ -85,6 +85,18 @@
       padding: 3px 6px;
       border-radius: 6px;
     }
+    .new-tag {
+      position: absolute;
+      bottom: 6px;
+      left: 8px;
+      background: var(--ok);
+      color: #052e16;
+      font-weight: 800;
+      font-size: 0.66rem;
+      padding: 2px 6px;
+      border-radius: 5px;
+      letter-spacing: 0.03em;
+    }
     .shop-tag {
       position: absolute;
       top: 8px;
@@ -102,6 +114,7 @@
     .shop-Kärkkäinen { background: #f59e0b; color: #0f172a; }
     .shop-Verkkokauppa { background: #e11d48; color: #fff; }
     .info { padding: 10px; display: flex; flex-direction: column; gap: 6px; flex: 1; }
+    .meta { font-size: 0.7rem; color: var(--muted); }
     .title { font-size: 0.84rem; line-height: 1.25; flex: 1; }
     .prices { display: flex; align-items: baseline; gap: 6px; flex-wrap: wrap; }
     .sale { font-size: 1.05rem; font-weight: 800; color: var(--ok); }
@@ -124,6 +137,12 @@
       </select>
     </div>
     <div>
+      <label for="category">Kategoria</label>
+      <select id="category">
+        <option value="ALL">Kaikki kategoriat</option>
+      </select>
+    </div>
+    <div>
       <label for="minDisc">Min. alennus (%)</label>
       <input id="minDisc" type="number" value="60" min="1" max="99" />
     </div>
@@ -131,10 +150,12 @@
       <label for="maxPrice">Max hinta (€)</label>
       <input id="maxPrice" type="number" placeholder="Ei rajaa" min="1" />
     </div>
-    <div>
+    <div class="full">
       <label for="sortBy">Järjestys</label>
       <select id="sortBy">
         <option value="disc">Suurin alennus %</option>
+        <option value="newest">Uusin ensin</option>
+        <option value="oldest">Vanhin ensin</option>
         <option value="priceAsc">Halvin ensin</option>
         <option value="priceDesc">Kallein ensin</option>
       </select>
@@ -157,6 +178,7 @@
 
     const els = {
       shop: document.getElementById("shop"),
+      category: document.getElementById("category"),
       minDisc: document.getElementById("minDisc"),
       maxPrice: document.getElementById("maxPrice"),
       sortBy: document.getElementById("sortBy"),
@@ -166,13 +188,54 @@
       results: document.getElementById("results"),
     };
 
+    function esc(str) {
+      return String(str || "")
+        .replace(/&/g, "&amp;")
+        .replace(/</g, "&lt;")
+        .replace(/>/g, "&gt;")
+        .replace(/"/g, "&quot;");
+    }
+
     function shopClass(name) {
       if (name.startsWith("Verkkokauppa")) return "shop-Verkkokauppa";
       return `shop-${name}`;
     }
 
+    function formatShortDate(iso) {
+      if (!iso) return "";
+      const d = new Date(iso);
+      if (Number.isNaN(d.getTime())) return "";
+      return d.toLocaleString("fi-FI", {
+        day: "numeric",
+        month: "numeric",
+        hour: "2-digit",
+        minute: "2-digit",
+      });
+    }
+
+    function populateCategories(items) {
+      const catCounts = {};
+      for (const item of items) {
+        const cat = item.category || "Muut";
+        catCounts[cat] = (catCounts[cat] || 0) + 1;
+      }
+      const names = Object.keys(catCounts).sort((a, b) => {
+        if (a === "Muut") return 1;
+        if (b === "Muut") return -1;
+        return a.localeCompare(b, "fi");
+      });
+      const current = els.category.value;
+      els.category.innerHTML =
+        `<option value="ALL">Kaikki kategoriat</option>` +
+        names.map(c => `<option value="${esc(c)}">${esc(c)} (${catCounts[c]})</option>`).join("");
+      if (names.includes(current)) {
+        els.category.value = current;
+      }
+    }
+
     function render() {
       const shop = els.shop.value;
+      const category = els.category.value;
       const minDisc = Number(els.minDisc.value) || 0;
       const maxPrice = els.maxPrice.value ? Number(els.maxPrice.value) : Infinity;
       const q = els.search.value.trim().toLowerCase();
@@ -181,6 +244,7 @@
 
       let list = rawData.items.filter(item => {
         if (shop !== "ALL" && item.shop !== shop) return false;
+        if (category !== "ALL" && (item.category || "Muut") !== category) return false;
         if (item.disc < minDisc) return false;
         if (item.sale > maxPrice) return false;
         if (inStockOnly && !item.inStock) return false;
@@ -189,6 +253,12 @@
       });
 
       list.sort((a, b) => {
+        if (sortBy === "newest") {
+          return (Date.parse(b.first_seen || 0) - Date.parse(a.first_seen || 0)) || (b.disc - a.disc) || (a.sale - b.sale);
+        }
+        if (sortBy === "oldest") {
+          return (Date.parse(a.first_seen || 0) - Date.parse(b.first_seen || 0)) || (b.disc - a.disc) || (a.sale - b.sale);
+        }
         if (sortBy === "priceAsc") return a.sale - b.sale;
         if (sortBy === "priceDesc") return b.sale - a.sale;
         return b.disc - a.disc || a.sale - b.sale;
@@ -206,22 +276,35 @@
       els.status.textContent =
         `Näytetään ${list.length} / ${rawData.items.length} tuotetta (${breakdown}) • Päivitetty: ${updated}`;
 
-      els.results.innerHTML = list.map(item => `
-        <a class="card" href="${item.link}" target="_blank" rel="noopener">
-          <div class="img-wrap">
-            <span class="badge">-${item.disc}%</span>
-            <span class="shop-tag ${shopClass(item.shop)}">${item.shop}</span>
-            ${item.img ? `<img src="${item.img}" loading="lazy" alt="">` : ""}
-          </div>
-          <div class="info">
-            <div class="title">${item.name}</div>
-            <div class="prices">
-              <span class="sale">${item.sale.toFixed(2)} €</span>
-              ${item.reg > item.sale ? `<span class="reg">${item.reg.toFixed(2)} €</span>` : ""}
+      const nowMs = Date.now();
+      const dayMs = 24 * 60 * 60 * 1000;
+
+      els.results.innerHTML = list.map(item => {
+        const seenMs = Date.parse(item.first_seen || "");
+        const isNew = !Number.isNaN(seenMs) && (nowMs - seenMs) < dayMs;
+        const cat = item.category || "Muut";
+        const seenStr = formatShortDate(item.first_seen);
+        const metaText = seenStr ? `${cat} • ${seenStr}` : cat;
+
+        return `
+          <a class="card" href="${esc(item.link)}" target="_blank" rel="noopener">
+            <div class="img-wrap">
+              <span class="badge">-${item.disc}%</span>
+              <span class="shop-tag ${shopClass(item.shop)}">${esc(item.shop)}</span>
+              ${isNew ? `<span class="new-tag">UUSI</span>` : ""}
+              ${item.img ? `<img src="${esc(item.img)}" loading="lazy" alt="">` : ""}
             </div>
-          </div>
-        </a>
-      `).join("");
+            <div class="info">
+              <div class="meta">${esc(metaText)}</div>
+              <div class="title">${esc(item.name)}</div>
+              <div class="prices">
+                <span class="sale">${item.sale.toFixed(2)} €</span>
+                ${item.reg > item.sale ? `<span class="reg">${item.reg.toFixed(2)} €</span>` : ""}
+              </div>
+            </div>
+          </a>
+        `;
+      }).join("");
     }
 
     Object.values(els).forEach(el => {
@@ -238,6 +321,7 @@
       })
       .then(data => {
         rawData = data;
+        populateCategories(rawData.items || []);
         render();
       })
       .catch(err => {
