@@ -65,7 +65,7 @@ CATEGORY_RULES = [
     ),
     (
         "Auto & moto",
-        r"rengas|vanne|kypärä|ajotakki|ajohousu|ajokenkä|ajohanska|crossi|mopo|moottoripyörä|skootteri|mönkijä|moottorikelkka|sylinteri|kaasutin|mäntä|ratas|jarru|iskunvaimennin|kytkin|sytytystulppa|suutin|moottoriöljy|hydrauliöljy|autolaturi|istuinlämmit|lisävalo|invertteri|akkulaturi|apukäynnist|autoshampoo|tuulilasi|pyyhkijä|peräkärry|vetokoukku|defa|calix|michelin|pirelli|dunlop|metzeler|dell.?orto|polini|malossi|stage6|\bngk\b|motul|castrol|\bmobil\b|\bklan\b|nexx|alpinestars",
+        r"rengas|vanne|kypärä|ajotakki|ajohousu|ajokenkä|ajohanska|crossi|mopo|moottoripyörä|skootteri|mönkijä|moottorikelkka|sylinteri|kaasutin|mäntä|ratas|jarru|iskunvaimennin|kytkin|sytytystulppa|suutin|moottoriöljy|hydrauliöljy|autolaturi|istuinlämmit|lisävalo|invertteri|akkulaturi|apukäynnist|autoshampoo|tuulilasi|pyyhkijä|peräkärry|vetokoukku|parkkikiekko|defa|calix|michelin|pirelli|dunlop|metzeler|dell.?orto|polini|malossi|stage6|\bngk\b|motul|castrol|\bmobil\b|\bklan\b|nexx|alpinestars",
     ),
     (
         "Työkalut & rakentaminen",
@@ -73,7 +73,7 @@ CATEGORY_RULES = [
     ),
     (
         "Elektroniikka",
-        r"puhelin|tabletti|tietokone|läppäri|näyttö|monitori|näppäimistö|\bhiiri\b|kuulok|kaiutin|televisio|\btv\b|kamera|laturi|kaapeli|\busb\b|\bhdmi\b|adapteri|virtapankki|reititin|kovalevy|\bssd\b|muistikortti|paristo|imuri|kahvinkeitin|vedenkeitin|mikroaaltouuni|leivänpaahdin|tehosekoitin|vatkain|airfryer|vaatehöyrystin|silitysrauta|partakone|hiustenkuiv|suoristus|sähköhammasharja|radio|älykello|panssarilasi|suojakuori|lompakkolaukku|värikasetti|mustepatruuna|tulostin|tietoturvasuoja|samsung|apple|iphone|ipad|\bjbl\b|sony|philips|braun|garmin|polar|logitech|lenovo|asus|acer|duracell|xerox|kensington",
+        r"puhelin|tabletti|tietokone|läppäri|näyttö|monitori|näppäimistö|\bhiiri\b|kuulok|kaiutin|soundbar|televisio|\btv\b|oled|qled|kamera|laturi|kaapeli|\busb\b|\bhdmi\b|adapteri|virtapankki|reititin|mesh|kovalevy|\bssd\b|muistikortti|paristo|imuri|robotti-imuri|kahvinkeitin|vedenkeitin|mikroaaltouuni|leivänpaahdin|tehosekoitin|vatkain|airfryer|jääkaappi|pakastin|pesukone|kuivausrumpu|liesi|uuni|vaatehöyrystin|silitysrauta|partakone|hiustenkuiv|suoristus|sähköhammasharja|radio|älykello|panssarilasi|suojakuori|lompakkolaukku|värikasetti|mustepatruuna|tulostin|tietoturvasuoja|samsung|apple|iphone|ipad|\bjbl\b|sony|philips|braun|garmin|polar|logitech|lenovo|asus|acer|duracell|xerox|kensington|electrolux|miele|siemens|whirlpool|lg\b|point\b|tp-link",
     ),
     (
         "Piha & puutarha",
@@ -85,7 +85,7 @@ CATEGORY_RULES = [
     ),
     (
         "Kauneus & terveys",
-        r"hajuvesi|parfum|\bedp\b|\bedt\b|body mist|vartalosuihke|shampoo|hoitoaine|hius|meikki|huulipuna|ripsiväri|kynsilakka|kasvovoide|seerumi|kasvonaamio|kosteusvoide|deodorantti|saippua|suihkugeeli|kosteuspyyhe|hammastahna|suuvesi|vitamiini|kollageeni|magnesium|ravintolisä|laastari|desinfioi|parran|l300|biozell|lumene|nivea|loreal|essence|savett",
+        r"hajuvesi|parfum|\bedp\b|\bedt\b|body mist|vartalosuihke|shampoo|hoitoaine|hius|meikki|huulipuna|ripsiväri|kynsilakka|kasvovoide|seerumi|kasvonaamio|kosteusvoide|deodorantti|saippua|suihkugeeli|kosteuspyyhe|hammastahna|suuvesi|vitamiini|kollageeni|magnesium|ravintolisä|laastari|desinfioi|parran|epilaattori|l300|biozell|lumene|nivea|loreal|essence|savett",
     ),
     (
         "Vaatteet & kengät",
@@ -129,7 +129,12 @@ WOOCOMMERCE_SHOPS = [
 
 def clean_url(url: str) -> str:
     parts = urlsplit(url)
-    return urlunsplit((parts.scheme, parts.netloc, parts.path.rstrip("/"), "", ""))
+    query = ""
+    if "motonet.fi" in parts.netloc.lower() and parts.query:
+        m = re.search(r"(?:^|&)product=([^&]+)", parts.query)
+        if m:
+            query = f"product={m.group(1)}"
+    return urlunsplit((parts.scheme, parts.netloc, parts.path.rstrip("/"), query, ""))
 
 
 def clean_text(text: str) -> str:
@@ -407,6 +412,24 @@ def scrape_woocommerce_shop(cfg: dict) -> list[dict]:
     return items
 
 
+def dismiss_cookies(page):
+    selectors = [
+        'button:has-text("Hyväksy kaikki")',
+        'button:has-text("Salli kaikki")',
+        'button:has-text("Hyväksy")',
+        'button:has-text("Accept all")',
+    ]
+    for sel in selectors:
+        try:
+            btn = page.locator(sel).first
+            if btn.is_visible(timeout=500):
+                btn.click(timeout=1000)
+                page.wait_for_timeout(400)
+                return
+        except Exception:
+            continue
+
+
 def extract_cards_from_page(page, link_selector: str) -> list[dict]:
     return page.evaluate(
         """(sel) => {
@@ -414,12 +437,12 @@ def extract_cards_from_page(page, link_selector: str) -> list[dict]:
             const anchors = Array.from(document.querySelectorAll(sel));
             const cardSet = new Set();
 
-            const hasPrice = (t) => t.includes('€') || t.includes('EUR') || t.includes(',-');
+            const hasPrice = (t) => t.includes('€') || t.includes('EUR') || t.includes(',-') || /\\b\\d+,\\d{2}\\b/.test(t);
             const isBadTitle = (s) => {
                 const t = (s || '').trim();
                 if (!t || t.length < 3) return true;
-                if (/^(?:-\\s*\\d+\\s*%|lisää|loppuunmyyty|uusi tuote|avattu pakkaus|kunnostettu|vaurioitunut pakkaus|vahingoittunut pakkaus|kosmeettinen vika|myydyimmät|uutuus|loppu|sold out)$/i.test(t)) return true;
-                if (/^[\\d\\s.,€-]+$/.test(t)) return true;
+                if (/^(?:ale\\s*-?\\d+\\s*%|ale|-\\s*\\d+\\s*%|tarjous|outlet|kanta-asiakastarjous|lisää|lisää ostoskoriin|katso tuote|loppuunmyyty|uusi tuote|avattu pakkaus|kunnostettu|vaurioitunut pakkaus|vahingoittunut pakkaus|kosmeettinen vika|myydyimmät|uutuus|loppu|sold out|click\\s*&\\s*collect.*|varastossa.*|säästä.*)\$/i.test(t)) return true;
+                if (/^[\\d\\s.,€-]+\$/.test(t)) return true;
                 return false;
             };
 
@@ -480,19 +503,11 @@ def extract_cards_from_page(page, link_selector: str) -> list[dict]:
     )
 
 
-def parse_extracted_items(
-    extracted: list[dict],
-    shop_name: str,
-    base_domain: str,
-    seen_links: set,
-    seen_names: set,
-    default_category: str = "Muut",
-    force_category: bool = False,
-) -> list[dict]:
+def parse_extracted_items(extracted: list[dict], shop_name: str, base_domain: str, seen_links: set, seen_names: set) -> list[dict]:
     found = []
     for raw in extracted:
         link = clean_url(urljoin(base_domain, raw["href"]))
-        name = clean_text(raw["name"])[:140]
+        name = raw["name"][:140].strip()
         name_key = name.lower()
 
         if not name or not link or link in seen_links or name_key in seen_names:
@@ -535,14 +550,9 @@ def parse_extracted_items(
             seen_links.add(link)
             seen_names.add(name_key)
             in_stock = not bool(re.search(r"loppu|ei saatavilla|sold out", text, re.I))
-            category = (
-                default_category
-                if force_category
-                else classify_category(name, default=default_category)
-            )
             found.append({
                 "shop": shop_name,
-                "category": category,
+                "category": classify_category(name, link),
                 "name": name,
                 "disc": disc,
                 "sale": round(sale, 2),
@@ -562,7 +572,7 @@ def scrape_playwright_shops() -> dict[str, list[dict]]:
             "selector": 'a[href*="/verkkokauppa/"]',
             "max_pages": MAX_PAGES_KARKKAINEN,
             "urls": [
-                {"url": "https://www.karkkainen.com/verkkokauppa/outlet-tuotteet", "mode": "offset", "step": 48},
+                ("https://www.karkkainen.com/verkkokauppa/outlet-tuotteet", "offset", 48),
             ],
         },
         {
@@ -571,31 +581,7 @@ def scrape_playwright_shops() -> dict[str, list[dict]]:
             "selector": 'a[href*="/fi/product/"], a[href*="/fi/outlet/yksittaiskappaleet/"]',
             "max_pages": 5,
             "urls": [
-                {"url": "https://www.verkkokauppa.com/fi/outlet/", "mode": "page", "step": 1},
-            ],
-        },
-        {
-            "name": "Outlet PC",
-            "domain": "https://outlet-pc.com",
-            "selector": 'a[href*="/products/"]',
-            "max_scrolls": 15,
-            "urls": [
-                {
-                    "url": "https://outlet-pc.com/FI/collections/panales-desechables",
-                    "mode": "scroll",
-                    "default_category": "Lapset & vauvat",
-                    "force_category": True,
-                },
-                {
-                    "url": "https://outlet-pc.com/FI/collections/supermercado",
-                    "mode": "scroll",
-                    "default_category": "Elintarvikkeet",
-                },
-                {
-                    "url": "https://outlet-pc.com/FI/collections/bricolaje-y-jardin",
-                    "mode": "scroll",
-                    "default_category": "Työkalut & rakentaminen",
-                },
+                ("https://www.verkkokauppa.com/fi/outlet/", "page", 1),
             ],
         },
     ]
@@ -616,80 +602,17 @@ def scrape_playwright_shops() -> dict[str, list[dict]]:
             seen_links = set()
             seen_names = set()
             max_pages = cfg.get("max_pages", 10)
-            max_scrolls = cfg.get("max_scrolls", 12)
 
-            for entry in cfg["urls"]:
-                base_url = entry["url"]
-                mode = entry.get("mode", "page")
-                step = entry.get("step", 1)
-                default_cat = entry.get("default_category", "Muut")
-                force_cat = bool(entry.get("force_category", False))
-
-                if mode == "scroll":
-                    print(f"[{shop}] Haetaan (scroll): {base_url}")
-                    try:
-                        page.goto(base_url, wait_until="domcontentloaded", timeout=35000)
-                        page.wait_for_timeout(3000)
-
-                        prev_count = 0
-                        stagnant = 0
-                        for s_idx in range(max_scrolls):
-                            cur_count = page.locator(cfg["selector"]).count()
-                            if cur_count <= prev_count and s_idx > 0:
-                                stagnant += 1
-                                if stagnant >= 2:
-                                    break
-                            else:
-                                stagnant = 0
-                                prev_count = cur_count
-
-                            page.evaluate(
-                                """(sel) => {
-                                    const els = document.querySelectorAll(sel);
-                                    if (els.length > 0) {
-                                        els[els.length - 1].scrollIntoView({ behavior: 'instant', block: 'end' });
-                                    }
-                                    window.scrollBy(0, 600);
-                                }""",
-                                cfg["selector"],
-                            )
-                            page.wait_for_timeout(1800)
-
-                        extracted = extract_cards_from_page(page, cfg["selector"])
-                        if not extracted:
-                            print(f"[{shop} DEBUG] Title: {page.title()!r} | URL: {page.url}")
-                            continue
-
-                        new_items = parse_extracted_items(
-                            extracted,
-                            shop,
-                            cfg["domain"],
-                            seen_links,
-                            seen_names,
-                            default_category=default_cat,
-                            force_category=force_cat,
-                        )
-                        results_by_shop[shop].extend(new_items)
-                        print(
-                            f"[{shop}] Kortteja: {len(extracted)}, uusia ≥{MIN_DISCOUNT_SAVE}%: "
-                            f"{len(new_items)} (yht. {len(results_by_shop[shop])})"
-                        )
-                        if len(new_items) == 0:
-                            sample = extracted[0]["text"].replace("\n", " | ")[:160]
-                            print(f"[{shop} SAMPLE] {sample}")
-                    except Exception as e:
-                        print(f"[{shop}] Virhe sivulla {base_url}: {e}")
-                    continue
-
+            for base_url, param_name, step in cfg["urls"]:
                 empty_streak = 0
                 for idx in range(max_pages):
                     if idx == 0:
                         url = base_url
-                    elif mode == "offset":
+                    elif param_name == "offset":
                         url = f"{base_url}?offset={idx * step}"
                     else:
                         sep = "&" if "?" in base_url else "?"
-                        url = f"{base_url}{sep}{mode}={idx + 1}"
+                        url = f"{base_url}{sep}{param_name}={idx + 1}"
 
                     print(f"[{shop}] Haetaan: {url}")
                     try:
@@ -703,20 +626,9 @@ def scrape_playwright_shops() -> dict[str, list[dict]]:
                             print(f"[{shop} DEBUG] Title: {page.title()!r} | URL: {page.url}")
                             break
 
-                        new_items = parse_extracted_items(
-                            extracted,
-                            shop,
-                            cfg["domain"],
-                            seen_links,
-                            seen_names,
-                            default_category=default_cat,
-                            force_category=force_cat,
-                        )
+                        new_items = parse_extracted_items(extracted, shop, cfg["domain"], seen_links, seen_names)
                         results_by_shop[shop].extend(new_items)
-                        print(
-                            f"[{shop}] Kortteja: {len(extracted)}, uusia ≥{MIN_DISCOUNT_SAVE}%: "
-                            f"{len(new_items)} (yht. {len(results_by_shop[shop])})"
-                        )
+                        print(f"[{shop}] Kortteja: {len(extracted)}, uusia ≥{MIN_DISCOUNT_SAVE}%: {len(new_items)} (yht. {len(results_by_shop[shop])})")
 
                         if idx == 0 and extracted and len(new_items) == 0:
                             sample = extracted[0]["text"].replace("\n", " | ")[:160]
@@ -899,4 +811,3 @@ def main():
 
 if __name__ == "__main__":
     main()
-    
