@@ -65,23 +65,23 @@ CATEGORY_RULES = [
     ),
     (
         "Auto & moto",
-        r"rengas|vanne|kypärä|ajotakki|ajohousu|ajokenkä|ajohanska|crossi|mopo|moottoripyörä|skootteri|mönkijä|moottorikelkka|sylinteri|kaasutin|mäntä|ratas|jarru|iskunvaimennin|kytkin|sytytystulppa|suutin|moottoriöljy|hydrauliöljy|autolaturi|istuinlämmit|lisävalo|invertteri|akkulaturi|apukäynnist|autoshampoo|tuulilasi|pyyhkijä|peräkärry|vetokoukku|parkkikiekko|defa|calix|michelin|pirelli|dunlop|metzeler|dell.?orto|polini|malossi|stage6|\bngk\b|motul|castrol|\bmobil\b|\bklan\b|nexx|alpinestars",
+        r"rengas|vanne|kypärä|ajotakki|ajohousu|ajokenkä|ajohanska|crossi|mopo|moottoripyörä|skootteri|mönkijä|moottorikelkka|sylinteri|kaasutin|mäntä|ratas|jarru|iskunvaimennin|kytkin|sytytystulppa|suutin|moottoriöljy|hydrauliöljy|lasinpesuneste|jäähdytinneste|autolaturi|istuinlämmit|lisävalo|invertteri|akkulaturi|apukäynnist|autoshampoo|tuulilasi|pyyhkijä|peräkärry|vetokoukku|parkkikiekko|automotive|defa|calix|michelin|pirelli|dunlop|metzeler|dell.?orto|polini|malossi|stage6|\bngk\b|motul|motox|castrol|\bmobil\b|\bklan\b|nexx|alpinestars",
     ),
     (
         "Työkalut & rakentaminen",
-        r"porakone|poravasara|akkupora|kulmahioma|hiomakone|sirkkeli|pistosaha|puukkosaha|moottorisaha|ketjusaha|naulain|kompressori|hitsaus|plasma|hylsysarja|ruuvimeisseli|jakoavain|momenttiavain|työkalu|poranterä|sahanterä|reikäsaha|teräketju|tikkaat|rakennusteline|silikoni|uretaani|pikaliima|ruuvi|mutteri|automaali|seinämaali|pohjamaali|kattomaali|lakka|työhousu|työtakki|työhaalari|riipputasku|turvakenkä|suojakäsine|työvalo|otsalamppu|taskulamppu|aggregaatti|painepesuri|teollisuusimuri|tunkki|vinssi|kuormaliina|makita|dewalt|bosch|milwaukee|ryobi|einhell|jonköping|robota|bahco|hikoki",
+        r"porakone|poravasara|akkupora|kulmahioma|hiomakone|sirkkeli|pistosaha|puukkosaha|moottorisaha|ketjusaha|naulain|kompressori|hitsaus|plasma|hylsysarja|ruuvimeisseli|jakoavain|momenttiavain|vasara|kirves|työkalu|poranterä|sahanterä|reikäsaha|teräketju|tikkaat|rakennusteline|silikoni|uretaani|pikaliima|pakkausteippi|maalarinteippi|ilmastointiteippi|ruuvi|mutteri|automaali|seinämaali|pohjamaali|kattomaali|lakka|työhousu|työtakki|työhaalari|riipputasku|turvakenkä|suojakäsine|työvalo|otsalamppu|otsavalaisin|taskulamppu|aggregaatti|painepesuri|teollisuusimuri|tunkki|vinssi|kuormaliina|makita|dewalt|bosch|milwaukee|ryobi|einhell|jonköping|robota|bahco|hikoki|fiskars",
     ),
     (
         "Elektroniikka",
-        r"puhelin|tabletti|tietokone|läppäri|näyttö|monitori|näppäimistö|\bhiiri\b|kuulok|kaiutin|soundbar|televisio|\btv\b|oled|qled|kamera|laturi|kaapeli|\busb\b|\bhdmi\b|adapteri|virtapankki|reititin|mesh|kovalevy|\bssd\b|muistikortti|paristo|imuri|robotti-imuri|kahvinkeitin|vedenkeitin|mikroaaltouuni|leivänpaahdin|tehosekoitin|vatkain|airfryer|jääkaappi|pakastin|pesukone|kuivausrumpu|liesi|uuni|vaatehöyrystin|silitysrauta|partakone|hiustenkuiv|suoristus|sähköhammasharja|radio|älykello|panssarilasi|suojakuori|lompakkolaukku|värikasetti|mustepatruuna|tulostin|tietoturvasuoja|samsung|apple|iphone|ipad|\bjbl\b|sony|philips|braun|garmin|polar|logitech|lenovo|asus|acer|duracell|xerox|kensington|electrolux|miele|siemens|whirlpool|lg\b|point\b|tp-link",
+        r"puhelin|tabletti|tietokone|läppäri|näyttö|monitori|näppäimistö|\bhiiri\b|kuulok|kaiutin|soundbar|televisio|\btv\b|oled|qled|kamera|laturi|kaapeli|\busb\b|\bhdmi\b|adapteri|virtapankki|reititin|mesh|kovalevy|\bssd\b|muistikortti|paristo|palovaroitin|imuri|robotti-imuri|kahvinkeitin|vedenkeitin|mikroaaltouuni|leivänpaahdin|tehosekoitin|vatkain|airfryer|jääkaappi|pakastin|pesukone|kuivausrumpu|liesi|uuni|vaatehöyrystin|silitysrauta|partakone|hiustenkuiv|suoristus|sähköhammasharja|radio|älykello|panssarilasi|suojakuori|lompakkolaukku|värikasetti|mustepatruuna|tulostin|tietoturvasuoja|samsung|apple|iphone|ipad|\bjbl\b|sony|philips|braun|garmin|polar|logitech|lenovo|asus|acer|duracell|xerox|kensington|electrolux|miele|siemens|whirlpool|\blg\b|\bpoint\b|tp-link",
     ),
     (
         "Piha & puutarha",
-        r"puutarha|ruohonleikkuri|trimmeri|pensasleikkuri|lehtipuhallin|oksasilppuri|halkomakone|klapi|lumikola|lumilapio|lannoite|siemen|rikkakasv|roundup|grilli|savustin|terassi|paviljonki|uppopumppu|vesiautomaatti|kastelu|puutarhaletku|hyttys|linnunruoka|koiran|kissan|lemmik",
+        r"puutarha|ruohonleikkuri|trimmeri|pensasleikkuri|lehtipuhallin|oksasilppuri|halkomakone|klapi|lumikola|lumilapio|lannoite|siemen|rikkakasv|roundup|grilli|savustin|terassi|paviljonki|uppopumppu|vesiautomaatti|kastelu|puutarhaletku|hyttys|linnunruoka|koiran|kissan|lemmik|mtx garden",
     ),
     (
         "Vapaa-aika & urheilu",
-        r"retki|teltta|makuupussi|makuualusta|termos|puukko|reppu|rinkka|kalastus|vaappu|jigi|virveli|pilkki|kaira|vene|köysi|ankkuri|polkupyörä|pyöräily|suksi|lumikenkä|pulkka|potkukelkka|rattikelkka|luistin|kuntoilu|jooga|käsipaino|kahvakuula|niskakeinu|metsästys|kiikari|kompassi|rapala|trangia",
+        r"retki|teltta|makuupussi|makuualusta|termos|puukko|reppu|rinkka|kalastus|kalastajan|vaappu|jigi|virveli|pilkki|kaira|vene|köysi|ankkuri|polkupyörä|pyöräily|suksi|lumikenkä|pulkka|potkukelkka|rattikelkka|luistin|kuntoilu|jooga|käsipaino|kahvakuula|niskakeinu|metsästys|kiikari|kompassi|varpaanlämmitin|kädenlämmitin|sytytyspuss|rapala|westin|trangia",
     ),
     (
         "Kauneus & terveys",
@@ -97,7 +97,7 @@ CATEGORY_RULES = [
     ),
     (
         "Elintarvikkeet",
-        r"\bhillo\b|hillot\b|marmeladi|grillimakkara|lauantaimakkara|lenkkimakkara|metwursti|salami|nakki|\blaku(?:t|ja|pussi)?\b|lakritsi|karkki|makeinen|makeiset|suklaa|sipsi|perunalastu|pähkinä|\bkahvi\b|suodatinkahvi|papukahvi|pikakahvi|teepussi|irtotee|yrttitee|vihreä tee|musta tee|jäätee|\bmehu\b|pillimehu|tuoremehu|täysmehu|mehutiiviste|limsa|virvoitusjuoma|energiajuoma|urheilujuoma|\bkeksi\b|\bkeksit\b|täytekeksi|kaurakeksi|salaatinkastike|ketsuppi|sinappi|majoneesi|mausteseos|pastilli|purukumi|elintarvike|kylmäsavu|savupaisti|palvipaisti|\bkinkku\b|\bjuusto\b|proteiinipatukka|säilyke|tonnikala|pasta|oliiviöljy",
+        r"\bhillo\b|hillot\b|marmeladi|grillimakkara|lauantaimakkara|lenkkimakkara|metwursti|salami|nakki|\blaku(?:t|ja|pussi)?\b|lakritsi|karkki|makeinen|makeiset|suklaa|patukka|tupla\b|kismet\b|dumle\b|pätkis\b|geisha\b|toblerone|marabou|fazer|daim\b|nappirulla|sipsi|perunalastu|pähkinä|\bkahvi\b|suodatinkahvi|papukahvi|pikakahvi|teepussi|irtotee|yrttitee|vihreä tee|musta tee|jäätee|\bmehu\b|pillimehu|tuoremehu|täysmehu|mehutiiviste|limsa|virvoitusjuoma|energiajuoma|urheilujuoma|\bkeksi\b|\bkeksit\b|täytekeksi|kaurakeksi|salaatinkastike|ketsuppi|sinappi|majoneesi|mausteseos|pastilli|purukumi|elintarvike|kylmäsavu|savupaisti|palvipaisti|\bkinkku\b|\bjuusto\b|proteiinipatukka|säilyke|tonnikala|pasta|oliiviöljy",
     ),
 ]
 
@@ -152,6 +152,26 @@ def parse_price(text: str) -> float:
         return float(val)
     except ValueError:
         return 0.0
+
+
+def parse_power_price(text: str) -> float:
+    if not text:
+        return 0.0
+    s = text.replace("\xa0", " ").strip()
+    s = re.sub(r"säästä.*?(?:%|€|eur)", " ", s, flags=re.I)
+    s = re.sub(r"(?:€|eur|,-)", "", s, flags=re.I).strip()
+    # Yhdistä tuhaterotin (esim. "1 549" -> "1549")
+    s = re.sub(r"(\d)\s+(\d{3})(?!\d)", r"\1\2", s)
+    # Desimaalit pilkulla/pisteellä tai yläindeksissä välilyönnin/rivinvaihdon jälkeen (esim. "19 90", "19\n90", "19 ,90")
+    m = re.match(r"^(\d+)\s*[.,]\s*(\d{2})$", s)
+    if not m:
+        m = re.match(r"^(\d+)\s+(\d{2})$", s)
+    if m:
+        return float(f"{m.group(1)}.{m.group(2)}")
+    m = re.match(r"^(\d+)$", s)
+    if m:
+        return float(m.group(1))
+    return 0.0
 
 
 def classify_category(
@@ -441,16 +461,16 @@ def extract_cards_from_page(page, link_selector: str) -> list[dict]:
             const isBadTitle = (s) => {
                 const t = (s || '').trim();
                 if (!t || t.length < 3) return true;
-                if (/^(?:ale\\s*-?\\d+\\s*%|ale|-\\s*\\d+\\s*%|tarjous|outlet|kanta-asiakastarjous|lisää|lisää ostoskoriin|katso tuote|loppuunmyyty|uusi tuote|avattu pakkaus|kunnostettu|vaurioitunut pakkaus|vahingoittunut pakkaus|kosmeettinen vika|myydyimmät|uutuus|loppu|sold out|click\\s*&\\s*collect.*|varastossa.*|säästä.*)$/i.test(t)) return true;
+                if (/^(?:ale\\s*-?\\d+\\s*%|ale|-\\s*\\d+\\s*%|tarjous|outlet|varastontyhjennys|varaston-?\\s*tyhjennys|kanta-asiakastarjous|kanta-asiakasetu|kanta-asiakkaille|tallenna|lisää vertailuun|tuoteseloste|lisää|lisää ostoskoriin|katso tuote|loppuunmyyty|uusi tuote|avattu pakkaus|kunnostettu|vaurioitunut pakkaus|vahingoittunut pakkaus|kosmeettinen vika|myydyimmät|uutuus|loppu|sold out|click\\s*&\\s*collect.*|varastossa.*|säästä.*)$/i.test(t)) return true;
                 if (/^[\\d\\s.,€-]+$/.test(t)) return true;
                 return false;
             };
 
             for (const a of anchors) {
-                let card = a.closest('article, li, [class*="product"], [class*="Product"], [class*="card"], [class*="Card"], [class*="item"], [class*="Item"]');
+                let card = a.closest('pwr-product-item, pwr-product-item-v2, article, li, [class*="product-item"], [class*="ProductItem"], [class*="product"], [class*="Product"], [class*="card"], [class*="Card"], [class*="item"], [class*="Item"]');
                 if (!card || !hasPrice(card.innerText || '')) {
                     let el = a.parentElement;
-                    for (let depth = 0; depth < 5 && el && el !== document.body; depth++) {
+                    for (let depth = 0; depth < 8 && el && el !== document.body; depth++) {
                         if (hasPrice(el.innerText || '')) {
                             const uniqHrefs = new Set(Array.from(el.querySelectorAll(sel)).map(x => x.href));
                             if (uniqHrefs.size === 1) {
@@ -470,6 +490,17 @@ def extract_cards_from_page(page, link_selector: str) -> list[dict]:
                 const href = a.href || '';
                 const imgEl = card.querySelector('img');
                 const img = imgEl ? (imgEl.currentSrc || imgEl.src || imgEl.getAttribute('data-src') || '') : '';
+
+                const pwrPriceEl = card.querySelector('pwr-price');
+                const domPrice = pwrPriceEl ? (pwrPriceEl.innerText || '').trim() : '';
+
+                const cartBtn = Array.from(card.querySelectorAll('button')).find(b => {
+                    const label = ((b.innerText || '') + ' ' + (b.getAttribute('aria-label') || '')).trim();
+                    return /^(?:lisää|osta)$/i.test(label) || /lisää\\s+ostoskoriin/i.test(label);
+                });
+                const canAddToCart = cartBtn
+                    ? (!cartBtn.disabled && cartBtn.getAttribute('aria-disabled') !== 'true')
+                    : null;
 
                 let name = '';
                 const titleEl = card.querySelector('h2, h3, h4, [class*="name"], [class*="Name"], [class*="title"], [class*="Title"]');
@@ -495,12 +526,34 @@ def extract_cards_from_page(page, link_selector: str) -> list[dict]:
                     }
                 }
 
-                results.push({ href, name, img, text });
+                results.push({ href, name, img, text, canAddToCart, domPrice });
             }
             return results;
         }""",
         link_selector,
     )
+
+
+def extract_prices_from_text(price_text: str) -> list[float]:
+    price_matches = re.findall(r"(\d[\d\s]*[.,]\d{2})\s*€|(\d[\d\s]*)\s*(?:€|,-)", price_text)
+    prices = []
+    for m1, m2 in price_matches:
+        val = parse_price(m1 or m2)
+        if val > 0:
+            prices.append(val)
+
+    if len(prices) < 2:
+        bare_matches = re.findall(
+            r"(?<!\d)(\d{1,4},\d{2})(?!\s*(?:l\b|ml\b|dl\b|kg\b|g\b|m\b|cm\b|mm\b|v\b|w\b|a\b|ah\b|bar\b|kpl\b|%))",
+            price_text,
+            flags=re.I,
+        )
+        for bm in bare_matches:
+            val = parse_price(bm)
+            if val > 0:
+                prices.append(val)
+
+    return sorted(set(prices))
 
 
 def parse_extracted_items(
@@ -513,6 +566,8 @@ def parse_extracted_items(
     force_category: bool = False,
 ) -> list[dict]:
     found = []
+    unit_words = r"(?:kpl|pkt|paketti|pakettia|pr|paria|plo|pulloa|tlk|tölkkiä|rll|rullaa|pss|pussia|rasiaa|ltk)"
+
     for raw in extracted:
         link = clean_url(urljoin(base_domain, raw["href"]))
         name = clean_text(raw["name"])[:140]
@@ -524,64 +579,218 @@ def parse_extracted_items(
             continue
 
         text = raw["text"].replace("\xa0", " ")
+        price_region = re.sub(re.escape(name), " ", text, count=1, flags=re.I)
 
-        disc_match = re.search(r"-\s*(\d{1,2})\s*%", text)
-        disc = int(disc_match.group(1)) if disc_match else 0
+        sale, reg, disc = 0.0, 0.0, 0
+        display_name = name
 
-        save_match = re.search(r"säästä\s*(\d[\d\s]*(?:[.,]\d{2})?)", text, re.I)
-        saved_eur = parse_price(save_match.group(1)) if save_match else 0.0
+        if shop_name == "Power":
+            # 1. Alennusprosentti ("SÄÄSTÄ 54 %" tai "-54 %")
+            m_disc = re.search(
+                r"(?:säästä|ale)\s*(\d{1,2})\s*%|-\s*(\d{1,2})\s*%",
+                price_region,
+                re.I,
+            )
+            if m_disc:
+                disc = int(m_disc.group(1) or m_disc.group(2))
 
-        price_text = re.sub(
-            r"\d[\d\s]*(?:[.,]\d{2})?\s*(?:€|eur)\s*/\s*(?:kk|kg|l|litra|kpl|m2?|pkt)\b",
-            " ",
-            text,
-            flags=re.I,
-        )
-        price_text = re.sub(
-            r"säästä\s*\d[\d\s]*(?:[.,]\d{2})?\s*(?:€|eur|,-)?",
-            " ",
-            price_text,
-            flags=re.I,
-        )
+            # 2. Euromääräinen säästö ("Säästä 460 €" / "Säästä 49,10 €", ei "%")
+            m_save = re.search(
+                r"säästä\s*(\d[\d\s]*(?:[.,]\d{2})?)\s*(?:€|eur|,-)(?!\s*%)",
+                price_region,
+                re.I,
+            )
+            saved_eur = parse_price(m_save.group(1)) if m_save else 0.0
 
-        price_matches = re.findall(r"(\d[\d\s]*[.,]\d{2})\s*€|(\d[\d\s]*)\s*(?:€|,-)", price_text)
-        prices = []
-        for m1, m2 in price_matches:
-            val = parse_price(m1 or m2)
-            if val > 0:
-                prices.append(val)
+            # 3. Normaalihinta / 30 pv alin hinta
+            reg_matches = re.findall(
+                r"(?:aiempi\s+hinta|alin\s+hinta[^:\n]*|norm\.?\s*hinta|norm\.)\s*:?\s*(\d[\d\s]*(?:[.,]\d{2})?)\s*€",
+                price_region,
+                flags=re.I,
+            )
+            reg_vals = [parse_price(x) for x in reg_matches if parse_price(x) > 0]
+            if reg_vals:
+                reg = max(reg_vals)
 
-        if len(prices) < 2:
-            bare_matches = re.findall(
-                r"(?<!\d)(\d{1,4},\d{2})(?!\s*(?:l\b|ml\b|dl\b|kg\b|g\b|m\b|cm\b|mm\b|v\b|w\b|a\b|ah\b|bar\b|kpl\b|%))",
+            # 4. Alehinta pwr-price-elementistä tai suoraan Säästä-tekstin perästä
+            dom_sale = parse_power_price(raw.get("domPrice") or "")
+            if dom_sale > 0:
+                sale = dom_sale
+            else:
+                m_after = re.search(
+                    r"säästä\s+\d[\d\s.,]*\s*(?:%|€|eur)\s+(\d+(?:\s+\d{3})*(?:(?:\s*,\s*|\s+|\.)\d{2})?)",
+                    price_region,
+                    flags=re.I,
+                )
+                if m_after:
+                    sale = parse_power_price(m_after.group(1))
+
+            # 5. Täydennä puuttuva ale- tai normaalihinta
+            if sale <= 0 and reg > 0:
+                if saved_eur > 0 and reg > saved_eur:
+                    sale = round(reg - saved_eur, 2)
+                elif disc > 0:
+                    sale = round(reg * (1 - disc / 100), 2)
+
+            if reg <= 0 and sale > 0:
+                if saved_eur > 0:
+                    reg = round(sale + saved_eur, 2)
+                elif disc > 0:
+                    reg = round(sale / (1 - disc / 100), 2)
+
+            # Myymälä-outletin varapolku, jos kortissa on kaksi tavallista €-hintaa ilman Säästä-lappua
+            if sale <= 0 and reg <= 0:
+                clean_p = re.sub(
+                    r"säästä\s*\d[\d\s]*(?:[.,]\d{2})?\s*(?:€|eur|,-|%)",
+                    " ",
+                    price_region,
+                    flags=re.I,
+                )
+                prices = extract_prices_from_text(clean_p)
+                if len(prices) >= 2:
+                    sale = prices[0]
+                    reg = prices[-1]
+
+            if reg > sale > 0:
+                if disc == 0:
+                    disc = round((1 - sale / reg) * 100)
+            elif reg > 0 and sale >= reg:
+                disc = 0
+        else:
+            disc_match = re.search(
+                r"(?:säästä|ale)\s*(\d{1,2})\s*%|-\s*(\d{1,2})\s*%",
+                price_region,
+                re.I,
+            )
+            if disc_match:
+                disc = int(disc_match.group(1) or disc_match.group(2))
+
+            save_match = re.search(
+                r"säästä\s*(\d[\d\s]*(?:[.,]\d{2})?)\s*(?:€|eur|,-)(?!\s*%)",
+                price_region,
+                re.I,
+            )
+            saved_eur = parse_price(save_match.group(1)) if save_match else 0.0
+
+            # Tunnista paljousalennukset (esim. "7,99 € / 3 kpl" tai "3 kpl 7,99 €")
+            bulk_price, bulk_qty, bulk_span = 0.0, 0, None
+            m_bulk = re.search(
+                rf"(?:(\d[\d\s]*(?:[.,]\d{{2}})?)\s*(?:€|eur|,-)|(\d[\d\s]*,\d{{2}}))\s*/\s*(\d+)\s*{unit_words}\b",
+                price_region,
+                flags=re.I,
+            )
+            if m_bulk:
+                qty_cand = int(m_bulk.group(3))
+                if 2 <= qty_cand <= 24:
+                    bulk_price = parse_price(m_bulk.group(1) or m_bulk.group(2))
+                    bulk_qty = qty_cand
+                    bulk_span = m_bulk.span()
+            else:
+                m_bulk = re.search(
+                    rf"\b(\d+)\s*{unit_words}\s*(?:/|yht\.?|yhteensä|vain|nyt)?\s*(?:(\d[\d\s]*(?:[.,]\d{{2}})?)\s*(?:€|eur|,-)|(\d[\d\s]*,\d{{2}}))",
+                    price_region,
+                    flags=re.I,
+                )
+                if m_bulk:
+                    qty_cand = int(m_bulk.group(1))
+                    if 2 <= qty_cand <= 12:
+                        bulk_price = parse_price(m_bulk.group(2) or m_bulk.group(3))
+                        bulk_qty = qty_cand
+                        bulk_span = m_bulk.span()
+
+            price_text = price_region
+            if bulk_span:
+                price_text = price_text[:bulk_span[0]] + " " + price_text[bulk_span[1]:]
+
+            price_text = re.sub(
+                r"\(\s*\d[\d\s]*(?:[.,]\d{2})?\s*(?:€|eur)\s*/\s*[^)]+\)",
+                " ",
                 price_text,
                 flags=re.I,
             )
-            for bm in bare_matches:
-                val = parse_price(bm)
-                if val > 0:
-                    prices.append(val)
+            price_text = re.sub(
+                r"\d[\d\s]*(?:[.,]\d{2})?\s*(?:€|eur)\s*/\s*(?:kk|kg|l|litra|m2?)\b",
+                " ",
+                price_text,
+                flags=re.I,
+            )
+            price_text = re.sub(
+                r"säästä\s*\d[\d\s]*(?:[.,]\d{2})?\s*(?:€|eur|,-|%)",
+                " ",
+                price_text,
+                flags=re.I,
+            )
 
-        prices = sorted(set(prices))
+            if bulk_qty >= 2 and bulk_price > 0:
+                other_prices = extract_prices_from_text(price_text)
+                unit_sale = bulk_price / bulk_qty
+                unit_candidates = [
+                    p for p in other_prices
+                    if (unit_sale + 0.02) < p <= (bulk_price + 0.02)
+                ]
+                bundle_candidates = [p for p in other_prices if p > bulk_price + 0.02]
 
-        sale, reg = 0.0, 0.0
-        if len(prices) >= 2:
-            sale = prices[0]
-            reg = prices[-1]
-            if disc == 0 and reg > sale:
-                disc = round((1 - sale / reg) * 100)
-        elif len(prices) == 1:
-            sale = prices[0]
-            if disc > 0:
-                reg = round(sale / (1 - disc / 100), 2)
-            elif saved_eur > 0:
-                reg = round(sale + saved_eur, 2)
-                disc = round((saved_eur / reg) * 100)
+                bundle_reg = 0.0
+                if unit_candidates:
+                    bundle_reg = round(min(unit_candidates) * bulk_qty, 2)
+                elif bundle_candidates:
+                    bundle_reg = max(bundle_candidates)
+
+                if bundle_reg > bulk_price:
+                    sale = bulk_price
+                    reg = bundle_reg
+                    disc = round((1 - sale / reg) * 100)
+                    display_name = f"{name} ({bulk_qty} kpl)"[:140]
+                else:
+                    disc = 0
+            else:
+                price_text = re.sub(
+                    r"\d[\d\s]*(?:[.,]\d{2})?\s*(?:€|eur)\s*/\s*(?:kpl|pkt)\b",
+                    " ",
+                    price_text,
+                    flags=re.I,
+                )
+                prices = extract_prices_from_text(price_text)
+                if len(prices) >= 2:
+                    sale = prices[0]
+                    reg = prices[-1]
+                    if disc == 0 and reg > sale:
+                        disc = round((1 - sale / reg) * 100)
+                elif len(prices) == 1:
+                    sale = prices[0]
+                    if disc > 0:
+                        reg = round(sale / (1 - disc / 100), 2)
+                    elif saved_eur > 0:
+                        reg = round(sale + saved_eur, 2)
+                        disc = round((saved_eur / reg) * 100)
 
         if disc >= MIN_DISCOUNT_SAVE and sale > 0:
             seen_links.add(link)
             seen_names.add(name_key)
-            in_stock = not bool(re.search(r"loppu|ei saatavilla|sold out", text, re.I))
+
+            can_add = raw.get("canAddToCart")
+            has_positive_stock = bool(re.search(
+                r"verkkokaupassa|toimitettavissa|toimitus\s+myymälöistä|toimitus\s+\d|click\s*&\s*collect\s+heti|heti\s+hyllyssä|heti\s+saatavilla|hyllyssä|(?<!ei\s)varastossa(?!\s*:?\s*0\b)",
+                text,
+                re.I,
+            ))
+            has_negative_stock = bool(re.search(
+                r"ei\s+varastossa|loppuunmyyty|tilapäisesti\s+loppu|loppu\s+verkkokaupasta|verkkokaupasta\s+loppu|ei\s+saatavilla|sold\s+out|\bloppu\b",
+                text,
+                re.I,
+            ))
+
+            if can_add is True:
+                in_stock = True
+            elif can_add is False:
+                in_stock = False
+            elif has_positive_stock and not has_negative_stock:
+                in_stock = True
+            elif has_negative_stock:
+                in_stock = False
+            else:
+                in_stock = True
+
             category = (
                 default_category
                 if force_category
@@ -590,7 +799,7 @@ def parse_extracted_items(
             found.append({
                 "shop": shop_name,
                 "category": category,
-                "name": name,
+                "name": display_name,
                 "disc": disc,
                 "sale": round(sale, 2),
                 "reg": round(reg, 2),
@@ -625,35 +834,33 @@ def scrape_playwright_shops() -> dict[str, list[dict]]:
             "name": "Motonet",
             "domain": "https://www.motonet.fi",
             "selector": 'a[href*="/tuote/"]',
-            "max_pages": 8,
+            "max_pages": 10,
             "max_empty": 4,
             "urls": [
                 {"url": "https://www.motonet.fi/tarjoukset", "mode": "page", "extra_query": "pageSize=30"},
-                {"url": "https://www.motonet.fi/tarjoukset/outlet", "mode": "page", "extra_query": "pageSize=30"},
             ],
         },
         {
             "name": "Power",
             "domain": "https://www.power.fi",
             "selector": 'a[href*="/o-"], a[href*="/p-"]',
-            "max_scrolls": 12,
+            "max_scrolls": 20,
             "urls": [
                 {
-                    "url": "https://www.power.fi/myymala/power-oulu-limingantulli/s-4748/",
+                    "url": "https://www.power.fi/outlet/?outlet=%5B4748%5D",
                     "mode": "scroll",
                     "default_category": "Elektroniikka",
                 },
                 {
-                    "url": "https://www.power.fi/tarjoukset/varastontyhjennys/",
+                    "url": "https://www.power.fi/tarjoukset/varastontyhjennys/all/?stock=%5BWebStock%5D",
                     "mode": "scroll",
                     "default_category": "Elektroniikka",
                 },
-                # Jos haluat mukaan myös koko Suomen myymälä-outletit, poista #-merkit alta:
-                # {
-                #     "url": "https://www.power.fi/outlet/",
-                #     "mode": "scroll",
-                #     "default_category": "Elektroniikka",
-                # },
+                {
+                    "url": "https://www.power.fi/tarjoukset/varastontyhjennys/all/?cnc=%5B4748%5D",
+                    "mode": "scroll",
+                    "default_category": "Elektroniikka",
+                },
             ],
         },
         {
@@ -713,7 +920,7 @@ def scrape_playwright_shops() -> dict[str, list[dict]]:
                     print(f"[{shop}] Haetaan (scroll): {base_url}")
                     try:
                         page.goto(base_url, wait_until="domcontentloaded", timeout=35000)
-                        page.wait_for_timeout(3000)
+                        page.wait_for_timeout(3500)
                         dismiss_cookies(page)
 
                         prev_count = 0
@@ -728,7 +935,18 @@ def scrape_playwright_shops() -> dict[str, list[dict]]:
                                 stagnant = 0
                                 prev_count = cur_count
 
-                            clicked_more = False
+                            page.evaluate(
+                                """(sel) => {
+                                    const els = document.querySelectorAll(sel);
+                                    if (els.length > 0) {
+                                        els[els.length - 1].scrollIntoView({ behavior: 'instant', block: 'end' });
+                                    }
+                                    window.scrollBy(0, 600);
+                                }""",
+                                cfg["selector"],
+                            )
+                            page.wait_for_timeout(600)
+
                             for more_sel in (
                                 'button:has-text("Näytä lisää")',
                                 'button:has-text("Lataa lisää")',
@@ -737,29 +955,22 @@ def scrape_playwright_shops() -> dict[str, list[dict]]:
                                 try:
                                     btn = page.locator(more_sel).first
                                     if btn.is_visible(timeout=300):
+                                        btn.scroll_into_view_if_needed(timeout=1000)
                                         btn.click(timeout=1500)
-                                        clicked_more = True
                                         break
                                 except Exception:
                                     continue
 
-                            if not clicked_more:
-                                page.evaluate(
-                                    """(sel) => {
-                                        const els = document.querySelectorAll(sel);
-                                        if (els.length > 0) {
-                                            els[els.length - 1].scrollIntoView({ behavior: 'instant', block: 'end' });
-                                        }
-                                        window.scrollBy(0, 600);
-                                    }""",
-                                    cfg["selector"],
-                                )
                             page.wait_for_timeout(1800)
 
                         extracted = extract_cards_from_page(page, cfg["selector"])
                         if not extracted:
                             print(f"[{shop} DEBUG] Title: {page.title()!r} | URL: {page.url}")
                             continue
+
+                        if shop == "Power":
+                            sample = extracted[0]["text"].replace("\n", " | ")[:220]
+                            print(f"[Power SAMPLE] domPrice={extracted[0].get('domPrice')!r} | {sample}")
 
                         new_items = parse_extracted_items(
                             extracted,
@@ -775,7 +986,7 @@ def scrape_playwright_shops() -> dict[str, list[dict]]:
                             f"[{shop}] Kortteja: {len(extracted)}, uusia ≥{MIN_DISCOUNT_SAVE}%: "
                             f"{len(new_items)} (yht. {len(results_by_shop[shop])})"
                         )
-                        if len(new_items) == 0:
+                        if len(new_items) == 0 and shop != "Power":
                             sample = extracted[0]["text"].replace("\n", " | ")[:160]
                             print(f"[{shop} SAMPLE] {sample}")
                     except Exception as e:
@@ -808,6 +1019,10 @@ def scrape_playwright_shops() -> dict[str, list[dict]]:
                                 print(f"[{shop} DEBUG] Title: {page.title()!r} | URL: {page.url}")
                             break
 
+                        if idx == 0 and shop == "Motonet":
+                            sample = extracted[0]["text"].replace("\n", " | ")[:200]
+                            print(f"[Motonet SAMPLE] canAdd={extracted[0].get('canAddToCart')} | {sample}")
+
                         new_items = parse_extracted_items(
                             extracted,
                             shop,
@@ -823,7 +1038,7 @@ def scrape_playwright_shops() -> dict[str, list[dict]]:
                             f"{len(new_items)} (yht. {len(results_by_shop[shop])})"
                         )
 
-                        if idx == 0 and extracted and len(new_items) == 0:
+                        if idx == 0 and extracted and len(new_items) == 0 and shop != "Motonet":
                             sample = extracted[0]["text"].replace("\n", " | ")[:160]
                             print(f"[{shop} SAMPLE] {sample}")
 
