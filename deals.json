@@ -1,15 +1,15 @@
 {
-  "updated_at": "2026-12-08T06:24:42.257386+00:00",
+  "updated_at": "2026-12-08T07:01:19.973636+00:00",
   "counts": {
     "Säästökuoppa": 83,
     "EMC24": 1075,
     "Moposport": 58,
     "Kärkkäinen": 340,
     "Verkkokauppa.com": 17,
-    "Motonet": 29,
-    "Power": 1,
-    "Outlet PC": 681,
-    "total": 2284
+    "Motonet": 10,
+    "Power": 27,
+    "Outlet PC": 629,
+    "total": 2239
   },
   "items": [
     {
@@ -275,42 +275,6 @@
       "link": "https://outlet-pc.com/FI/products/dove-gel-de-ducha-hidratacion-profunda-55-ml-serum-triple-hidratante-piel-seca-embalaje-deteriorado",
       "img": "https://cdn.shopify.com/s/files/1/0680/4219/5247/files/41Yiw7AR5EL.jpg?v=1769804158&width=240&height=240&pad_color=ffffff",
       "first_seen": "2026-12-06T16:01:09.182916+00:00"
-    },
-    {
-      "shop": "Outlet PC",
-      "category": "Koti & sisustus",
-      "name": "Renova Maxiabsorption Extra XXL Talouspaperirulla valkoinen 28.8 m Vaurioitunut pakkaus",
-      "disc": 90,
-      "sale": 0.99,
-      "reg": 10.0,
-      "inStock": true,
-      "link": "https://outlet-pc.com/FI/products/renova-rollos-de-cocina-maxiabsorption-blanco-triple-1-rollos-de-cocina-embalaje-deteriorado",
-      "img": "https://cdn.shopify.com/s/files/1/0680/4219/5247/files/1477884.jpg?v=1782156155&width=240&height=240&pad_color=ffffff",
-      "first_seen": "2026-12-08T06:01:12.593367+00:00"
-    },
-    {
-      "shop": "Outlet PC",
-      "category": "Elintarvikkeet",
-      "name": "Milka Alppimaitosuklaalevy 125g Vaurioitunut pakkaus (Vanh: 10/09/2027)",
-      "disc": 90,
-      "sale": 0.99,
-      "reg": 10.0,
-      "inStock": true,
-      "link": "https://outlet-pc.com/FI/products/milka-tableta-de-chocolate-con-leche-de-los-alpes-125g-embalaje-deteriorado-cad-10-09-2027",
-      "img": "https://cdn.shopify.com/s/files/1/0680/4219/5247/files/252394_2c26d2b3-474c-4838-85b1-47d360fce2b6.jpg?v=1795121838&width=240&height=240&pad_color=ffffff",
-      "first_seen": "2026-12-08T06:01:12.593367+00:00"
-    },
-    {
-      "shop": "Outlet PC",
-      "category": "Elintarvikkeet",
-      "name": "Fini Chococrunchy Rapeat maissipallot 115g maitosuklaakuorrutteella Vaurioitunut pakkaus (Vanh: 31/05/2028)",
-      "disc": 90,
-      "sale": 0.99,
-      "reg": 10.0,
-      "inStock": true,
-      "link": "https://outlet-pc.com/FI/products/fini-chococrunchy-bolas-de-maiz-crujientes-115g-recubiertas-de-chocolate-con-leche-embalaje-deteriorado-cad-31-05-2028",
-      "img": "https://cdn.shopify.com/s/files/1/0680/4219/5247/files/61uqOnzW00L_99c9d993-f0b4-4d43-af69-ce6f0a3834fc.jpg?v=1793996253&width=240&height=240&pad_color=ffffff",
-      "first_seen": "2026-12-08T06:24:42.257386+00:00"
     },
     {
       "shop": "Outlet PC",
@@ -829,6 +793,18 @@
       "first_seen": "2026-12-08T06:01:12.593367+00:00"
     },
     {
+      "shop": "Power",
+      "category": "Työkalut & rakentaminen",
+      "name": "Bosch BHZKIT1 lisävarustesarja",
+      "disc": 83,
+      "sale": 9.0,
+      "reg": 59.0,
+      "inStock": true,
+      "link": "https://www.power.fi/koti-ja-piha/imurointi-ja-siivous/imurointitarvikkeet/imurin-suulakkeet/bosch-bhzkit1-lisavarustesarja/p-223307",
+      "img": "https://media.power-cdn.net/images/h-48d5b4805d9ebed17caa2252852b6730/products/223307/223307_9_300x300_t_g.webp",
+      "first_seen": "2026-12-08T07:01:19.973636+00:00"
+    },
+    {
       "shop": "Outlet PC",
       "category": "Työkalut & rakentaminen",
       "name": "Vegamall Green-PTX joustava kasvien tukiverkko 2 kpl 60x60cm ja 80x80cm koukuilla",
@@ -987,18 +963,6 @@
     {
       "shop": "Outlet PC",
       "category": "Työkalut & rakentaminen",
-      "name": "50 kappaleen itsekiinnittyvä metallilevysetti matkapuhelimelle magneeteilla",
-      "disc": 80,
-      "sale": 0.99,
-      "reg": 5.0,
-      "inStock": true,
-      "link": "https://outlet-pc.com/FI/products/juego-de-50-placas-de-metal-autoadhesivas-para-telefono-movil-con-imanes",
-      "img": "https://cdn.shopify.com/s/files/1/0680/4219/5247/files/51deGxmeXkL.jpg?v=1793910432&width=240&height=240&pad_color=ffffff",
-      "first_seen": "2026-12-06T06:01:03.295867+00:00"
-    },
-    {
-      "shop": "Outlet PC",
-      "category": "Työkalut & rakentaminen",
       "name": "Amazon Basics - Teollinen niitinpoistaja, niittien ja naulojen irrotustyökalu, verhoiluun, huonekaluihin, puuhun ja tee-se-itse-projekteihin",
       "disc": 80,
       "sale": 0.99,
@@ -1046,63 +1010,15 @@
     },
     {
       "shop": "Outlet PC",
-      "category": "Kauneus & terveys",
-      "name": "Lactovit Lactourea Korjaava Suihkugeeli - Kosteuttava ja Ravitseva - Vahva ja Nuorekas Iho - Kermainen ja Kevyt Koostumus - 750 ml Vahingoit",
-      "disc": 80,
-      "sale": 1.99,
-      "reg": 10.0,
-      "inStock": true,
-      "link": "https://outlet-pc.com/FI/products/gel-de-ducha-reparador-lactovit-lactourea-hidratante-y-nutritivo-piel-fuerte-y-joven-textura-cremosa-y-ligera-750-ml-embalaje-deteriorado",
-      "img": "https://cdn.shopify.com/s/files/1/0680/4219/5247/files/618DoSwTfbL.jpg?v=1766175023&width=240&height=240&pad_color=ffffff",
-      "first_seen": "2026-12-08T06:01:12.593367+00:00"
-    },
-    {
-      "shop": "Outlet PC",
-      "category": "Kauneus & terveys",
-      "name": "Mussvital Dermactive Dermatologinen Suihkugeeli, 1000 ml, pH 5.5 -koostumus herkän ihon päivittäiseen hygieniaan Vahingoittunut pakkaus",
-      "disc": 80,
-      "sale": 1.99,
-      "reg": 10.0,
-      "inStock": true,
-      "link": "https://outlet-pc.com/FI/products/gel-de-bano-dermatologico-mussvital-dermactive-1000-ml-formula-ph-5-5-para-la-higiene-diaria-de-la-piel-delicada-embalaje-deteriorado",
-      "img": "https://cdn.shopify.com/s/files/1/0680/4219/5247/files/61SgvIbQh1L_34bf3768-a243-4a40-83f0-b190a6ec5f96.jpg?v=1764793668&width=240&height=240&pad_color=ffffff",
-      "first_seen": "2026-12-08T06:01:12.593367+00:00"
-    },
-    {
-      "shop": "Outlet PC",
       "category": "Elintarvikkeet",
-      "name": "Asevi Sensations Dreams Tiivistetty huuhteluaine 1.32L, Rentouttava tuoksu, 60 Pesukertaa Vaurioitunut pakkaus (Vanh: 01/09/2028)",
+      "name": "Fabric Cotton BIO000210 Korvalotion koirille ja kissoille, hellävarainen puhdistus, 60 ml (Parasta ennen: 30.04.2028)",
       "disc": 80,
       "sale": 1.99,
       "reg": 10.0,
       "inStock": true,
-      "link": "https://outlet-pc.com/FI/products/asevi-sensations-dreams-suavizante-concentrado-1-32l-aroma-relajante-60-lavados-embalaje-deteriorado-cad-01-09-2028",
-      "img": "https://cdn.shopify.com/s/files/1/0680/4219/5247/files/71AFzZRb7GL_6dbfa4c2-f9c5-4353-8c96-425afe1faaa3.jpg?v=1793218776&width=240&height=240&pad_color=ffffff",
-      "first_seen": "2026-12-08T06:24:42.257386+00:00"
-    },
-    {
-      "shop": "Outlet PC",
-      "category": "Kauneus & terveys",
-      "name": "Colgate 8714789965123 Herbal-hammastahna fluorilla ja kasviuutteilla 75 ml x2 Vaurioitunut pakkaus (Vanh: 29/02/2028)",
-      "disc": 80,
-      "sale": 1.99,
-      "reg": 10.0,
-      "inStock": true,
-      "link": "https://outlet-pc.com/FI/products/colgate-8714789965123-pasta-dental-herbal-con-fluor-y-extractos-vegetales-75-ml-x2-embalaje-deteriorado-cad-29-02-2028",
-      "img": "https://cdn.shopify.com/s/files/1/0680/4219/5247/files/710yqMm8q1L_5f42b950-4cae-47d3-8922-adacae313b89.jpg?v=1793651817&width=240&height=240&pad_color=ffffff",
-      "first_seen": "2026-12-08T06:24:42.257386+00:00"
-    },
-    {
-      "shop": "Outlet PC",
-      "category": "Kauneus & terveys",
-      "name": "Himalaya Herbals Mint Hammastahna Aktiivisilla Ainesosilla Terveille Ikenille ja Raikkaalle Hengitykselle - 75ml Vahingoittunut Pakkaus",
-      "disc": 80,
-      "sale": 1.99,
-      "reg": 10.0,
-      "inStock": true,
-      "link": "https://outlet-pc.com/FI/products/pasta-de-dientes-himalaya-herbals-menta-con-ingredientes-activos-para-encias-saludables-y-aliento-fresco-75ml-embalaje-deteriorado",
-      "img": "https://cdn.shopify.com/s/files/1/0680/4219/5247/files/41INlHrVY2S.jpg?v=1765657057&width=240&height=240&pad_color=ffffff",
-      "first_seen": "2026-12-08T06:24:42.257386+00:00"
+      "link": "https://outlet-pc.com/FI/products/fabric-cotton-bio000210-locion-para-oidos-de-perros-y-gatos-limpieza-suave-62-ml-cad-30-04-2028",
+      "img": "https://cdn.shopify.com/s/files/1/0680/4219/5247/files/61Xh3rOwB9L.jpg?v=1789759393&width=240&height=240&pad_color=ffffff",
+      "first_seen": "2026-12-08T07:01:19.973636+00:00"
     },
     {
       "shop": "Outlet PC",
@@ -1138,18 +1054,6 @@
       "inStock": true,
       "link": "https://outlet-pc.com/FI/products/hode-papel-pintado-autoadhesivo-de-pared-con-flores-44cmx3m",
       "img": "https://cdn.shopify.com/s/files/1/0680/4219/5247/files/817komTqgVL_252313ef-b4b2-416b-87ca-f4f8d7436c37.jpg?v=1765658331&width=240&height=240&pad_color=ffffff",
-      "first_seen": "2026-12-06T06:01:03.295867+00:00"
-    },
-    {
-      "shop": "Outlet PC",
-      "category": "Piha & puutarha",
-      "name": "Gozuein CXML-H-95-21 Magneettinen Hyttysverkko Ovelle 95x210cm, Musta, Ilman Porauksia",
-      "disc": 80,
-      "sale": 3.99,
-      "reg": 20.0,
-      "inStock": true,
-      "link": "https://outlet-pc.com/FI/products/gozuein-cxml-h-95-21-mosquitera-magnetica-para-puerta-95x210cm-negro-sin-taladro",
-      "img": "https://cdn.shopify.com/s/files/1/0680/4219/5247/files/81c7WOr8OdL_83293e68-75fc-40c0-8c91-b420b31634aa.jpg?v=1765226192&width=240&height=240&pad_color=ffffff",
       "first_seen": "2026-12-06T06:01:03.295867+00:00"
     },
     {
@@ -1417,66 +1321,6 @@
       "first_seen": "2026-12-06T06:01:03.295867+00:00"
     },
     {
-      "shop": "Motonet",
-      "category": "Muut",
-      "name": "Tupla Double Layer Vanilla 48 g",
-      "disc": 78,
-      "sale": 1.09,
-      "reg": 4.99,
-      "inStock": false,
-      "link": "https://www.motonet.fi/tuote/tupla-double-layer-vanilla-48-g?product=86-04415",
-      "img": "https://cdn.broman.group/api/image/v2/image/motonet/productcode/86-04415/300/300/80/FFFFFF00.webp",
-      "first_seen": "2026-12-08T06:24:42.257386+00:00"
-    },
-    {
-      "shop": "Motonet",
-      "category": "Muut",
-      "name": "Tupla Double Layer White Nougat 48 g",
-      "disc": 78,
-      "sale": 1.09,
-      "reg": 4.99,
-      "inStock": false,
-      "link": "https://www.motonet.fi/tuote/tupla-double-layer-white-nougat-48-g?product=86-02087",
-      "img": "https://cdn.broman.group/api/image/v2/image/motonet/productcode/86-02087/300/300/80/FFFFFF00.webp",
-      "first_seen": "2026-12-08T06:24:42.257386+00:00"
-    },
-    {
-      "shop": "Motonet",
-      "category": "Muut",
-      "name": "Tupla Double Layer Mint 48 g",
-      "disc": 78,
-      "sale": 1.09,
-      "reg": 4.99,
-      "inStock": false,
-      "link": "https://www.motonet.fi/tuote/tupla-double-layer-mint-48-g?product=86-01881",
-      "img": "https://cdn.broman.group/api/image/v2/image/motonet/productcode/86-01881/300/300/80/FFFFFF00.webp",
-      "first_seen": "2026-12-08T06:24:42.257386+00:00"
-    },
-    {
-      "shop": "Motonet",
-      "category": "Muut",
-      "name": "Tupla Maxi 50 g",
-      "disc": 78,
-      "sale": 1.09,
-      "reg": 4.99,
-      "inStock": false,
-      "link": "https://www.motonet.fi/tuote/tupla-maxi-50-g?product=42-9271",
-      "img": "https://cdn.broman.group/api/image/v2/image/motonet/productcode/42-9271/300/300/80/FFFFFF00.webp",
-      "first_seen": "2026-12-08T06:24:42.257386+00:00"
-    },
-    {
-      "shop": "Motonet",
-      "category": "Elintarvikkeet",
-      "name": "Tupla Double Layer Raspberry Liquorice suklaapatukka 48g",
-      "disc": 78,
-      "sale": 1.09,
-      "reg": 4.99,
-      "inStock": false,
-      "link": "https://www.motonet.fi/tuote/tupla-double-layer-raspberry-liquorice-suklaapatukka-48g?product=86-04920",
-      "img": "https://cdn.broman.group/api/image/v2/image/motonet/productcode/86-04920/300/300/80/FFFFFF00.webp",
-      "first_seen": "2026-12-08T06:24:42.257386+00:00"
-    },
-    {
       "shop": "Outlet PC",
       "category": "Elintarvikkeet",
       "name": "Amoremio Biohajoavat puhdistuspyyhkeet 35 kpl koiralle ja kissalle",
@@ -1611,18 +1455,6 @@
     {
       "shop": "Outlet PC",
       "category": "Työkalut & rakentaminen",
-      "name": "Silverline Tools 394974 Suorakulmainen Sivellin, 115 mm",
-      "disc": 77,
-      "sale": 1.99,
-      "reg": 8.57,
-      "inStock": true,
-      "link": "https://outlet-pc.com/FI/products/silverline-tools-394974-brocha-rectangular-115-mm",
-      "img": "https://cdn.shopify.com/s/files/1/0680/4219/5247/files/31pmCoKBkVL_c726b0f2-e595-4c9e-adf5-07adf3c84be1.jpg?v=1793652760&width=240&height=240&pad_color=ffffff",
-      "first_seen": "2026-12-06T06:01:03.295867+00:00"
-    },
-    {
-      "shop": "Outlet PC",
-      "category": "Työkalut & rakentaminen",
       "name": "DAZI DZ-7005004 mustakiinnitettävät koukut, musta, 4 kpl pakkaus, alumiinia, erittäin kestävä",
       "disc": 77,
       "sale": 2.99,
@@ -1642,18 +1474,6 @@
       "inStock": true,
       "link": "https://outlet-pc.com/FI/products/colgador-para-puerta-gancho-para-ropa",
       "img": "https://cdn.shopify.com/s/files/1/0680/4219/5247/files/1079400.jpg?v=1792005151&width=240&height=240&pad_color=ffffff",
-      "first_seen": "2026-12-08T06:01:12.593367+00:00"
-    },
-    {
-      "shop": "Outlet PC",
-      "category": "Elintarvikkeet",
-      "name": "Pakkaus: Bali Kitchen Wonton-nuudelit 10 x 200 g (Yhteensä 2 kg) (Vanh: 11/02/2027)",
-      "disc": 77,
-      "sale": 3.5,
-      "reg": 14.99,
-      "inStock": true,
-      "link": "https://outlet-pc.com/FI/products/pack-bali-kitchen-fideos-wonton-10-x-200-g-total-2-kg-cad-11-02-2027",
-      "img": "https://cdn.shopify.com/s/files/1/0680/4219/5247/files/20260630T104615332Z-341_cea032c4-0ae6-4713-b7be-7bc4a63bd55a.jpg?v=1783019876&width=240&height=240&pad_color=ffffff",
       "first_seen": "2026-12-08T06:01:12.593367+00:00"
     },
     {
@@ -1921,18 +1741,6 @@
       "first_seen": "2026-12-06T06:01:03.295867+00:00"
     },
     {
-      "shop": "Outlet PC",
-      "category": "Työkalut & rakentaminen",
-      "name": "CMP Iberica CMDI8550 50 kpl:n setti itsekiinnittyviä lattiasuojia",
-      "disc": 75,
-      "sale": 0.99,
-      "reg": 4.0,
-      "inStock": true,
-      "link": "https://outlet-pc.com/FI/products/cmp-iberica-cmdi8550-juego-de-50-topes-adhesivos-protectores-de-suelo",
-      "img": "https://cdn.shopify.com/s/files/1/0680/4219/5247/files/712L-FLdCoL.jpg?v=1796070948&width=240&height=240&pad_color=ffffff",
-      "first_seen": "2026-12-08T06:01:12.593367+00:00"
-    },
-    {
       "shop": "EMC24",
       "category": "Auto & moto",
       "name": "HD Here’s some money -juhlakortti",
@@ -1967,18 +1775,6 @@
       "link": "https://outlet-pc.com/FI/products/kerbl-pet-mordedor-rollo-de-yute-para-perros-25-cm",
       "img": "https://cdn.shopify.com/s/files/1/0680/4219/5247/files/61WUxXu7gZL.jpg?v=1795206199&width=240&height=240&pad_color=ffffff",
       "first_seen": "2026-12-03T18:35:13.278332+00:00"
-    },
-    {
-      "shop": "Outlet PC",
-      "category": "Elintarvikkeet",
-      "name": "Mimosín Tiivistetty Huuhteluaine Hellä 56 pesua, hypoallergeeninen ja dermatologisesti testattu koostumus, sopii herkälle iholle ja perhekäy",
-      "disc": 75,
-      "sale": 2.5,
-      "reg": 10.0,
-      "inStock": true,
-      "link": "https://outlet-pc.com/FI/products/mimosin-suavizante-concentrado-caricias-56-lavados-formula-hipoalergenica-y-dermatologicamente-testada-apto-para-piel-sensible-y-uso-familiar-embalaje-deteriorado",
-      "img": "https://cdn.shopify.com/s/files/1/0680/4219/5247/files/714EhWmDvQL_132e5bfa-c9fd-4246-a8c2-42a1d16d196d.jpg?v=1769890244&width=240&height=240&pad_color=ffffff",
-      "first_seen": "2026-12-08T06:24:42.257386+00:00"
     },
     {
       "shop": "Outlet PC",
@@ -2018,30 +1814,6 @@
     },
     {
       "shop": "Outlet PC",
-      "category": "Kauneus & terveys",
-      "name": "Croci Probiotic Hajua poistava shampoo koirille ja kissoille 250 ml",
-      "disc": 75,
-      "sale": 2.99,
-      "reg": 11.99,
-      "inStock": true,
-      "link": "https://outlet-pc.com/FI/products/croci-probiotic-champu-antiolor-para-perros-y-gatos-250-ml",
-      "img": "https://cdn.shopify.com/s/files/1/0680/4219/5247/files/81szhyW96SL.jpg?v=1793391808&width=240&height=240&pad_color=ffffff",
-      "first_seen": "2026-12-08T06:01:12.593367+00:00"
-    },
-    {
-      "shop": "Outlet PC",
-      "category": "Elintarvikkeet",
-      "name": "PetSafe Busy Buddy Kibble Nibble ruoan ja herkkujen annostelupallo pienille koirille",
-      "disc": 75,
-      "sale": 2.99,
-      "reg": 11.99,
-      "inStock": true,
-      "link": "https://outlet-pc.com/FI/products/petsafe-busy-buddy-kibble-nibble-bola-dispensadora-de-comida-y-golosinas-para-perros-pequenos",
-      "img": "https://cdn.shopify.com/s/files/1/0680/4219/5247/files/71e20_2BGlb_2BL.jpg?v=1793393713&width=240&height=240&pad_color=ffffff",
-      "first_seen": "2026-12-08T06:24:42.257386+00:00"
-    },
-    {
-      "shop": "Outlet PC",
       "category": "Työkalut & rakentaminen",
       "name": "ProDec-luukkuinen saumapistooli 400 ja 310 ml patruunoille, Pakkaus vahingoittunut",
       "disc": 75,
@@ -2063,6 +1835,18 @@
       "link": "https://outlet-pc.com/FI/products/fischer-sat-310-ne-silicona-acetica-310-ml-negro-cad-31-01-2027",
       "img": "https://cdn.shopify.com/s/files/1/0680/4219/5247/files/61EP7Mskt0L_72800869-958f-4271-96eb-8ea467c1121b.jpg?v=1786129956&width=240&height=240&pad_color=ffffff",
       "first_seen": "2026-12-06T06:01:03.295867+00:00"
+    },
+    {
+      "shop": "Power",
+      "category": "Koti & sisustus",
+      "name": "Kulz KLE27A1400F E27 12W 1400LM LED-lamppu",
+      "disc": 75,
+      "sale": 4.0,
+      "reg": 19.9,
+      "inStock": true,
+      "link": "https://www.power.fi/koti-ja-piha/valaistus/lamput/kulz-kle27a1400f-e27-12w-1400lm-led-lamppu/p-1887550",
+      "img": "https://media.power-cdn.net/images/h-cadd3f2b269f26b7361cc07ad714b5a0/products/1887550/1887550_2_300x300_w_g.webp",
+      "first_seen": "2026-12-08T07:01:19.973636+00:00"
     },
     {
       "shop": "Outlet PC",
@@ -2233,18 +2017,6 @@
       "first_seen": "2026-12-06T06:01:03.295867+00:00"
     },
     {
-      "shop": "Outlet PC",
-      "category": "Työkalut & rakentaminen",
-      "name": "Edesa SL KROMI Yksivipuinen hana Messinki 360º Kääntyvä juoksuputki Ilmastin Ruostumaton teräs",
-      "disc": 75,
-      "sale": 24.99,
-      "reg": 99.0,
-      "inStock": true,
-      "link": "https://outlet-pc.com/FI/products/edesa-sl-cromo-grifo-monomando-laton-cano-giratorio-360%C2%BA-aireador-inoxidable",
-      "img": "https://cdn.shopify.com/s/files/1/0680/4219/5247/files/51YYa9NUM1L_7f81f97f-e9a1-4cc8-9ee6-f1c61108a25c.jpg?v=1781032461&width=240&height=240&pad_color=ffffff",
-      "first_seen": "2026-12-06T06:01:03.295867+00:00"
-    },
-    {
       "shop": "EMC24",
       "category": "Auto & moto",
       "name": "Piaggio Vespa S50, S125, S150 2007-13 COUNTER SHIELD Shiny Black [94]",
@@ -2341,16 +2113,16 @@
       "first_seen": "2026-12-03T07:51:50.071689+00:00"
     },
     {
-      "shop": "Motonet",
-      "category": "Elintarvikkeet",
-      "name": "Toblerone maitosuklaa 50 g",
+      "shop": "Power",
+      "category": "Koti & sisustus",
+      "name": "Kulz KLGU104802P GU10 5W 450LM LED-lamppu, 2 kpl",
       "disc": 74,
-      "sale": 1.29,
-      "reg": 4.99,
-      "inStock": false,
-      "link": "https://www.motonet.fi/tuote/toblerone-maitosuklaa-50-g?product=86-03529",
-      "img": "https://cdn.broman.group/api/image/v2/image/motonet/productcode/86-03529/300/300/80/FFFFFF00.webp",
-      "first_seen": "2026-12-08T06:24:42.257386+00:00"
+      "sale": 3.0,
+      "reg": 14.9,
+      "inStock": true,
+      "link": "https://www.power.fi/koti-ja-piha/valaistus/lamput/kulz-klgu104802p-gu10-5w-450lm-led-lamppu-2-kpl/p-1887566",
+      "img": "https://media.power-cdn.net/images/h-9ed8e4a9ce93769a9ea82ebce0ac7c6c/products/1887566/1887566_5_300x300_t_g.webp",
+      "first_seen": "2026-12-08T07:01:19.973636+00:00"
     },
     {
       "shop": "EMC24",
@@ -2365,18 +2137,6 @@
       "first_seen": "2026-12-03T07:51:50.071689+00:00"
     },
     {
-      "shop": "Outlet PC",
-      "category": "Piha & puutarha",
-      "name": "GSC Evolution Automaattinen tippukastelupumppu, tehokas, helppo asentaa ja vähäinen kulutus",
-      "disc": 74,
-      "sale": 6.99,
-      "reg": 27.0,
-      "inStock": true,
-      "link": "https://outlet-pc.com/FI/products/gsc-evolution-bomba-de-riego-por-goteo-automatico-eficiente-facil-instalacion-y-bajo-consumo",
-      "img": "https://cdn.shopify.com/s/files/1/0680/4219/5247/files/20260126T081031417Z-210.png?v=1769458478&width=240&height=240&pad_color=ffffff",
-      "first_seen": "2026-12-06T06:01:03.295867+00:00"
-    },
-    {
       "shop": "EMC24",
       "category": "Auto & moto",
       "name": "509 Kingpin varalinssit",
@@ -2387,6 +2147,18 @@
       "link": "https://www.emc24.fi/tuote/509-kingpin-varalinssit",
       "img": "https://www.emc24.fi/wp-content/uploads/2022/10/Nayttokuva-2024-10-16-162851-300x300.png",
       "first_seen": "2026-12-03T07:51:50.071689+00:00"
+    },
+    {
+      "shop": "Power",
+      "category": "Elektroniikka",
+      "name": "NOOA NO305B pituusmittari lapsille",
+      "disc": 74,
+      "sale": 12.0,
+      "reg": 49.0,
+      "inStock": true,
+      "link": "https://www.power.fi/kauneus-ja-terveys/lastentarvikkeet/vauvanhoitotarvikkeet/nooa-no305b-pituusmittari-lapsille/p-220748",
+      "img": "https://media.power-cdn.net/images/h-0f66fe0ab1583057bc38f35f4b1a3a0b/products/220748/220748_2_600x600_t_g.webp",
+      "first_seen": "2026-12-08T07:01:19.973636+00:00"
     },
     {
       "shop": "Outlet PC",
@@ -2497,6 +2269,18 @@
       "first_seen": "2026-12-06T06:01:03.295867+00:00"
     },
     {
+      "shop": "Power",
+      "category": "Elektroniikka",
+      "name": "Conecto Smart Triangle valopaneeli 6pk",
+      "disc": 73,
+      "sale": 34.0,
+      "reg": 129.0,
+      "inStock": true,
+      "link": "https://www.power.fi/smart-home-alykoti/alyvalaistus/erikoisalyvalaisimet/conecto-smart-triangle-valopaneeli-6pk/p-2392314",
+      "img": "https://media.power-cdn.net/images/h-aefdfb43980ff00f46e62bf784ad4d4f/products/2392314/2392314_14_300x300_t_g.webp",
+      "first_seen": "2026-12-08T07:01:19.973636+00:00"
+    },
+    {
       "shop": "Outlet PC",
       "category": "Elintarvikkeet",
       "name": "Nestlé PequeGalletas Choco Lasten keksit 12 kuukauden iästä alkaen Pussi 150 g (Vanh: 31/01/2027)",
@@ -2519,18 +2303,6 @@
       "link": "https://www.emc24.fi/tuote/mikuni-suutin-iso-pyorea-koko-83",
       "img": "",
       "first_seen": "2026-12-03T07:51:50.071689+00:00"
-    },
-    {
-      "shop": "Outlet PC",
-      "category": "Kauneus & terveys",
-      "name": "Chilly Intim Deospray Delicate Intiimideodoranttisuihke 50 ml",
-      "disc": 72,
-      "sale": 1.99,
-      "reg": 7.0,
-      "inStock": true,
-      "link": "https://outlet-pc.com/FI/products/chilly-intim-deospray-delicate-desodorante-intimo-en-spray-50-ml",
-      "img": "https://cdn.shopify.com/s/files/1/0680/4219/5247/files/61zTsxCMSKL_aff4c594-d426-4942-98ec-67629a905db0.jpg?v=1795811835&width=240&height=240&pad_color=ffffff",
-      "first_seen": "2026-12-08T06:01:12.593367+00:00"
     },
     {
       "shop": "Outlet PC",
@@ -2567,18 +2339,6 @@
       "link": "https://outlet-pc.com/FI/products/gold-kili-tontin-te-oolong-100-x-2-g-cad-03-03-2027",
       "img": "https://cdn.shopify.com/s/files/1/0680/4219/5247/files/20261123T162557429Z-453.png?v=1795465340&width=240&height=240&pad_color=ffffff",
       "first_seen": "2026-12-03T18:35:13.278332+00:00"
-    },
-    {
-      "shop": "Outlet PC",
-      "category": "Piha & puutarha",
-      "name": "LIVOO 742671 Ruostumattomasta teräksestä valmistettu grillilasta, puukahva, 39x7cm, kestävä",
-      "disc": 72,
-      "sale": 1.99,
-      "reg": 7.0,
-      "inStock": true,
-      "link": "https://outlet-pc.com/FI/products/livoo-742671-espatula-barbacoa-acero-inoxidable-mango-madera-39x7cm-resistente",
-      "img": "https://cdn.shopify.com/s/files/1/0680/4219/5247/files/310ivwBp8KL.jpg?v=1767903282&width=240&height=240&pad_color=ffffff",
-      "first_seen": "2026-12-06T06:01:03.295867+00:00"
     },
     {
       "shop": "Outlet PC",
@@ -2639,6 +2399,18 @@
       "link": "https://moposport.fi/satula-qt21-hartet-jincheng",
       "img": "https://moposport.fi/wp-content/uploads/2020/08/45100-A5200-150x150.jpg",
       "first_seen": "2026-12-08T06:01:12.593367+00:00"
+    },
+    {
+      "shop": "Power",
+      "category": "Elektroniikka",
+      "name": "Chef Matteo Miximilk kasvimaidon valmistaja",
+      "disc": 72,
+      "sale": 99.0,
+      "reg": 349.0,
+      "inStock": true,
+      "link": "https://www.power.fi/keittion-pienkoneet/vesi-ja-juomat/mehulingot-ja-mehupuristimet/chef-matteo-miximilk-kasvimaidon-valmistaja/p-2582790",
+      "img": "https://media.power-cdn.net/images/h-74c1f61600b16fa1d18f1aeb831fb888/products/2582790/2582790_6_300x300_t_g.webp",
+      "first_seen": "2026-12-08T07:01:19.973636+00:00"
     },
     {
       "shop": "EMC24",
@@ -2823,18 +2595,6 @@
     {
       "shop": "Outlet PC",
       "category": "Elintarvikkeet",
-      "name": "Massó Tonnikala auringonkukkaöljyssä 110 g (Vanh: 31/12/2029)",
-      "disc": 70,
-      "sale": 1.2,
-      "reg": 3.99,
-      "inStock": true,
-      "link": "https://outlet-pc.com/FI/products/masso-atun-en-aceite-de-girasol-110-g-cad-31-12-2029",
-      "img": "https://cdn.shopify.com/s/files/1/0680/4219/5247/files/20261028T084136607Z-497_b39a6018-a4a7-4aab-9d14-66c042e31d1c.jpg?v=1793304829&width=240&height=240&pad_color=ffffff",
-      "first_seen": "2026-12-08T06:01:12.593367+00:00"
-    },
-    {
-      "shop": "Outlet PC",
-      "category": "Elintarvikkeet",
       "name": "Pedigree DentaStix Fresh Hammashoitopalat keskikokoisille koirille 180g 7 kpl (Vanh: 13/05/2027)",
       "disc": 70,
       "sale": 1.2,
@@ -2843,18 +2603,6 @@
       "link": "https://outlet-pc.com/FI/products/pedigree-dentastix-fresh-sticks-dentales-para-perros-medianos-180g-7-unidades-cad-13-05-2027",
       "img": "https://cdn.shopify.com/s/files/1/0680/4219/5247/files/20260924T084324606Z-841.png?v=1792437484&width=240&height=240&pad_color=ffffff",
       "first_seen": "2026-12-08T06:24:42.257386+00:00"
-    },
-    {
-      "shop": "Outlet PC",
-      "category": "Työkalut & rakentaminen",
-      "name": "Quilosa Professional Sintesel Puu Saumausaine sisä- ja ulkokäyttöön Väri Mänty 125 ml (Vanh: 01/03/2027)",
-      "disc": 70,
-      "sale": 1.2,
-      "reg": 3.99,
-      "inStock": true,
-      "link": "https://outlet-pc.com/FI/products/quilosa-professional-sintesel-madera-sellador-de-juntas-para-interior-y-exterior-color-pino-125-ml-cad-01-03-2027",
-      "img": "https://cdn.shopify.com/s/files/1/0680/4219/5247/files/61U6H5wquTL.jpg?v=1792783244&width=240&height=240&pad_color=ffffff",
-      "first_seen": "2026-12-06T06:01:03.295867+00:00"
     },
     {
       "shop": "Outlet PC",
@@ -2915,18 +2663,6 @@
       "link": "https://outlet-pc.com/FI/products/nawhals-salsa-ketchup-500-ml-cad-31-12-2026",
       "img": "https://cdn.shopify.com/s/files/1/0680/4219/5247/files/418Lmp1r2HL.jpg?v=1790709565&width=240&height=240&pad_color=ffffff",
       "first_seen": "2026-12-03T18:35:13.278332+00:00"
-    },
-    {
-      "shop": "Outlet PC",
-      "category": "Kauneus & terveys",
-      "name": "NIVEA Soin Crème nourrissante -suihkugeeli (250 ml), vartalon suihkugeeli NIVEA-voiteen ainutlaatuisella tuoksulla, kosteutusta ja ravintoa ",
-      "disc": 70,
-      "sale": 1.5,
-      "reg": 4.99,
-      "inStock": true,
-      "link": "https://outlet-pc.com/FI/products/gel-de-ducha-nivea-soin-creme-nourrissante-3-x-250-ml-gel-de-ducha-corporal-con-el-aroma-unico-de-la-crema-nivea-hidratacion-y-nutricion-para-pieles-muy-secas",
-      "img": "https://cdn.shopify.com/s/files/1/0680/4219/5247/files/71kVEZHKLOL.jpg?v=1776194744&width=240&height=240&pad_color=ffffff",
-      "first_seen": "2026-12-08T06:01:12.593367+00:00"
     },
     {
       "shop": "Kärkkäinen",
@@ -3158,6 +2894,18 @@
     },
     {
       "shop": "Outlet PC",
+      "category": "Kauneus & terveys",
+      "name": "Hammastahna RAPIDWHITE Ultra White and Repair 75 ml",
+      "disc": 70,
+      "sale": 2.99,
+      "reg": 10.0,
+      "inStock": true,
+      "link": "https://outlet-pc.com/FI/products/pasta-de-dientes-rapidwhite-ultra-white-and-repair-75-ml",
+      "img": "https://cdn.shopify.com/s/files/1/0680/4219/5247/files/71cVZ7N7z6L.jpg?v=1794428110&width=240&height=240&pad_color=ffffff",
+      "first_seen": "2026-12-08T07:01:19.973636+00:00"
+    },
+    {
+      "shop": "Outlet PC",
       "category": "Elintarvikkeet",
       "name": "GranataPet Symphonie No. 3 Strauss Kuivaruoka aikuisille kissoille siipikarjalla ja strutsilla Viljaton 300 g (Vanh: 24/03/2028)",
       "disc": 70,
@@ -3170,18 +2918,6 @@
     },
     {
       "shop": "Outlet PC",
-      "category": "Elintarvikkeet",
-      "name": "St Dalfour Vadelmat 100% Hedelmäsose Ilman lisättyä sokeria 284 g Vaurioitunut pakkaus (Vanh: 20/05/2029)",
-      "disc": 70,
-      "sale": 2.99,
-      "reg": 10.0,
-      "inStock": true,
-      "link": "https://outlet-pc.com/FI/products/st-dalfour-frambuesas-100-fruta-triturada-sin-azucar-anadido-284-g-embalaje-deteriorado-cad-20-05-2029",
-      "img": "https://cdn.shopify.com/s/files/1/0680/4219/5247/files/B0005ZWJ0E_0_1778161495181.jpg?v=1795551102&width=240&height=240&pad_color=ffffff",
-      "first_seen": "2026-12-08T06:01:12.593367+00:00"
-    },
-    {
-      "shop": "Outlet PC",
       "category": "Piha & puutarha",
       "name": "Biokat's Classic 3in1 paakkuuntuva kissanhiekka 10L hajusteeton, hajujen hallinta",
       "disc": 70,
@@ -3191,66 +2927,6 @@
       "link": "https://outlet-pc.com/FI/products/biokats-classic-3in1-arena-aglomerante-gatos-10l-sin-fragancia-control-olores",
       "img": "https://cdn.shopify.com/s/files/1/0680/4219/5247/files/61vox9mNI1L.jpg?v=1777058454&width=240&height=240&pad_color=ffffff",
       "first_seen": "2026-12-03T18:35:13.278332+00:00"
-    },
-    {
-      "shop": "Outlet PC",
-      "category": "Kauneus & terveys",
-      "name": "L'Oreal Paris Elvive Color Vive Suojaava shampoo värjätyille tai raidoitetuille hiuksille, sisältää punaista pionia ja UV-suodattimia, 400ml",
-      "disc": 70,
-      "sale": 2.99,
-      "reg": 10.0,
-      "inStock": true,
-      "link": "https://outlet-pc.com/FI/products/loreal-paris-elvive-color-vive-champu-370-ml-embalaje-deteriorado",
-      "img": "https://cdn.shopify.com/s/files/1/0680/4219/5247/files/20250228T103150788Z-166_f0ba9f75-b09f-447e-89f2-448fdf834cb4.png?v=1784056592&width=240&height=240&pad_color=ffffff",
-      "first_seen": "2026-12-08T06:01:12.593367+00:00"
-    },
-    {
-      "shop": "Outlet PC",
-      "category": "Elektroniikka",
-      "name": "Finish All in 1 Max Power Gel Kiilto&Suoja, Astianpesukoneen geeli, 35 pesua, 700 ml Vaurioitunut pakkaus",
-      "disc": 70,
-      "sale": 2.99,
-      "reg": 10.0,
-      "inStock": true,
-      "link": "https://outlet-pc.com/FI/products/finish-all-in-1-max-power-gel-brillo-proteccion-detergente-gel-para-el-lavavajilla-35-lavados-700-ml-embalaje-deteriorado",
-      "img": "https://cdn.shopify.com/s/files/1/0680/4219/5247/files/719iVt29dPL._AC_SL1500.jpg?v=1774555882&width=240&height=240&pad_color=ffffff",
-      "first_seen": "2026-12-08T06:24:42.257386+00:00"
-    },
-    {
-      "shop": "Outlet PC",
-      "category": "Kauneus & terveys",
-      "name": "Asevi 23661 Nestemäinen pyykinpesuaine Marseille 42 pesua - Luonnonsaippua, valko- ja kirjopesu Vaurioitunut pakkaus (Vanh: 17/09/2031)",
-      "disc": 70,
-      "sale": 2.99,
-      "reg": 10.0,
-      "inStock": true,
-      "link": "https://outlet-pc.com/FI/products/asevi-23661-detergente-liquido-marsella-42-lavados-jabon-natural-ropa-blanca-y-color-embalaje-deteriorado-cad-17-09-2031",
-      "img": "https://cdn.shopify.com/s/files/1/0680/4219/5247/files/71-dvDo5uqL_9b76edec-85fe-4ac1-aeec-64b040d3a6e5.jpg?v=1796156292&width=240&height=240&pad_color=ffffff",
-      "first_seen": "2026-12-08T06:24:42.257386+00:00"
-    },
-    {
-      "shop": "Outlet PC",
-      "category": "Kauneus & terveys",
-      "name": "Dove Kosteuttava Suihkugeeli Deep Nourishment 720 ml Vaurioitunut Pakkaus",
-      "disc": 70,
-      "sale": 2.99,
-      "reg": 10.0,
-      "inStock": true,
-      "link": "https://outlet-pc.com/FI/products/dove-gel-de-ducha-hidratante-limpieza-delicada-para-una-piel-suave-formula-suave-y-nutritiva-720-ml-embalaje-deteriorado",
-      "img": "https://cdn.shopify.com/s/files/1/0680/4219/5247/files/31GoZaVm6AL.jpg?v=1782847567&width=240&height=240&pad_color=ffffff",
-      "first_seen": "2026-12-08T06:24:42.257386+00:00"
-    },
-    {
-      "shop": "Outlet PC",
-      "category": "Elintarvikkeet",
-      "name": "KH-7 Tahraton Tahranpoistoaine Vaatteille 715 ml Entsyymit Monikäyttöinen Ei Klooria Vahingoittunut Pakkaus",
-      "disc": 70,
-      "sale": 2.99,
-      "reg": 10.0,
-      "inStock": true,
-      "link": "https://outlet-pc.com/FI/products/kh-7-sin-manchas-quitamanchas-ropa-715-ml-enzimas-multiusos-sin-lejia-embalaje-deteriorado",
-      "img": "https://cdn.shopify.com/s/files/1/0680/4219/5247/files/61rQ7-8TXIL_c51b97ce-6fe6-4407-9cb2-9c6ef37d4c89.jpg?v=1765658489&width=240&height=240&pad_color=ffffff",
-      "first_seen": "2026-12-08T06:24:42.257386+00:00"
     },
     {
       "shop": "Outlet PC",
@@ -3310,18 +2986,6 @@
       "inStock": true,
       "link": "https://outlet-pc.com/FI/products/bostik-max-repair-adhesivo-universal-transparente-en-gel-20-g",
       "img": "https://cdn.shopify.com/s/files/1/0680/4219/5247/files/61lQynbTzNL.jpg?v=1789068710&width=240&height=240&pad_color=ffffff",
-      "first_seen": "2026-12-06T06:01:03.295867+00:00"
-    },
-    {
-      "shop": "Outlet PC",
-      "category": "Työkalut & rakentaminen",
-      "name": "Bostik S730 Sanitary Silicone Pro Fungisidinen silikonitiiviste Vaaleanbeige 300 ml",
-      "disc": 70,
-      "sale": 2.99,
-      "reg": 10.0,
-      "inStock": true,
-      "link": "https://outlet-pc.com/FI/products/bostik-s730-sanitary-silicone-pro-sellador-de-silicona-fungicida-beige-claro-300-ml",
-      "img": "https://cdn.shopify.com/s/files/1/0680/4219/5247/files/51rI6bvRmTL.jpg?v=1781725118&width=240&height=240&pad_color=ffffff",
       "first_seen": "2026-12-06T06:01:03.295867+00:00"
     },
     {
@@ -3515,18 +3179,6 @@
       "link": "https://outlet-pc.com/FI/products/pack-schesir-after-dark-pollo-12-x-80-g-total-960-g-cad-10-04-2027",
       "img": "https://cdn.shopify.com/s/files/1/0680/4219/5247/files/20261102T121629954Z-548.png?v=1793737479&width=240&height=240&pad_color=ffffff",
       "first_seen": "2026-12-03T18:35:13.278332+00:00"
-    },
-    {
-      "shop": "Outlet PC",
-      "category": "Kauneus & terveys",
-      "name": "Bioniq White Filler Valkaiseva hammastahna, jossa on 20% hydroksiapatiittia Fluoriditon 100 ml Vaurioitunut pakkaus",
-      "disc": 70,
-      "sale": 5.99,
-      "reg": 20.0,
-      "inStock": true,
-      "link": "https://outlet-pc.com/FI/products/bioniq-white-filler-pasta-dental-blanqueadora-con-20-hidroxiapatita-sin-fluor-100-ml-embalaje-deteriorado",
-      "img": "https://cdn.shopify.com/s/files/1/0680/4219/5247/files/B0G2C9MC5G_0_1778747123287_759beaa1-0909-4866-a8ac-ea2e72e013f2.jpg?v=1778828578&width=240&height=240&pad_color=ffffff",
-      "first_seen": "2026-12-08T06:01:12.593367+00:00"
     },
     {
       "shop": "Kärkkäinen",
@@ -3771,6 +3423,18 @@
     {
       "shop": "Outlet PC",
       "category": "Elintarvikkeet",
+      "name": "PICART Select Adult Märkäruoka koirille, lammas, vihannekset ja riisi, pakkaus 24 x 400 g (Vanh: 30/06/2027)",
+      "disc": 70,
+      "sale": 23.99,
+      "reg": 79.99,
+      "inStock": true,
+      "link": "https://outlet-pc.com/FI/products/picart-select-adult-alimento-humedo-para-perros-con-cordero-verduras-y-arroz-pack-24-x-400-g-cad-30-06-2027",
+      "img": "https://cdn.shopify.com/s/files/1/0680/4219/5247/files/picart-pack24-cordero-9862c9db2dae52e4.jpg?v=1796069786&width=240&height=240&pad_color=ffffff",
+      "first_seen": "2026-12-06T06:01:03.295867+00:00"
+    },
+    {
+      "shop": "Outlet PC",
+      "category": "Elintarvikkeet",
       "name": "Picart Select Adult Light Märkäruoka koirille kanalla ja kalkkunalla, pakkaus 24 x 400 g (Vanh: 30/06/2027)",
       "disc": 70,
       "sale": 23.99,
@@ -3793,18 +3457,6 @@
       "first_seen": "2026-12-07T06:01:09.204077+00:00"
     },
     {
-      "shop": "Outlet PC",
-      "category": "Elintarvikkeet",
-      "name": "PICART Select Adult Märkäruoka koirille, lammas, vihannekset ja riisi, pakkaus 24 x 400 g (Vanh: 30/06/2027)",
-      "disc": 70,
-      "sale": 23.99,
-      "reg": 79.99,
-      "inStock": true,
-      "link": "https://outlet-pc.com/FI/products/picart-select-adult-alimento-humedo-para-perros-con-cordero-verduras-y-arroz-pack-24-x-400-g-cad-30-06-2027",
-      "img": "https://cdn.shopify.com/s/files/1/0680/4219/5247/files/picart-pack24-cordero-9862c9db2dae52e4.jpg?v=1796069786&width=240&height=240&pad_color=ffffff",
-      "first_seen": "2026-12-06T06:01:03.295867+00:00"
-    },
-    {
       "shop": "Kärkkäinen",
       "category": "Muut",
       "name": "Scott Fury Snow Cross black clear ajolasit",
@@ -3818,7 +3470,7 @@
     },
     {
       "shop": "Kärkkäinen",
-      "category": "Elektroniikka",
+      "category": "Muut",
       "name": "Tripoint Lake Prespa X urheilulasit",
       "disc": 70,
       "sale": 26.97,
@@ -3866,7 +3518,7 @@
     },
     {
       "shop": "Kärkkäinen",
-      "category": "Elektroniikka",
+      "category": "Muut",
       "name": "Tripoint Treriksröset urheilulasit",
       "disc": 70,
       "sale": 29.97,
@@ -4441,18 +4093,6 @@
       "first_seen": "2026-12-07T16:01:10.664645+00:00"
     },
     {
-      "shop": "Power",
-      "category": "Elektroniikka",
-      "name": "FEEL Hike 3 Bluetooth-kaiutin, musta",
-      "disc": 68,
-      "sale": 24.9,
-      "reg": 77.9,
-      "inStock": true,
-      "link": "https://www.power.fi/tv-ja-audio/langattomat-kaiuttimet/bluetooth-ja-minikaiuttimet/feel-hike-3-bluetooth-kaiutin-musta/p-3135404/o-1064863",
-      "img": "https://media.power-cdn.net/images/h-5231af26278a3460d1c38bcb9ca0e744/products/3135404/3135404_7_300x300_t_g.webp",
-      "first_seen": "2026-12-08T06:24:42.257386+00:00"
-    },
-    {
       "shop": "EMC24",
       "category": "Auto & moto",
       "name": "Winderosa yläpään TIIVISTESARJA, Rotax 1000 2005-",
@@ -4599,18 +4239,6 @@
     {
       "shop": "Outlet PC",
       "category": "Elintarvikkeet",
-      "name": "More Nutrition Barista Zerup Suolainen karamelli 65 ml Tiivistetty siirappi kahville (Vanh: 12/11/2027)",
-      "disc": 67,
-      "sale": 0.99,
-      "reg": 3.0,
-      "inStock": true,
-      "link": "https://outlet-pc.com/FI/products/more-nutrition-barista-zerup-caramelo-salado-65-ml-sirope-concentrado-para-cafe-cad-12-11-2027",
-      "img": "https://cdn.shopify.com/s/files/1/0680/4219/5247/files/61DZeD1eMXL_a4096749-099d-4b81-8dfd-e3c53c76a618.jpg?v=1793133947&width=240&height=240&pad_color=ffffff",
-      "first_seen": "2026-12-03T18:35:13.278332+00:00"
-    },
-    {
-      "shop": "Outlet PC",
-      "category": "Elintarvikkeet",
       "name": "More Nutrition Barista Zerup Suklaa 65 ml Tiivistetty kahvisiirappi ilman sokeria (Vanh: 13/10/2027)",
       "disc": 67,
       "sale": 0.99,
@@ -4618,6 +4246,18 @@
       "inStock": true,
       "link": "https://outlet-pc.com/FI/products/more-nutrition-barista-zerup-chocolate-65-ml-sirope-concentrado-para-cafe-sin-azucar-cad-13-10-2027",
       "img": "https://cdn.shopify.com/s/files/1/0680/4219/5247/files/612eVcD-B7L_f96427ac-4540-460a-a329-b2bf79524cfa.jpg?v=1792783298&width=240&height=240&pad_color=ffffff",
+      "first_seen": "2026-12-03T18:35:13.278332+00:00"
+    },
+    {
+      "shop": "Outlet PC",
+      "category": "Elintarvikkeet",
+      "name": "More Nutrition Barista Zerup Suolainen karamelli 65 ml Tiivistetty siirappi kahville (Vanh: 12/11/2027)",
+      "disc": 67,
+      "sale": 0.99,
+      "reg": 3.0,
+      "inStock": true,
+      "link": "https://outlet-pc.com/FI/products/more-nutrition-barista-zerup-caramelo-salado-65-ml-sirope-concentrado-para-cafe-cad-12-11-2027",
+      "img": "https://cdn.shopify.com/s/files/1/0680/4219/5247/files/61DZeD1eMXL_a4096749-099d-4b81-8dfd-e3c53c76a618.jpg?v=1793133947&width=240&height=240&pad_color=ffffff",
       "first_seen": "2026-12-03T18:35:13.278332+00:00"
     },
     {
@@ -4742,18 +4382,6 @@
     },
     {
       "shop": "Outlet PC",
-      "category": "Elintarvikkeet",
-      "name": "Paul & Louise Yassa-kana ja bulgur 300 g (Vanh: 16/09/2027)",
-      "disc": 67,
-      "sale": 0.99,
-      "reg": 3.0,
-      "inStock": true,
-      "link": "https://outlet-pc.com/FI/products/paul-louise-pollo-yassa-y-su-bulgur-300-g-cad-16-09-2027",
-      "img": "https://cdn.shopify.com/s/files/1/0680/4219/5247/files/61_2BSGiREt8L_27bf39de-17bf-4561-bd38-6769401fe7b4.jpg?v=1795033167&width=240&height=240&pad_color=ffffff",
-      "first_seen": "2026-12-08T06:01:12.593367+00:00"
-    },
-    {
-      "shop": "Outlet PC",
       "category": "Kauneus & terveys",
       "name": "Pasta del Capitano 0391F01 Bio Hammastahna Hammaskiven Estoon 75 ml Raikkaus, Plakki ja Tupakoitsijoille",
       "disc": 67,
@@ -4763,6 +4391,18 @@
       "link": "https://outlet-pc.com/FI/products/pasta-del-capitano-0391f01-dentifrico-antitartaro-bio-75-ml-frescura-placa-y-fumadores",
       "img": "https://cdn.shopify.com/s/files/1/0680/4219/5247/files/81hx5BSDYWL_5a3394d5-8bc9-4187-bedb-449347339db1.jpg?v=1765573858&width=240&height=240&pad_color=ffffff",
       "first_seen": "2026-12-03T18:35:13.278332+00:00"
+    },
+    {
+      "shop": "Outlet PC",
+      "category": "Elintarvikkeet",
+      "name": "Pakkaus: Spontex 10300017 Puhdistussienet kasvipohjaisella selluloosasienellä Naarmuttamaton 2 kpl",
+      "disc": 67,
+      "sale": 0.99,
+      "reg": 3.0,
+      "inStock": true,
+      "link": "https://outlet-pc.com/FI/products/pack-spontex-10300017-estropajos-con-esponja-de-celulosa-vegetal-no-raya-2-unidades",
+      "img": "https://cdn.shopify.com/s/files/1/0680/4219/5247/files/711q-sqc3wL_4f73f6e3-93a5-4a2a-9e5c-724ea07dd1fb.jpg?v=1791401011&width=240&height=240&pad_color=ffffff",
+      "first_seen": "2026-12-08T07:01:19.973636+00:00"
     },
     {
       "shop": "Outlet PC",
@@ -4779,18 +4419,6 @@
     {
       "shop": "Outlet PC",
       "category": "Elintarvikkeet",
-      "name": "Paul & Louise Yassa-kana ja bulgur 300 g (Vanh: 05/12/2027)",
-      "disc": 67,
-      "sale": 0.99,
-      "reg": 3.0,
-      "inStock": true,
-      "link": "https://outlet-pc.com/FI/products/paul-louise-pollo-yassa-y-su-bulgur-300-g-cad-05-12-2027",
-      "img": "https://cdn.shopify.com/s/files/1/0680/4219/5247/files/61_2BSGiREt8L_9850b473-3f3b-4398-ae3d-812c4d2a83bf.jpg?v=1795032918&width=240&height=240&pad_color=ffffff",
-      "first_seen": "2026-12-08T06:01:12.593367+00:00"
-    },
-    {
-      "shop": "Outlet PC",
-      "category": "Elintarvikkeet",
       "name": "Vitakraft 39906 4 palloa kissoille (2 muovista ja 2 kumista) Monivärinen",
       "disc": 67,
       "sale": 0.99,
@@ -4798,6 +4426,18 @@
       "inStock": true,
       "link": "https://outlet-pc.com/FI/products/vitakraft-39906-pack-de-4-pelotas-para-gatos-2-de-plastico-y-2-de-goma-multicolor",
       "img": "https://cdn.shopify.com/s/files/1/0680/4219/5247/files/B005DYUVM0_0_1778160243796_3c96a449-243a-43ed-b909-306fc8b75427.jpg?v=1778268206&width=240&height=240&pad_color=ffffff",
+      "first_seen": "2026-12-03T18:35:13.278332+00:00"
+    },
+    {
+      "shop": "Outlet PC",
+      "category": "Elintarvikkeet",
+      "name": "Goleador Cola Doppia Colan makuiset pehmeät karkit 15 kpl (Vanh: 31/03/2028)",
+      "disc": 67,
+      "sale": 0.99,
+      "reg": 3.0,
+      "inStock": true,
+      "link": "https://outlet-pc.com/FI/products/goleador-cola-doppia-caramelos-de-goma-sabor-cola-15-unidades-cad-31-03-2028",
+      "img": "https://cdn.shopify.com/s/files/1/0680/4219/5247/files/71lq30huKwL_0d4b4b40-4d61-478d-a2a8-95c46b0668fd.jpg?v=1795637729&width=240&height=240&pad_color=ffffff",
       "first_seen": "2026-12-03T18:35:13.278332+00:00"
     },
     {
@@ -4827,42 +4467,6 @@
     {
       "shop": "Outlet PC",
       "category": "Elintarvikkeet",
-      "name": "Goleador Cola Doppia Colan makuiset pehmeät karkit 15 kpl (Vanh: 31/03/2028)",
-      "disc": 67,
-      "sale": 0.99,
-      "reg": 3.0,
-      "inStock": true,
-      "link": "https://outlet-pc.com/FI/products/goleador-cola-doppia-caramelos-de-goma-sabor-cola-15-unidades-cad-31-03-2028",
-      "img": "https://cdn.shopify.com/s/files/1/0680/4219/5247/files/71lq30huKwL_0d4b4b40-4d61-478d-a2a8-95c46b0668fd.jpg?v=1795637729&width=240&height=240&pad_color=ffffff",
-      "first_seen": "2026-12-03T18:35:13.278332+00:00"
-    },
-    {
-      "shop": "Outlet PC",
-      "category": "Elintarvikkeet",
-      "name": "MORE NUTRITION Zerup Mojito Sokeriton juomatiiviste 65 ml 8 L:lle (Vanh: 24/11/2027)",
-      "disc": 67,
-      "sale": 0.99,
-      "reg": 3.0,
-      "inStock": true,
-      "link": "https://outlet-pc.com/FI/products/more-nutrition-zerup-mojito-concentrado-de-bebida-sin-azucar-65-ml-para-8-l-cad-24-11-2027",
-      "img": "https://cdn.shopify.com/s/files/1/0680/4219/5247/files/61T5XEQZvFL_48381d1b-bb0c-4f35-9f0f-94a201cdbb73.jpg?v=1793132706&width=240&height=240&pad_color=ffffff",
-      "first_seen": "2026-12-03T18:35:13.278332+00:00"
-    },
-    {
-      "shop": "Outlet PC",
-      "category": "Elintarvikkeet",
-      "name": "Felce Azzurra Pavimenti Classico Lattianpuhdistusaine 1 L",
-      "disc": 67,
-      "sale": 0.99,
-      "reg": 3.0,
-      "inStock": true,
-      "link": "https://outlet-pc.com/FI/products/felce-azzurra-pavimenti-classico-limpiador-de-suelos-1-l",
-      "img": "https://cdn.shopify.com/s/files/1/0680/4219/5247/files/71gJ0kmu7qL.jpg?v=1792698358&width=240&height=240&pad_color=ffffff",
-      "first_seen": "2026-12-03T18:35:13.278332+00:00"
-    },
-    {
-      "shop": "Outlet PC",
-      "category": "Elintarvikkeet",
       "name": "La Leonesa Vihreä anissuodate 10 yksikköä (Vanh: 30/12/2027)",
       "disc": 67,
       "sale": 0.99,
@@ -4887,6 +4491,30 @@
     {
       "shop": "Outlet PC",
       "category": "Elintarvikkeet",
+      "name": "Felce Azzurra Pavimenti Classico Lattianpuhdistusaine 1 L",
+      "disc": 67,
+      "sale": 0.99,
+      "reg": 3.0,
+      "inStock": true,
+      "link": "https://outlet-pc.com/FI/products/felce-azzurra-pavimenti-classico-limpiador-de-suelos-1-l",
+      "img": "https://cdn.shopify.com/s/files/1/0680/4219/5247/files/71gJ0kmu7qL.jpg?v=1792698358&width=240&height=240&pad_color=ffffff",
+      "first_seen": "2026-12-03T18:35:13.278332+00:00"
+    },
+    {
+      "shop": "Outlet PC",
+      "category": "Elintarvikkeet",
+      "name": "MORE NUTRITION Zerup Mojito Sokeriton juomatiiviste 65 ml 8 L:lle (Vanh: 24/11/2027)",
+      "disc": 67,
+      "sale": 0.99,
+      "reg": 3.0,
+      "inStock": true,
+      "link": "https://outlet-pc.com/FI/products/more-nutrition-zerup-mojito-concentrado-de-bebida-sin-azucar-65-ml-para-8-l-cad-24-11-2027",
+      "img": "https://cdn.shopify.com/s/files/1/0680/4219/5247/files/61T5XEQZvFL_48381d1b-bb0c-4f35-9f0f-94a201cdbb73.jpg?v=1793132706&width=240&height=240&pad_color=ffffff",
+      "first_seen": "2026-12-03T18:35:13.278332+00:00"
+    },
+    {
+      "shop": "Outlet PC",
+      "category": "Elintarvikkeet",
       "name": "MORE NUTRITION Zerup Mojito Sokeriton juomatiiviste 65 ml 8 L:lle (Vanh: 22/10/2027)",
       "disc": 67,
       "sale": 0.99,
@@ -4899,6 +4527,18 @@
     {
       "shop": "Outlet PC",
       "category": "Elintarvikkeet",
+      "name": "GAYELORD HAUSER - Konjac-helmet - Luonnollinen - Ei huuhtelua - Käyttövalmis - 1 pakkaus 160 g Vaurioitunut pakkaus (Vanh: 09/07/2027)",
+      "disc": 67,
+      "sale": 0.99,
+      "reg": 3.0,
+      "inStock": true,
+      "link": "https://outlet-pc.com/FI/products/gayelord-hauser-perlas-de-konjac-naturaleza-sin-enjuague-listo-para-usar-1-paquete-de-160-g-embalaje-deteriorado-cad-09-07-2027",
+      "img": "https://cdn.shopify.com/s/files/1/0680/4219/5247/files/81l0F_2B09LBL_68df8962-605f-4534-abcd-4e00c516b5b3.jpg?v=1786648487&width=240&height=240&pad_color=ffffff",
+      "first_seen": "2026-12-08T07:01:19.973636+00:00"
+    },
+    {
+      "shop": "Outlet PC",
+      "category": "Elintarvikkeet",
       "name": "Perugina Nero Tumma Suklaa Extra 95% Kaakao Levy 85g Gluteeniton (Vanh: 30/09/2027)",
       "disc": 67,
       "sale": 0.99,
@@ -4906,18 +4546,6 @@
       "inStock": true,
       "link": "https://outlet-pc.com/FI/products/perugina-nero-chocolate-negro-extra-95-cacao-tableta-85g-sin-gluten-cad-30-09-2027",
       "img": "https://cdn.shopify.com/s/files/1/0680/4219/5247/files/61WK9aopKZL_d1f9e6bf-8044-4e8c-ba05-f02b4a531abc.jpg?v=1792437158&width=240&height=240&pad_color=ffffff",
-      "first_seen": "2026-12-03T18:35:13.278332+00:00"
-    },
-    {
-      "shop": "Outlet PC",
-      "category": "Elintarvikkeet",
-      "name": "Royal American Pancake Mix Pannukakkusekoitus 120 g (2 x 60 g) (Vanh: 31/01/2027)",
-      "disc": 67,
-      "sale": 0.99,
-      "reg": 3.0,
-      "inStock": true,
-      "link": "https://outlet-pc.com/FI/products/royal-american-pancake-mix-preparado-para-tortitas-120-g-2-x-60-g-cad-31-01-2027",
-      "img": "https://cdn.shopify.com/s/files/1/0680/4219/5247/files/71DeUBzKh6L_49fad77b-3eda-4fba-a780-fb7982206e67.jpg?v=1795032891&width=240&height=240&pad_color=ffffff",
       "first_seen": "2026-12-03T18:35:13.278332+00:00"
     },
     {
@@ -4934,15 +4562,15 @@
     },
     {
       "shop": "Outlet PC",
-      "category": "Kauneus & terveys",
-      "name": "Antica Erboristeria Tuuheuttava shampoo ohuille hiuksille viikunaopuntiauutteella 250 ml",
+      "category": "Elintarvikkeet",
+      "name": "Royal American Pancake Mix Pannukakkusekoitus 120 g (2 x 60 g) (Vanh: 31/01/2027)",
       "disc": 67,
       "sale": 0.99,
       "reg": 3.0,
       "inStock": true,
-      "link": "https://outlet-pc.com/FI/products/antica-erboristeria-champu-potenciador-para-cabello-fino-con-extracto-de-tuna-250-ml",
-      "img": "https://cdn.shopify.com/s/files/1/0680/4219/5247/files/71OxMB09AvL.jpg?v=1794430006&width=240&height=240&pad_color=ffffff",
-      "first_seen": "2026-12-08T06:24:42.257386+00:00"
+      "link": "https://outlet-pc.com/FI/products/royal-american-pancake-mix-preparado-para-tortitas-120-g-2-x-60-g-cad-31-01-2027",
+      "img": "https://cdn.shopify.com/s/files/1/0680/4219/5247/files/71DeUBzKh6L_49fad77b-3eda-4fba-a780-fb7982206e67.jpg?v=1795032891&width=240&height=240&pad_color=ffffff",
+      "first_seen": "2026-12-03T18:35:13.278332+00:00"
     },
     {
       "shop": "Outlet PC",
@@ -5002,18 +4630,6 @@
       "inStock": true,
       "link": "https://outlet-pc.com/FI/products/nexa-lotte-3653-papamoscas-adhesivo-ecologico-pack-4-uds-sin-insecticidas",
       "img": "https://cdn.shopify.com/s/files/1/0680/4219/5247/files/71b9TAt3PBL_dfa3b713-c906-443b-b3dd-710e4f24f657.jpg?v=1778181477&width=240&height=240&pad_color=ffffff",
-      "first_seen": "2026-12-06T06:01:03.295867+00:00"
-    },
-    {
-      "shop": "Outlet PC",
-      "category": "Elektroniikka",
-      "name": "BGS 8201 Kärjenadapteri lukituskuulalla - 12,5 mm (1/2\") naaras kuusiokoloon 6,3 mm (1/4\")",
-      "disc": 67,
-      "sale": 0.99,
-      "reg": 3.0,
-      "inStock": true,
-      "link": "https://outlet-pc.com/FI/products/adaptador-de-puntas-con-bola-de-retencion-bgs-8201-12-5-mm-1-2-a-hexagono-interior-6-3-mm-1-4",
-      "img": "https://cdn.shopify.com/s/files/1/0680/4219/5247/files/61X52OPeuYL.jpg?v=1793996292&width=240&height=240&pad_color=ffffff",
       "first_seen": "2026-12-06T06:01:03.295867+00:00"
     },
     {
@@ -5091,14 +4707,14 @@
     {
       "shop": "Outlet PC",
       "category": "Kauneus & terveys",
-      "name": "TRESemmé Kuivashampoo Voluminous Lock 250 ml",
+      "name": "Gliss Full Hair Wonder Shampoo Tuuheuttava vaikutus 250 ml",
       "disc": 67,
       "sale": 1.99,
-      "reg": 5.99,
+      "reg": 6.0,
       "inStock": true,
-      "link": "https://outlet-pc.com/FI/products/tresemme-champu-seco-voluminous-lock-250-ml",
-      "img": "https://cdn.shopify.com/s/files/1/0680/4219/5247/files/71NYV-pNj-L.jpg?v=1795811511&width=240&height=240&pad_color=ffffff",
-      "first_seen": "2026-12-08T06:01:12.593367+00:00"
+      "link": "https://outlet-pc.com/FI/products/pack-gliss-full-hair-wonder-champu-efecto-relleno-6-x-250-ml-total-1-50-l",
+      "img": "https://cdn.shopify.com/s/files/1/0680/4219/5247/files/20260923T082818400Z-548_1252d2b6-394f-4764-9027-3dd58eb71e11.png?v=1791401902&width=240&height=240&pad_color=ffffff",
+      "first_seen": "2026-12-08T07:01:19.973636+00:00"
     },
     {
       "shop": "Outlet PC",
@@ -5127,18 +4743,6 @@
     {
       "shop": "Outlet PC",
       "category": "Elintarvikkeet",
-      "name": "Helps Botanicals Eukalyptus Hengitä Eukalyptuksenlehtihauduke 60 g (Vanh: 30/12/2028)",
-      "disc": 67,
-      "sale": 1.99,
-      "reg": 5.99,
-      "inStock": true,
-      "link": "https://outlet-pc.com/FI/products/helps-botanicals-eucalipto-respira-infusion-de-hojas-de-eucalipto-60-g-cad-30-12-2028",
-      "img": "https://cdn.shopify.com/s/files/1/0680/4219/5247/files/20261030T154755736Z-281_765119f9-274c-43dd-8d77-46a0252c9644.png?v=1793651230&width=240&height=240&pad_color=ffffff",
-      "first_seen": "2026-12-03T18:35:13.278332+00:00"
-    },
-    {
-      "shop": "Outlet PC",
-      "category": "Elintarvikkeet",
       "name": "Damira Ensimmäiset keksini Maidoton Laktoositon 8 kuukauden iästä alkaen 24 kpl (Vanh: 09/02/2027)",
       "disc": 67,
       "sale": 1.99,
@@ -5146,6 +4750,18 @@
       "inStock": true,
       "link": "https://outlet-pc.com/FI/products/damira-mis-primeras-galletas-sin-leche-sin-lactosa-desde-8-meses-24-unidades-cad-09-02-2027",
       "img": "https://cdn.shopify.com/s/files/1/0680/4219/5247/files/20261008T142731562Z-654.jpg?v=1791487549&width=240&height=240&pad_color=ffffff",
+      "first_seen": "2026-12-03T18:35:13.278332+00:00"
+    },
+    {
+      "shop": "Outlet PC",
+      "category": "Elintarvikkeet",
+      "name": "Helps Botanicals Eukalyptus Hengitä Eukalyptuksenlehtihauduke 60 g (Vanh: 30/12/2028)",
+      "disc": 67,
+      "sale": 1.99,
+      "reg": 5.99,
+      "inStock": true,
+      "link": "https://outlet-pc.com/FI/products/helps-botanicals-eucalipto-respira-infusion-de-hojas-de-eucalipto-60-g-cad-30-12-2028",
+      "img": "https://cdn.shopify.com/s/files/1/0680/4219/5247/files/20261030T154755736Z-281_765119f9-274c-43dd-8d77-46a0252c9644.png?v=1793651230&width=240&height=240&pad_color=ffffff",
       "first_seen": "2026-12-03T18:35:13.278332+00:00"
     },
     {
@@ -5159,18 +4775,6 @@
       "link": "https://outlet-pc.com/FI/products/nayeco-pelota-tpr-flotante-5-cm-pack-de-3",
       "img": "https://cdn.shopify.com/s/files/1/0680/4219/5247/files/20261201T123440907Z-997.png?v=1796155891&width=240&height=240&pad_color=ffffff",
       "first_seen": "2026-12-05T06:01:08.285759+00:00"
-    },
-    {
-      "shop": "Outlet PC",
-      "category": "Piha & puutarha",
-      "name": "Pakkaus 2 kumikinnasta NAYECO karvanpoistoon ja hierontaan lemmikeille 13 cm, Pistaasinvihreä ja oranssi",
-      "disc": 67,
-      "sale": 1.99,
-      "reg": 5.99,
-      "inStock": true,
-      "link": "https://outlet-pc.com/FI/products/pack-de-2-manoplas-de-goma-nayeco-quitapelo-y-masaje-para-mascotas-13-cm-verde-pistacho-y-naranja",
-      "img": "https://cdn.shopify.com/s/files/1/0680/4219/5247/files/20261130T153155649Z-660.png?v=1796071047&width=240&height=240&pad_color=ffffff",
-      "first_seen": "2026-12-08T06:01:12.593367+00:00"
     },
     {
       "shop": "Outlet PC",
@@ -5218,18 +4822,6 @@
       "inStock": true,
       "link": "https://outlet-pc.com/FI/products/giotto-cera-28120-set-de-12-ceras-redondas-de-colores-vivos-embalaje-deteriorado",
       "img": "https://cdn.shopify.com/s/files/1/0680/4219/5247/files/71EcPNAAm5L_3e57110b-8a08-408f-9e15-e8a315c06074.jpg?v=1771534146&width=240&height=240&pad_color=ffffff",
-      "first_seen": "2026-12-06T06:01:03.295867+00:00"
-    },
-    {
-      "shop": "Outlet PC",
-      "category": "Piha & puutarha",
-      "name": "Säädettävät hyttysverkot ikkunoihin - 2 kpl pakkaus, 150 x 180 cm, pestävät ja ilman porausta",
-      "disc": 67,
-      "sale": 1.99,
-      "reg": 6.0,
-      "inStock": true,
-      "link": "https://outlet-pc.com/FI/products/mosquiteras-ajustables-para-ventanas-pack-de-2-150-x-180-cm-lavables-y-sin-necesidad-de-taladrar",
-      "img": "https://cdn.shopify.com/s/files/1/0680/4219/5247/files/81GCHFw2aHL_970bad66-4f6c-47b4-badc-7f7ccb268657.jpg?v=1765572429&width=240&height=240&pad_color=ffffff",
       "first_seen": "2026-12-06T06:01:03.295867+00:00"
     },
     {
@@ -5282,18 +4874,6 @@
     },
     {
       "shop": "Outlet PC",
-      "category": "Elintarvikkeet",
-      "name": "3 kpl NAYECO-urheilupalloja lateksista nystyröillä 10 cm",
-      "disc": 67,
-      "sale": 2.99,
-      "reg": 8.99,
-      "inStock": true,
-      "link": "https://outlet-pc.com/FI/products/pack-3-pelotas-de-deporte-nayeco-de-latex-con-pinchos-10-cm",
-      "img": "https://cdn.shopify.com/s/files/1/0680/4219/5247/files/20261029T102539805Z-844.jpg?v=1793392550&width=240&height=240&pad_color=ffffff",
-      "first_seen": "2026-12-05T06:01:08.285759+00:00"
-    },
-    {
-      "shop": "Outlet PC",
       "category": "Piha & puutarha",
       "name": "NAYECO 3 kpl puista kissanlelua, joissa kissanminttua, höyheniä ja kulkunen",
       "disc": 67,
@@ -5302,6 +4882,18 @@
       "inStock": true,
       "link": "https://outlet-pc.com/FI/products/nayeco-pack-3-varas-para-gatos-de-madera-con-catnip-plumas-y-cascabel",
       "img": "https://cdn.shopify.com/s/files/1/0680/4219/5247/files/20261029T101221409Z-449.jpg?v=1793393084&width=240&height=240&pad_color=ffffff",
+      "first_seen": "2026-12-05T06:01:08.285759+00:00"
+    },
+    {
+      "shop": "Outlet PC",
+      "category": "Elintarvikkeet",
+      "name": "3 kpl NAYECO-urheilupalloja lateksista nystyröillä 10 cm",
+      "disc": 67,
+      "sale": 2.99,
+      "reg": 8.99,
+      "inStock": true,
+      "link": "https://outlet-pc.com/FI/products/pack-3-pelotas-de-deporte-nayeco-de-latex-con-pinchos-10-cm",
+      "img": "https://cdn.shopify.com/s/files/1/0680/4219/5247/files/20261029T102539805Z-844.jpg?v=1793392550&width=240&height=240&pad_color=ffffff",
       "first_seen": "2026-12-05T06:01:08.285759+00:00"
     },
     {
@@ -5486,18 +5078,6 @@
     },
     {
       "shop": "Outlet PC",
-      "category": "Vaatteet & kengät",
-      "name": "Koko: XS-S - OB Period Briefs Uudelleenkäytettävät kuukautisalushousut musta",
-      "disc": 67,
-      "sale": 4.99,
-      "reg": 15.0,
-      "inStock": true,
-      "link": "https://outlet-pc.com/FI/products/talla-xs-s-ob-period-briefs-bragas-menstruales-reutilizables-negro",
-      "img": "https://cdn.shopify.com/s/files/1/0680/4219/5247/files/71QCQaQoXKL.jpg?v=1794428676&width=240&height=240&pad_color=ffffff",
-      "first_seen": "2026-12-03T18:35:13.278332+00:00"
-    },
-    {
-      "shop": "Outlet PC",
       "category": "Piha & puutarha",
       "name": "Schesir Adult Small Maintenance Kala Koiranruoka pienille roduille 2 kg (Vanh: 30/04/2027)",
       "disc": 67,
@@ -5506,6 +5086,18 @@
       "inStock": true,
       "link": "https://outlet-pc.com/FI/products/schesir-adult-small-maintenance-pescado-pienso-para-perros-de-raza-pequena-2-kg-cad-30-04-2027",
       "img": "https://cdn.shopify.com/s/files/1/0680/4219/5247/files/51VPLqbfZ1L_77c6896f-ed83-4885-984c-1a5e285bd4ce.jpg?v=1793909760&width=240&height=240&pad_color=ffffff",
+      "first_seen": "2026-12-03T18:35:13.278332+00:00"
+    },
+    {
+      "shop": "Outlet PC",
+      "category": "Vaatteet & kengät",
+      "name": "Koko: XS-S - OB Period Briefs Uudelleenkäytettävät kuukautisalushousut musta",
+      "disc": 67,
+      "sale": 4.99,
+      "reg": 15.0,
+      "inStock": true,
+      "link": "https://outlet-pc.com/FI/products/talla-xs-s-ob-period-briefs-bragas-menstruales-reutilizables-negro",
+      "img": "https://cdn.shopify.com/s/files/1/0680/4219/5247/files/71QCQaQoXKL.jpg?v=1794428676&width=240&height=240&pad_color=ffffff",
       "first_seen": "2026-12-03T18:35:13.278332+00:00"
     },
     {
@@ -5579,18 +5171,6 @@
       "link": "https://outlet-pc.com/FI/products/pack-esteval-zumo-de-jengibre-100-natural-12-x-250-ml-total-3-l-cad-11-03-2027",
       "img": "https://cdn.shopify.com/s/files/1/0680/4219/5247/files/20261126T084951900Z-358.jpg?v=1796242319&width=240&height=240&pad_color=ffffff",
       "first_seen": "2026-12-03T18:35:13.278332+00:00"
-    },
-    {
-      "shop": "Outlet PC",
-      "category": "Elintarvikkeet",
-      "name": "Pakkaus: Esteval Jus de Bouye Baobab-mehu 12 x 250 ml (Yhteensä 3 L) (Vanh: 18/02/2027)",
-      "disc": 67,
-      "sale": 5.99,
-      "reg": 17.99,
-      "inStock": true,
-      "link": "https://outlet-pc.com/FI/products/pack-esteval-jus-de-bouye-jugo-de-baobab-12-x-250-ml-total-3-l-cad-18-02-2027",
-      "img": "https://cdn.shopify.com/s/files/1/0680/4219/5247/files/20261126T090427755Z-304.jpg?v=1795723855&width=240&height=240&pad_color=ffffff",
-      "first_seen": "2026-12-08T06:24:42.257386+00:00"
     },
     {
       "shop": "Outlet PC",
@@ -5702,30 +5282,6 @@
     },
     {
       "shop": "Outlet PC",
-      "category": "Piha & puutarha",
-      "name": "Meray Dakota Paahdetut ja erittäin suolatut auringonkukansiemenet 250g (Vanh: 27/03/2027)",
-      "disc": 66,
-      "sale": 0.99,
-      "reg": 2.89,
-      "inStock": true,
-      "link": "https://outlet-pc.com/FI/products/meray-dakota-pipas-de-girasol-tostadas-y-extra-saladas-250g-cad-27-03-2027",
-      "img": "https://cdn.shopify.com/s/files/1/0680/4219/5247/files/812OfXUSgpL_584cb054-21d0-4c5a-a229-9c1b4cc5d8a3.jpg?v=1791401360&width=240&height=240&pad_color=ffffff",
-      "first_seen": "2026-12-08T06:01:12.593367+00:00"
-    },
-    {
-      "shop": "Motonet",
-      "category": "Muut",
-      "name": "Fazer Kismet patukka 55 g",
-      "disc": 66,
-      "sale": 1.19,
-      "reg": 3.49,
-      "inStock": false,
-      "link": "https://www.motonet.fi/tuote/fazer-kismet-patukka-55-g?product=42-9367",
-      "img": "https://cdn.broman.group/api/image/v2/image/motonet/productcode/42-9367/300/300/80/FFFFFF00.webp",
-      "first_seen": "2026-12-08T06:24:42.257386+00:00"
-    },
-    {
-      "shop": "Outlet PC",
       "category": "Kauneus & terveys",
       "name": "Revlon Professional Orofluido Radiance Hiusnaamio arganöljyllä 500 ml",
       "disc": 66,
@@ -5735,18 +5291,6 @@
       "link": "https://outlet-pc.com/FI/products/revlon-professional-orofluido-radiance-mascarilla-con-aceite-de-argan-500-ml",
       "img": "https://cdn.shopify.com/s/files/1/0680/4219/5247/files/61a75EIO3kL.jpg?v=1788981130&width=240&height=240&pad_color=ffffff",
       "first_seen": "2026-12-03T18:35:13.278332+00:00"
-    },
-    {
-      "shop": "Outlet PC",
-      "category": "Koti & sisustus",
-      "name": "tesa 70041 Keittiöjärjestelijä M, Itsekiinnittyvä Kisko, Bambu/Valkoinen, 2 Hyllyä, Ruukku",
-      "disc": 66,
-      "sale": 19.99,
-      "reg": 59.0,
-      "inStock": true,
-      "link": "https://outlet-pc.com/FI/products/tesa-70041-organizador-de-cocina-m-riel-autoadhesivo-bambu-blanco-2-repisas-maceta",
-      "img": "https://cdn.shopify.com/s/files/1/0680/4219/5247/files/61Le5kbN6aL.jpg?v=1772828829&width=240&height=240&pad_color=ffffff",
-      "first_seen": "2026-12-06T06:01:03.295867+00:00"
     },
     {
       "shop": "Outlet PC",
@@ -5794,18 +5338,6 @@
       "inStock": true,
       "link": "https://moposport.fi/tupet-crossi-musta",
       "img": "https://moposport.fi/wp-content/uploads/2020/08/235-315-1-150x150.jpg",
-      "first_seen": "2026-12-08T06:01:12.593367+00:00"
-    },
-    {
-      "shop": "Outlet PC",
-      "category": "Kauneus & terveys",
-      "name": "Marvis Classic Strong Mint Hammastahna 85 ml Vaurioitunut pakkaus",
-      "disc": 65,
-      "sale": 5.99,
-      "reg": 17.0,
-      "inStock": true,
-      "link": "https://outlet-pc.com/FI/products/marvis-classic-strong-mint-toothpaste-85-ml-1-unidad-85-ml-embalaje-deteriorado",
-      "img": "https://cdn.shopify.com/s/files/1/0680/4219/5247/files/1150980_4ec50f81-1a40-4505-b040-aa5b3ebad4ba.jpg?v=1781724366&width=240&height=240&pad_color=ffffff",
       "first_seen": "2026-12-08T06:01:12.593367+00:00"
     },
     {
@@ -5893,6 +5425,18 @@
       "first_seen": "2026-12-03T07:51:50.071689+00:00"
     },
     {
+      "shop": "Power",
+      "category": "Elektroniikka",
+      "name": "Tommee Tippee Perfect Prep maidonkorvikkeen lämmitin, valkoinen",
+      "disc": 65,
+      "sale": 69.0,
+      "reg": 199.0,
+      "inStock": true,
+      "link": "https://www.power.fi/kauneus-ja-terveys/lastentarvikkeet/vauvojen-ruokinta/tuttipullon-ja-korvikkeenlammittimet/tommee-tippee-perfect-prep-maidonkorvikkeen-lammitin-valkoinen/p-1134020",
+      "img": "https://media.power-cdn.net/images/h-5f38a29ebf0e537fe0d712e0e8ab2dec/products/1134020/1134020_3_300x300_t_g.webp",
+      "first_seen": "2026-12-08T07:01:19.973636+00:00"
+    },
+    {
       "shop": "Outlet PC",
       "category": "Työkalut & rakentaminen",
       "name": "Black+Decker BCD003MEM2KQ-QW Iskevä porakone 18V 21 000 ipm 2 litiumakulla 4,0 Ah ja 2 Ah Vaurioitunut pakkaus",
@@ -5929,66 +5473,6 @@
       "first_seen": "2026-12-08T06:24:42.257386+00:00"
     },
     {
-      "shop": "Motonet",
-      "category": "Muut",
-      "name": "Karl Fazer Crunchy Vadelma 50 g",
-      "disc": 64,
-      "sale": 1.79,
-      "reg": 4.99,
-      "inStock": false,
-      "link": "https://www.motonet.fi/tuote/karl-fazer-crunchy-vadelma-50-g?product=86-04670",
-      "img": "https://cdn.broman.group/api/image/v2/image/motonet/productcode/86-04670/300/300/80/FFFFFF00.webp",
-      "first_seen": "2026-12-08T06:24:42.257386+00:00"
-    },
-    {
-      "shop": "Motonet",
-      "category": "Elintarvikkeet",
-      "name": "Karl Fazer Crunchy suklaapatukka 55 g",
-      "disc": 64,
-      "sale": 1.79,
-      "reg": 4.99,
-      "inStock": false,
-      "link": "https://www.motonet.fi/tuote/karl-fazer-crunchy-suklaapatukka-55-g?product=86-01799",
-      "img": "https://cdn.broman.group/api/image/v2/image/motonet/productcode/86-01799/300/300/80/FFFFFF00.webp",
-      "first_seen": "2026-12-08T06:24:42.257386+00:00"
-    },
-    {
-      "shop": "Motonet",
-      "category": "Muut",
-      "name": "Fazer Dumle Crunchy Salted Caramel 55 g",
-      "disc": 64,
-      "sale": 1.79,
-      "reg": 4.99,
-      "inStock": false,
-      "link": "https://www.motonet.fi/tuote/fazer-dumle-crunchy-salted-caramel-55-g?product=86-03439",
-      "img": "https://cdn.broman.group/api/image/v2/image/motonet/productcode/86-03439/300/300/80/FFFFFF00.webp",
-      "first_seen": "2026-12-08T06:24:42.257386+00:00"
-    },
-    {
-      "shop": "Motonet",
-      "category": "Elintarvikkeet",
-      "name": "Geisha Crunchy suklaapatukka 50 g",
-      "disc": 64,
-      "sale": 1.79,
-      "reg": 4.99,
-      "inStock": false,
-      "link": "https://www.motonet.fi/tuote/geisha-crunchy-suklaapatukka-50-g?product=86-02199",
-      "img": "https://cdn.broman.group/api/image/v2/image/motonet/productcode/86-02199/300/300/80/FFFFFF00.webp",
-      "first_seen": "2026-12-08T06:24:42.257386+00:00"
-    },
-    {
-      "shop": "Motonet",
-      "category": "Muut",
-      "name": "Fazer Maxi Pätkis Crunchy 55 g",
-      "disc": 64,
-      "sale": 1.79,
-      "reg": 4.99,
-      "inStock": false,
-      "link": "https://www.motonet.fi/tuote/fazer-maxi-patkis-crunchy-55-g?product=86-01083",
-      "img": "https://cdn.broman.group/api/image/v2/image/motonet/productcode/86-01083/300/300/80/FFFFFF00.webp",
-      "first_seen": "2026-12-08T06:24:42.257386+00:00"
-    },
-    {
       "shop": "Outlet PC",
       "category": "Vaatteet & kengät",
       "name": "Gold Kili Tontin Oolong-tee 100 pussia 200g (Vanh: 01/07/2027)",
@@ -5999,6 +5483,18 @@
       "link": "https://outlet-pc.com/FI/products/gold-kili-tontin-oolong-tea-100-bolsitas-200g-cad-01-07-2027",
       "img": "https://cdn.shopify.com/s/files/1/0680/4219/5247/files/20261022T143945258Z-291.jpg?v=1792698856&width=240&height=240&pad_color=ffffff",
       "first_seen": "2026-12-03T18:35:13.278332+00:00"
+    },
+    {
+      "shop": "Power",
+      "category": "Elektroniikka",
+      "name": "Philips FC8063/01 mikrokuituliinat",
+      "disc": 64,
+      "sale": 2.0,
+      "reg": 7.0,
+      "inStock": true,
+      "link": "https://www.power.fi/koti-ja-piha/imurointi-ja-siivous/imurointitarvikkeet/varsi-imurin-tarvikkeet/philips-fc806301-mikrokuituliinat/p-999520",
+      "img": "https://media.power-cdn.net/images/h-825862a7d2d52d2673b24c6ef69ef8e8/products/999520/999520_3_300x300_t_g.webp",
+      "first_seen": "2026-12-08T07:01:19.973636+00:00"
     },
     {
       "shop": "EMC24",
@@ -6015,18 +5511,6 @@
     {
       "shop": "Outlet PC",
       "category": "Työkalut & rakentaminen",
-      "name": "GEB Gebajoint Tiivistysmassa 500g Ammattimainen Liima Saumoihin ja Korjauksiin Vaurioitunut Pakkaus (Vanh: 07/01/2027)",
-      "disc": 64,
-      "sale": 3.99,
-      "reg": 11.0,
-      "inStock": true,
-      "link": "https://outlet-pc.com/FI/products/geb-gebajoint-masilla-selladora-500g-adhesivo-profesional-para-juntas-y-reparaciones-embalaje-deteriorado-cad-07-01-2027",
-      "img": "https://cdn.shopify.com/s/files/1/0680/4219/5247/files/61-zc8juuJL.jpg?v=1770149602&width=240&height=240&pad_color=ffffff",
-      "first_seen": "2026-12-06T06:01:03.295867+00:00"
-    },
-    {
-      "shop": "Outlet PC",
-      "category": "Työkalut & rakentaminen",
       "name": "Amadeus Wood MM Ruukku puuefektillä 10 x 14 x 14 cm",
       "disc": 64,
       "sale": 3.99,
@@ -6035,6 +5519,18 @@
       "link": "https://outlet-pc.com/FI/products/amadeus-wood-mm-macetero-con-efecto-madera-10-x-14-x-14-cm",
       "img": "https://cdn.shopify.com/s/files/1/0680/4219/5247/files/20261204T142608492Z-962.png?v=1796415702&width=240&height=240&pad_color=ffffff",
       "first_seen": "2026-12-07T06:01:09.204077+00:00"
+    },
+    {
+      "shop": "Outlet PC",
+      "category": "Työkalut & rakentaminen",
+      "name": "GEB Gebajoint Tiivistysmassa 500g Ammattimainen Liima Saumoihin ja Korjauksiin Vaurioitunut Pakkaus (Vanh: 07/01/2027)",
+      "disc": 64,
+      "sale": 3.99,
+      "reg": 11.0,
+      "inStock": true,
+      "link": "https://outlet-pc.com/FI/products/geb-gebajoint-masilla-selladora-500g-adhesivo-profesional-para-juntas-y-reparaciones-embalaje-deteriorado-cad-07-01-2027",
+      "img": "https://cdn.shopify.com/s/files/1/0680/4219/5247/files/61-zc8juuJL.jpg?v=1770149602&width=240&height=240&pad_color=ffffff",
+      "first_seen": "2026-12-06T06:01:03.295867+00:00"
     },
     {
       "shop": "EMC24",
@@ -6099,6 +5595,30 @@
     {
       "shop": "Outlet PC",
       "category": "Elintarvikkeet",
+      "name": "FirstMate Grain Friendly Cat & Kitten Kana ja kala 2,3 kg (Vanh: 06/03/2027)",
+      "disc": 64,
+      "sale": 8.99,
+      "reg": 24.99,
+      "inStock": true,
+      "link": "https://outlet-pc.com/FI/products/firstmate-grain-friendly-cat-kitten-pollo-y-pescado-2-3-kg-cad-06-03-2027",
+      "img": "https://cdn.shopify.com/s/files/1/0680/4219/5247/files/71wEI6YO0oL_4873cf3b-8954-4166-99c1-5b6aeb159963.jpg?v=1784056296&width=240&height=240&pad_color=ffffff",
+      "first_seen": "2026-12-08T07:01:19.973636+00:00"
+    },
+    {
+      "shop": "Outlet PC",
+      "category": "Elintarvikkeet",
+      "name": "Ariel Professional Pods Allin1 48kpl ammattimaiseen puhdistukseen",
+      "disc": 64,
+      "sale": 12.99,
+      "reg": 35.99,
+      "inStock": true,
+      "link": "https://outlet-pc.com/FI/products/ariel-profesional-pods-allin1-48uds-limpieza-profesional",
+      "img": "https://cdn.shopify.com/s/files/1/0680/4219/5247/files/x10-92.png?v=1792611029&width=240&height=240&pad_color=ffffff",
+      "first_seen": "2026-12-08T07:01:19.973636+00:00"
+    },
+    {
+      "shop": "Outlet PC",
+      "category": "Elintarvikkeet",
       "name": "6 pullon pakkaus Cava Codorníu Cuvée Barcelona 1872 Brut 0,75 L (Yhteensä 4,50 L)",
       "disc": 64,
       "sale": 24.99,
@@ -6145,18 +5665,6 @@
       "first_seen": "2026-12-03T07:51:50.071689+00:00"
     },
     {
-      "shop": "Motonet",
-      "category": "Muut",
-      "name": "Woodlander varpaanlämmitin 2 kpl/pkt",
-      "disc": 63,
-      "sale": 1.49,
-      "reg": 3.99,
-      "inStock": false,
-      "link": "https://www.motonet.fi/tuote/woodlander-varpaanlammitin-2-kplpkt?product=55-19399",
-      "img": "https://cdn.broman.group/api/image/v2/image/motonet/productcode/55-19399/300/300/80/FFFFFF00.webp",
-      "first_seen": "2026-12-08T06:24:42.257386+00:00"
-    },
-    {
       "shop": "EMC24",
       "category": "Auto & moto",
       "name": "NGK SYTYTYSTULPPA BR6HS-10",
@@ -6181,30 +5689,6 @@
       "first_seen": "2026-12-03T07:51:50.071689+00:00"
     },
     {
-      "shop": "Motonet",
-      "category": "Muut",
-      "name": "MTX pakkausteippi 48 mm x 66 m kirkas",
-      "disc": 63,
-      "sale": 2.99,
-      "reg": 7.99,
-      "inStock": false,
-      "link": "https://www.motonet.fi/tuote/mtx-pakkausteippi-48-mm-x-66-m-kirkas?product=75-02084",
-      "img": "https://cdn.broman.group/api/image/v2/image/motonet/productcode/75-02084/300/300/80/FFFFFF00.webp",
-      "first_seen": "2026-12-08T06:24:42.257386+00:00"
-    },
-    {
-      "shop": "Motonet",
-      "category": "Muut",
-      "name": "MTX pakkausteippi 48 mm x 66 m ruskea",
-      "disc": 63,
-      "sale": 2.99,
-      "reg": 7.99,
-      "inStock": false,
-      "link": "https://www.motonet.fi/tuote/mtx-pakkausteippi-48-mm-x-66-m-ruskea?product=75-02085",
-      "img": "https://cdn.broman.group/api/image/v2/image/motonet/productcode/75-02085/300/300/80/FFFFFF00.webp",
-      "first_seen": "2026-12-08T06:24:42.257386+00:00"
-    },
-    {
       "shop": "Outlet PC",
       "category": "Kauneus & terveys",
       "name": "Listerine Total Care 6 in 1 Suuvesi Voimakas Piparminttu 250 ml",
@@ -6215,18 +5699,6 @@
       "link": "https://outlet-pc.com/FI/products/listerine-cuidado-total-6-en-1-enjuague-bucal-menta-intensa-250-ml",
       "img": "https://cdn.shopify.com/s/files/1/0680/4219/5247/files/20261016T141846803Z-283.png?v=1792610104&width=240&height=240&pad_color=ffffff",
       "first_seen": "2026-12-03T18:35:13.278332+00:00"
-    },
-    {
-      "shop": "Outlet PC",
-      "category": "Kauneus & terveys",
-      "name": "Sanex Vartalodeodorantti voide herkkä 75 ml - 72h suoja ilman alumiinisuoloja",
-      "disc": 63,
-      "sale": 2.99,
-      "reg": 8.0,
-      "inStock": true,
-      "link": "https://outlet-pc.com/FI/products/sanex-desodorante-corporal-completo-crema-sensible-75-ml-proteccion-72h-sin-sales-de-aluminio",
-      "img": "https://cdn.shopify.com/s/files/1/0680/4219/5247/files/6127MP4a7UL.jpg?v=1795119100&width=240&height=240&pad_color=ffffff",
-      "first_seen": "2026-12-08T06:01:12.593367+00:00"
     },
     {
       "shop": "EMC24",
@@ -6277,18 +5749,6 @@
       "first_seen": "2026-12-06T06:01:03.295867+00:00"
     },
     {
-      "shop": "Outlet PC",
-      "category": "Työkalut & rakentaminen",
-      "name": "Gre PLED2 Sarja 2 valkoista LED-valonheitintä maanpäällisiin uima-altaisiin magneettiset kaukosäätimellä",
-      "disc": 63,
-      "sale": 14.99,
-      "reg": 39.99,
-      "inStock": true,
-      "link": "https://outlet-pc.com/FI/products/gre-pled2-conjunto-de-2-proyectores-led-blancos-para-piscinas-elevadas-magneticos-con-mando-a-distancia",
-      "img": "https://cdn.shopify.com/s/files/1/0680/4219/5247/files/20260618T110650370Z-567_27a7434d-9475-4d1b-81b2-15d3812cd3c4.jpg?v=1784315520&width=240&height=240&pad_color=ffffff",
-      "first_seen": "2026-12-06T06:01:03.295867+00:00"
-    },
-    {
       "shop": "Verkkokauppa.com",
       "category": "Elektroniikka",
       "name": "Doro Senior Watch -älykello, musta",
@@ -6314,18 +5774,6 @@
     },
     {
       "shop": "Outlet PC",
-      "category": "Koti & sisustus",
-      "name": "Nayeco Look Cat Me Pehmeä peitto kissalle 70 x 60 cm",
-      "disc": 62,
-      "sale": 1.5,
-      "reg": 3.99,
-      "inStock": true,
-      "link": "https://outlet-pc.com/FI/products/nayeco-look-cat-me-manta-suave-para-gato-70-x-60-cm",
-      "img": "https://cdn.shopify.com/s/files/1/0680/4219/5247/files/20261029T101146314Z-770.jpg?v=1793391555&width=240&height=240&pad_color=ffffff",
-      "first_seen": "2026-12-05T06:01:08.285759+00:00"
-    },
-    {
-      "shop": "Outlet PC",
       "category": "Elintarvikkeet",
       "name": "Good Bio Omenamehu Granny Luomu 1 L (Vanh: 30/03/2027)",
       "disc": 62,
@@ -6347,6 +5795,18 @@
       "link": "https://outlet-pc.com/FI/products/signal-white-now-forever-young-pasta-de-dientes-3-en-1-blanqueadora-y-antimanchas-75-ml",
       "img": "https://cdn.shopify.com/s/files/1/0680/4219/5247/files/41oNo_2BvJ77L.jpg?v=1794427982&width=240&height=240&pad_color=ffffff",
       "first_seen": "2026-12-03T18:35:13.278332+00:00"
+    },
+    {
+      "shop": "Outlet PC",
+      "category": "Koti & sisustus",
+      "name": "Nayeco Look Cat Me Pehmeä peitto kissalle 70 x 60 cm",
+      "disc": 62,
+      "sale": 1.5,
+      "reg": 3.99,
+      "inStock": true,
+      "link": "https://outlet-pc.com/FI/products/nayeco-look-cat-me-manta-suave-para-gato-70-x-60-cm",
+      "img": "https://cdn.shopify.com/s/files/1/0680/4219/5247/files/20261029T101146314Z-770.jpg?v=1793391555&width=240&height=240&pad_color=ffffff",
+      "first_seen": "2026-12-05T06:01:08.285759+00:00"
     },
     {
       "shop": "Outlet PC",
@@ -6671,6 +6131,42 @@
       "link": "https://moposport.fi/umpikypara-revenge-musta-harmaa-xl",
       "img": "",
       "first_seen": "2026-12-08T06:01:12.593367+00:00"
+    },
+    {
+      "shop": "Power",
+      "category": "Koti & sisustus",
+      "name": "Eletra LED-lamppu E27 A60 8.5W 2 kpl",
+      "disc": 61,
+      "sale": 1.0,
+      "reg": 4.9,
+      "inStock": true,
+      "link": "https://www.power.fi/koti-ja-piha/valaistus/lamput/eletra-led-lamppu-e27-a60-85w-2-kpl/p-3063343",
+      "img": "https://media.power-cdn.net/images/h-0c4915ad821e7a29751ed2a4e6cd5567/products/3063343/3063343_4_600x600_t_g.webp",
+      "first_seen": "2026-12-08T07:01:19.973636+00:00"
+    },
+    {
+      "shop": "Power",
+      "category": "Koti & sisustus",
+      "name": "Kulz KLE14C160C E14 2W 160LM LED-lamppu, kirkas lasi",
+      "disc": 61,
+      "sale": 1.0,
+      "reg": 4.9,
+      "inStock": true,
+      "link": "https://www.power.fi/koti-ja-piha/valaistus/lamput/kulz-kle14c160c-e14-2w-160lm-led-lamppu-kirkas-lasi/p-1887553",
+      "img": "https://media.power-cdn.net/images/h-93e9359a28ee9086c2c8f3e74b739e6a/products/1887553/1887553_2_600x600_w_g.webp",
+      "first_seen": "2026-12-08T07:01:19.973636+00:00"
+    },
+    {
+      "shop": "Power",
+      "category": "Koti & sisustus",
+      "name": "Eletra LED-lamppu GU10 2.9W 2 kpl",
+      "disc": 61,
+      "sale": 1.0,
+      "reg": 4.9,
+      "inStock": true,
+      "link": "https://www.power.fi/koti-ja-piha/valaistus/lamput/eletra-led-lamppu-gu10-29w-2-kpl/p-3063342",
+      "img": "https://media.power-cdn.net/images/h-551d511056c7bc1bdc01bcbe5f6beda2/products/3063342/3063342_4_300x300_t_g.webp",
+      "first_seen": "2026-12-08T07:01:19.973636+00:00"
     },
     {
       "shop": "EMC24",
@@ -9613,18 +9109,6 @@
       "first_seen": "2026-12-08T06:01:12.593367+00:00"
     },
     {
-      "shop": "Motonet",
-      "category": "Muut",
-      "name": "MTX maalarinteippi 24 mm x 50 m",
-      "disc": 60,
-      "sale": 1.99,
-      "reg": 5.0,
-      "inStock": false,
-      "link": "https://www.motonet.fi/tuote/mtx-maalarinteippi-24-mm-x-50-m?product=75-02081",
-      "img": "https://cdn.broman.group/api/image/v2/image/motonet/productcode/75-02081/300/300/80/FFFFFF00.webp",
-      "first_seen": "2026-12-08T06:24:42.257386+00:00"
-    },
-    {
       "shop": "Outlet PC",
       "category": "Elintarvikkeet",
       "name": "DR. BECKMANN Putzstein Yleispuhdistuskivi sienellä 550 g",
@@ -9651,6 +9135,18 @@
     {
       "shop": "Outlet PC",
       "category": "Elintarvikkeet",
+      "name": "Whole Earth Maapähkinävoi Rapea Bio 227 g (Vanh: 04/04/2027)",
+      "disc": 60,
+      "sale": 1.99,
+      "reg": 4.99,
+      "inStock": true,
+      "link": "https://outlet-pc.com/FI/products/whole-earth-crema-de-cacahuete-crujiente-bio-227-g-cad-04-04-2027",
+      "img": "https://cdn.shopify.com/s/files/1/0680/4219/5247/files/71vT5-Le8nL_def239bc-f6c4-4e3d-99ce-45c5f5e04581.jpg?v=1789413228&width=240&height=240&pad_color=ffffff",
+      "first_seen": "2026-12-03T18:35:13.278332+00:00"
+    },
+    {
+      "shop": "Outlet PC",
+      "category": "Elintarvikkeet",
       "name": "Whole Earth Luomu Maapähkinävoi Crunchy 227 g (Vanh: 15/08/2027)",
       "disc": 60,
       "sale": 1.99,
@@ -9663,14 +9159,14 @@
     {
       "shop": "Outlet PC",
       "category": "Elintarvikkeet",
-      "name": "Whole Earth Maapähkinävoi Rapea Bio 227 g (Vanh: 04/04/2027)",
+      "name": "Mulino Bianco Baiocchi Kaakao- ja hasselpähkinäkerma-täytteiset keksit 260 g (Vanh: 04/07/2027)",
       "disc": 60,
       "sale": 1.99,
-      "reg": 4.99,
+      "reg": 5.0,
       "inStock": true,
-      "link": "https://outlet-pc.com/FI/products/whole-earth-crema-de-cacahuete-crujiente-bio-227-g-cad-04-04-2027",
-      "img": "https://cdn.shopify.com/s/files/1/0680/4219/5247/files/71vT5-Le8nL_def239bc-f6c4-4e3d-99ce-45c5f5e04581.jpg?v=1789413228&width=240&height=240&pad_color=ffffff",
-      "first_seen": "2026-12-03T18:35:13.278332+00:00"
+      "link": "https://outlet-pc.com/FI/products/mulino-bianco-baiocchi-galletas-rellenas-de-crema-de-cacao-y-avellana-260-g-cad-04-07-2027",
+      "img": "https://cdn.shopify.com/s/files/1/0680/4219/5247/files/81heYG4XmXL_0c3312e9-3f44-4d7e-92ce-d4b661d68870.jpg?v=1795724143&width=240&height=240&pad_color=ffffff",
+      "first_seen": "2026-12-08T07:01:19.973636+00:00"
     },
     {
       "shop": "Outlet PC",
@@ -9699,18 +9195,6 @@
     {
       "shop": "Outlet PC",
       "category": "Elintarvikkeet",
-      "name": "Whole Earth Luomu maapähkinävoi Smooth 227 g (Vanh: 15/08/2027)",
-      "disc": 60,
-      "sale": 1.99,
-      "reg": 4.99,
-      "inStock": true,
-      "link": "https://outlet-pc.com/FI/products/whole-earth-crema-de-cacahuete-ecologica-smooth-227-g-cad-15-08-2027",
-      "img": "https://cdn.shopify.com/s/files/1/0680/4219/5247/files/61WekzFqzXL_541d689a-4ec4-4ca4-9f6c-37ec5a82c2f0.jpg?v=1795465247&width=240&height=240&pad_color=ffffff",
-      "first_seen": "2026-12-05T06:01:08.285759+00:00"
-    },
-    {
-      "shop": "Outlet PC",
-      "category": "Elintarvikkeet",
       "name": "Lipton Uni-yrttihauduke, jossa on melatoniinia, kamomillaa ja vaniljaa 17 pussia (Vanh: 30/04/2028)",
       "disc": 60,
       "sale": 1.99,
@@ -9723,18 +9207,6 @@
     {
       "shop": "Outlet PC",
       "category": "Elintarvikkeet",
-      "name": "VINFER Campero Smaragdijalokivet ilmanraikastin Sitrushedelmät aerosoli 250 ml hajunsyöjällä",
-      "disc": 60,
-      "sale": 1.99,
-      "reg": 4.99,
-      "inStock": true,
-      "link": "https://outlet-pc.com/FI/products/ambientador-vinfer-campero-joyas-esmeralda-frutas-citricas-en-aerosol-250-ml-con-eliminador-de-olores",
-      "img": "https://cdn.shopify.com/s/files/1/0680/4219/5247/files/20261118T154705044Z-424.png?v=1795032866&width=240&height=240&pad_color=ffffff",
-      "first_seen": "2026-12-06T06:01:03.295867+00:00"
-    },
-    {
-      "shop": "Outlet PC",
-      "category": "Elintarvikkeet",
       "name": "Purina Gourmet Perle Duetti Ruokaa aikuisille kissoille Lihavalikoima 4 x 85 g (Vanh: 31/03/2028)",
       "disc": 60,
       "sale": 1.99,
@@ -9742,6 +9214,18 @@
       "inStock": true,
       "link": "https://outlet-pc.com/FI/products/purina-gourmet-perle-duetti-alimento-para-gatos-adultos-seleccion-de-carnes-4-x-85-g-cad-31-03-2028",
       "img": "https://cdn.shopify.com/s/files/1/0680/4219/5247/files/71zUNSozjQL_8639712d-c62b-4882-95b1-2abbc8f561c7.jpg?v=1794600983&width=240&height=240&pad_color=ffffff",
+      "first_seen": "2026-12-03T18:35:13.278332+00:00"
+    },
+    {
+      "shop": "Outlet PC",
+      "category": "Elintarvikkeet",
+      "name": "Intima Natural Origins Gel Active Regulator Karpalouutteella 200 ml (Vanh: 30/11/2027)",
+      "disc": 60,
+      "sale": 1.99,
+      "reg": 5.0,
+      "inStock": true,
+      "link": "https://outlet-pc.com/FI/products/intima-natural-origins-gel-active-regulator-con-extracto-de-arandano-200-ml-cad-30-11-2027",
+      "img": "https://cdn.shopify.com/s/files/1/0680/4219/5247/files/31xJAhpVyaL_8f2414d9-7ff2-41c5-8d3c-402fdaaac8e1.jpg?v=1786389160&width=240&height=240&pad_color=ffffff",
       "first_seen": "2026-12-03T18:35:13.278332+00:00"
     },
     {
@@ -9759,25 +9243,25 @@
     {
       "shop": "Outlet PC",
       "category": "Elintarvikkeet",
-      "name": "Intima Natural Origins Gel Active Regulator Karpalouutteella 200 ml (Vanh: 30/11/2027)",
-      "disc": 60,
-      "sale": 1.99,
-      "reg": 5.0,
-      "inStock": true,
-      "link": "https://outlet-pc.com/FI/products/intima-natural-origins-gel-active-regulator-con-extracto-de-arandano-200-ml-cad-30-11-2027",
-      "img": "https://cdn.shopify.com/s/files/1/0680/4219/5247/files/31xJAhpVyaL_8f2414d9-7ff2-41c5-8d3c-402fdaaac8e1.jpg?v=1786389160&width=240&height=240&pad_color=ffffff",
-      "first_seen": "2026-12-03T18:35:13.278332+00:00"
-    },
-    {
-      "shop": "Outlet PC",
-      "category": "Elintarvikkeet",
-      "name": "Pearl River Bridge Tumma soijakastike Superior herkkusienellä 500 ml (Vanh: 08/11/2027)",
+      "name": "Whole Earth Luomu maapähkinävoi Smooth 227 g (Vanh: 15/08/2027)",
       "disc": 60,
       "sale": 1.99,
       "reg": 4.99,
       "inStock": true,
-      "link": "https://outlet-pc.com/FI/products/pearl-river-bridge-salsa-de-soja-oscura-superior-sabor-champinon-500-ml-cad-08-11-2027",
-      "img": "https://cdn.shopify.com/s/files/1/0680/4219/5247/files/615VdHhCQAL.jpg?v=1790710119&width=240&height=240&pad_color=ffffff",
+      "link": "https://outlet-pc.com/FI/products/whole-earth-crema-de-cacahuete-ecologica-smooth-227-g-cad-15-08-2027",
+      "img": "https://cdn.shopify.com/s/files/1/0680/4219/5247/files/61WekzFqzXL_541d689a-4ec4-4ca4-9f6c-37ec5a82c2f0.jpg?v=1795465247&width=240&height=240&pad_color=ffffff",
+      "first_seen": "2026-12-05T06:01:08.285759+00:00"
+    },
+    {
+      "shop": "Outlet PC",
+      "category": "Elintarvikkeet",
+      "name": "Pack: Powergym Isotonic Jauhevalmiste isotonista appelsiininmakuista juomaa varten 12 x 20 g (Yhteensä 240 g) (Vanh: 28/02/2027)",
+      "disc": 60,
+      "sale": 1.99,
+      "reg": 4.99,
+      "inStock": true,
+      "link": "https://outlet-pc.com/FI/products/pack-powergym-isotonic-preparado-en-polvo-para-bebida-isotonica-sabor-naranja-12-x-20-g-total-240-g-cad-28-02-2027",
+      "img": "https://cdn.shopify.com/s/files/1/0680/4219/5247/files/20261124T123629187Z-3.png?v=1795551258&width=240&height=240&pad_color=ffffff",
       "first_seen": "2026-12-03T18:35:13.278332+00:00"
     },
     {
@@ -9794,26 +9278,14 @@
     },
     {
       "shop": "Outlet PC",
-      "category": "Kauneus & terveys",
-      "name": "Garnier Korjaava shampoo hunajalla, propoliksella ja kuningatarhyytelöllä 300 ml",
-      "disc": 60,
-      "sale": 1.99,
-      "reg": 5.0,
-      "inStock": true,
-      "link": "https://outlet-pc.com/FI/products/garnier-champu-reparador-con-miel-propolis-y-jalea-real-300-ml",
-      "img": "https://cdn.shopify.com/s/files/1/0680/4219/5247/files/20260923T082526219Z-283.png?v=1790623886&width=240&height=240&pad_color=ffffff",
-      "first_seen": "2026-12-08T06:01:12.593367+00:00"
-    },
-    {
-      "shop": "Outlet PC",
       "category": "Elintarvikkeet",
-      "name": "Pack: Powergym Isotonic Jauhevalmiste isotonista appelsiininmakuista juomaa varten 12 x 20 g (Yhteensä 240 g) (Vanh: 28/02/2027)",
+      "name": "Pearl River Bridge Tumma soijakastike Superior herkkusienellä 500 ml (Vanh: 08/11/2027)",
       "disc": 60,
       "sale": 1.99,
       "reg": 4.99,
       "inStock": true,
-      "link": "https://outlet-pc.com/FI/products/pack-powergym-isotonic-preparado-en-polvo-para-bebida-isotonica-sabor-naranja-12-x-20-g-total-240-g-cad-28-02-2027",
-      "img": "https://cdn.shopify.com/s/files/1/0680/4219/5247/files/20261124T123629187Z-3.png?v=1795551258&width=240&height=240&pad_color=ffffff",
+      "link": "https://outlet-pc.com/FI/products/pearl-river-bridge-salsa-de-soja-oscura-superior-sabor-champinon-500-ml-cad-08-11-2027",
+      "img": "https://cdn.shopify.com/s/files/1/0680/4219/5247/files/615VdHhCQAL.jpg?v=1790710119&width=240&height=240&pad_color=ffffff",
       "first_seen": "2026-12-03T18:35:13.278332+00:00"
     },
     {
@@ -9827,6 +9299,18 @@
       "link": "https://outlet-pc.com/FI/products/palmolive-naturals-oliva-jabon-en-pastilla-pack-3-x-90-g-total-270-g",
       "img": "https://cdn.shopify.com/s/files/1/0680/4219/5247/files/71S_2Bu4FKoLL_7bc5690d-eaf6-4ab0-91e3-84fb8d972875.jpg?v=1795119479&width=240&height=240&pad_color=ffffff",
       "first_seen": "2026-12-05T06:01:08.285759+00:00"
+    },
+    {
+      "shop": "Outlet PC",
+      "category": "Elintarvikkeet",
+      "name": "VINFER Campero Smaragdijalokivet ilmanraikastin Sitrushedelmät aerosoli 250 ml hajunsyöjällä",
+      "disc": 60,
+      "sale": 1.99,
+      "reg": 4.99,
+      "inStock": true,
+      "link": "https://outlet-pc.com/FI/products/ambientador-vinfer-campero-joyas-esmeralda-frutas-citricas-en-aerosol-250-ml-con-eliminador-de-olores",
+      "img": "https://cdn.shopify.com/s/files/1/0680/4219/5247/files/20261118T154705044Z-424.png?v=1795032866&width=240&height=240&pad_color=ffffff",
+      "first_seen": "2026-12-06T06:01:03.295867+00:00"
     },
     {
       "shop": "Outlet PC",
@@ -9851,18 +9335,6 @@
       "link": "https://outlet-pc.com/FI/products/alyvisun-cortaunas-para-gatos-cortaunas-profesional-con-orificio-de-posicionamiento-adecuado-para-conejos-cobayas-pajaros-cachorros-gatitos-y-pequenos-animales-domesticos-azul-blanco",
       "img": "https://cdn.shopify.com/s/files/1/0680/4219/5247/files/s-l1600-1_6ab33e69-d867-4cca-84a6-72a5827caa0f.jpg?v=1792091897&width=240&height=240&pad_color=ffffff",
       "first_seen": "2026-12-03T18:35:13.278332+00:00"
-    },
-    {
-      "shop": "Outlet PC",
-      "category": "Koti & sisustus",
-      "name": "Meridol Gum Comfort Hammasharja Extra Gentle, jossa on 6000 erittäin pehmeää harjasta herkille ikenille",
-      "disc": 60,
-      "sale": 1.99,
-      "reg": 5.0,
-      "inStock": true,
-      "link": "https://outlet-pc.com/FI/products/meridol-gum-comfort-cepillo-de-dientes-extra-gentle-con-6000-cerdas-ultra-suaves-para-encias-sensibles",
-      "img": "https://cdn.shopify.com/s/files/1/0680/4219/5247/files/51qse8b3u9L.jpg?v=1795119433&width=240&height=240&pad_color=ffffff",
-      "first_seen": "2026-12-08T06:01:12.593367+00:00"
     },
     {
       "shop": "Outlet PC",
@@ -9902,30 +9374,6 @@
     },
     {
       "shop": "Outlet PC",
-      "category": "Kauneus & terveys",
-      "name": "Colgate Total Aktiivinen Ennaltaehkäisy + Ienhuolto Hammastahna 75ml Vaurioitunut pakkaus (Vanh: 29/02/2028)",
-      "disc": 60,
-      "sale": 1.99,
-      "reg": 5.0,
-      "inStock": true,
-      "link": "https://outlet-pc.com/FI/products/colgate-total-prevencion-activa-cuidado-de-encias-pasta-de-dientes-75ml-embalaje-deteriorado-cad-29-02-2028",
-      "img": "https://cdn.shopify.com/s/files/1/0680/4219/5247/files/81_2BARf0qqsL.jpg?v=1786562270&width=240&height=240&pad_color=ffffff",
-      "first_seen": "2026-12-08T06:01:12.593367+00:00"
-    },
-    {
-      "shop": "Outlet PC",
-      "category": "Koti & sisustus",
-      "name": "Intiimi - kosteuspyyhkeet - 16 pyyhettä, 1 pakkaus Vaurioitunut pakkaus (Vanh: 30/04/2028)",
-      "disc": 60,
-      "sale": 1.99,
-      "reg": 4.99,
-      "inStock": true,
-      "link": "https://outlet-pc.com/FI/products/intima-toallitas-humedas-16-toallitas-1-paquete-embalaje-deteriorado-cad-30-04-2028",
-      "img": "https://cdn.shopify.com/s/files/1/0680/4219/5247/files/898796_3462ab74-db1f-489f-8c09-0fc693073588.jpg?v=1795723968&width=240&height=240&pad_color=ffffff",
-      "first_seen": "2026-12-08T06:01:12.593367+00:00"
-    },
-    {
-      "shop": "Outlet PC",
       "category": "Elintarvikkeet",
       "name": "Dr. Beckmann Pyykkituoksu Kevät 250 ml",
       "disc": 60,
@@ -9935,54 +9383,6 @@
       "link": "https://outlet-pc.com/FI/products/dr-beckmann-fragancia-para-la-colada-primavera-250-ml",
       "img": "https://cdn.shopify.com/s/files/1/0680/4219/5247/files/41ZJWEecdoL_26d67b0e-b063-4eca-a4ae-53b3158043b8.jpg?v=1782156214&width=240&height=240&pad_color=ffffff",
       "first_seen": "2026-12-07T06:01:09.204077+00:00"
-    },
-    {
-      "shop": "Outlet PC",
-      "category": "Kauneus & terveys",
-      "name": "lavera Kids Lasten hammastahna kehäkukka ilman fluoria 75 ml (Vanh: 31/05/2028)",
-      "disc": 60,
-      "sale": 1.99,
-      "reg": 5.0,
-      "inStock": true,
-      "link": "https://outlet-pc.com/FI/products/lavera-kids-pasta-de-dientes-infantil-de-calendula-sin-fluor-75-ml-cad-31-05-2028",
-      "img": "https://cdn.shopify.com/s/files/1/0680/4219/5247/files/61gijY3C9RL_bfa7c387-c53a-4362-8a1c-3c1eee5329ad.jpg?v=1796155872&width=240&height=240&pad_color=ffffff",
-      "first_seen": "2026-12-08T06:24:42.257386+00:00"
-    },
-    {
-      "shop": "Outlet PC",
-      "category": "Elintarvikkeet",
-      "name": "Calvo Vaalea tonnikala Avokado- ja limettikastikkeessa 3 x 70 g (Yhteensä 210 g) (Vanh: 08/07/2029)",
-      "disc": 60,
-      "sale": 1.99,
-      "reg": 5.0,
-      "inStock": true,
-      "link": "https://outlet-pc.com/FI/products/calvo-atun-claro-en-salsa-de-aguacate-y-lima-pack-3-x-70-g-total-210-g-cad-08-07-2029",
-      "img": "https://cdn.shopify.com/s/files/1/0680/4219/5247/files/61C_2BMenHRGL_899d94f1-da20-4bb4-8f5a-70cc387b5870.jpg?v=1791573169&width=240&height=240&pad_color=ffffff",
-      "first_seen": "2026-12-08T06:24:42.257386+00:00"
-    },
-    {
-      "shop": "Outlet PC",
-      "category": "Elintarvikkeet",
-      "name": "NaturGreen Atsukipapu Luomu 500 g Gluteeniton ja laktoositon (Vanh: 31/03/2027)",
-      "disc": 60,
-      "sale": 1.99,
-      "reg": 5.0,
-      "inStock": true,
-      "link": "https://outlet-pc.com/FI/products/naturgreen-judia-azuki-bio-500-g-sin-gluten-y-sin-lactosa-cad-31-03-2027",
-      "img": "https://cdn.shopify.com/s/files/1/0680/4219/5247/files/71AsB_2BSjvkL_266698c6-115c-4658-a5a3-140cf0a5d787.jpg?v=1795723904&width=240&height=240&pad_color=ffffff",
-      "first_seen": "2026-12-08T06:24:42.257386+00:00"
-    },
-    {
-      "shop": "Outlet PC",
-      "category": "Elintarvikkeet",
-      "name": "Sanytol Gel Lavant Pure Timjamivesi Antibakteerinen käsigeeli 250 ml",
-      "disc": 60,
-      "sale": 1.99,
-      "reg": 5.0,
-      "inStock": true,
-      "link": "https://outlet-pc.com/FI/products/sanytol-gel-lavant-pure-agua-de-tomillo-gel-de-manos-antibacteriano-250-ml",
-      "img": "https://cdn.shopify.com/s/files/1/0680/4219/5247/files/61hPQ3VONvL.jpg?v=1781724238&width=240&height=240&pad_color=ffffff",
-      "first_seen": "2026-12-08T06:24:42.257386+00:00"
     },
     {
       "shop": "Outlet PC",
@@ -10897,42 +10297,6 @@
       "first_seen": "2026-12-03T07:51:50.071689+00:00"
     },
     {
-      "shop": "Motonet",
-      "category": "Muut",
-      "name": "Motox lasinpesuneste sitrus 3 l -18 °C",
-      "disc": 60,
-      "sale": 3.99,
-      "reg": 9.99,
-      "inStock": false,
-      "link": "https://www.motonet.fi/tuote/motox-lasinpesuneste-sitrus-3-l-18-c?product=60-03821",
-      "img": "https://cdn.broman.group/api/image/v2/image/motonet/productcode/60-03821/300/300/80/FFFFFF00.webp",
-      "first_seen": "2026-12-08T06:24:42.257386+00:00"
-    },
-    {
-      "shop": "Motonet",
-      "category": "Koti & sisustus",
-      "name": "MTX Basic LED-otsavalaisin 100 lm 3 x AAA",
-      "disc": 60,
-      "sale": 3.99,
-      "reg": 9.99,
-      "inStock": false,
-      "link": "https://www.motonet.fi/tuote/mtx-basic-led-otsavalaisin-100-lm-3-x-aaa?product=90-01953",
-      "img": "https://cdn.broman.group/api/image/v2/image/motonet/productcode/90-01953/300/300/80/FFFFFF00.webp",
-      "first_seen": "2026-12-08T06:24:42.257386+00:00"
-    },
-    {
-      "shop": "Outlet PC",
-      "category": "Lapset & vauvat",
-      "name": "Carryboo Nature Ekologiset Vaipat Koko 1 (2-5 kg) 24 kpl Erittäin Imukykyiset Ekologiset Vaurioitunut Pakkaus",
-      "disc": 60,
-      "sale": 3.99,
-      "reg": 10.0,
-      "inStock": true,
-      "link": "https://outlet-pc.com/FI/products/carryboo-nature-panales-talla-1-2-5-kg-24-uds-ultra-absorbentes-ecologicos-embalaje-deteriorado",
-      "img": "https://cdn.shopify.com/s/files/1/0680/4219/5247/files/61UfNpnFmzL.jpg?v=1770840802&width=240&height=240&pad_color=ffffff",
-      "first_seen": "2026-12-08T06:01:12.593367+00:00"
-    },
-    {
       "shop": "Outlet PC",
       "category": "Elintarvikkeet",
       "name": "Whiskas Tasty Mix Country Collection Märkäruoka täysikasvuisille kissoille 12 x 85 g (Vanh: 20/08/2028)",
@@ -10983,18 +10347,6 @@
     {
       "shop": "Outlet PC",
       "category": "Kauneus & terveys",
-      "name": "Parodontax Suuvesi Ienien hoito + Raikas hengitys 500 ml Vaurioitunut pakkaus (Vanh: 31/05/2028)",
-      "disc": 60,
-      "sale": 3.99,
-      "reg": 10.0,
-      "inStock": true,
-      "link": "https://outlet-pc.com/FI/products/parodontax-colutorio-cuidado-de-encias-aliento-fresco-500-ml-embalaje-deteriorado-cad-31-05-2028",
-      "img": "https://cdn.shopify.com/s/files/1/0680/4219/5247/files/71GeZkMdKIL_94888b18-7c71-49dc-8945-02029eb0913e.jpg?v=1791227812&width=240&height=240&pad_color=ffffff",
-      "first_seen": "2026-12-08T06:01:12.593367+00:00"
-    },
-    {
-      "shop": "Outlet PC",
-      "category": "Kauneus & terveys",
       "name": "Omino Bianco Nestemäinen pyykinpesuaine Kukkaisa vaaleanpunainen luonnonsaippualla herkälle iholle 45 pesua 1,8 L",
       "disc": 60,
       "sale": 3.99,
@@ -11018,15 +10370,15 @@
     },
     {
       "shop": "Outlet PC",
-      "category": "Elintarvikkeet",
-      "name": "Alpen Muesli ilman lisättyä sokeria, täysjyväviljaa ja pähkinöitä 560 g Vaurioitunut pakkaus (Vanh: 07/04/2027)",
+      "category": "Koti & sisustus",
+      "name": "Perlana Nestemäinen pyykinpesuaine hienopesuun villa ja silkki 58 pesua 2,9 L",
       "disc": 60,
       "sale": 3.99,
       "reg": 10.0,
       "inStock": true,
-      "link": "https://outlet-pc.com/FI/products/alpen-muesli-sin-azucar-anadido-con-cereales-integrales-y-frutos-secos-560-g-embalaje-deteriorado-cad-07-04-2027",
-      "img": "https://cdn.shopify.com/s/files/1/0680/4219/5247/files/81k4q-B2x2L_b8a1487c-e9d1-4278-9b93-b5e8f65045e5.jpg?v=1796328608&width=240&height=240&pad_color=ffffff",
-      "first_seen": "2026-12-08T06:24:42.257386+00:00"
+      "link": "https://outlet-pc.com/FI/products/perlana-detergente-liquido-para-ropa-delicada-lana-y-seda-58-lavados-2-9-l",
+      "img": "https://cdn.shopify.com/s/files/1/0680/4219/5247/files/61_2B1z-lHf3L.jpg?v=1793391079&width=240&height=240&pad_color=ffffff",
+      "first_seen": "2026-12-08T07:01:19.973636+00:00"
     },
     {
       "shop": "Outlet PC",
@@ -11689,18 +11041,6 @@
       "first_seen": "2026-12-03T18:35:13.278332+00:00"
     },
     {
-      "shop": "Outlet PC",
-      "category": "Elintarvikkeet",
-      "name": "Cumlaude Lab Prebiotic Emätinpuikot intiimin pH-tasapainon ylläpitämiseen 10 kpl Vaurioitunut pakkaus (Vanh: 31/05/2031)",
-      "disc": 60,
-      "sale": 7.99,
-      "reg": 20.0,
-      "inStock": true,
-      "link": "https://outlet-pc.com/FI/products/cumlaude-lab-prebiotic-ovulos-para-el-equilibrio-del-ph-intimo-10-unidades-embalaje-deteriorado-cad-31-05-2031",
-      "img": "https://cdn.shopify.com/s/files/1/0680/4219/5247/files/557803_e49c0fe1-8586-446a-b5c8-ecea63e31ba4.jpg?v=1796415163&width=240&height=240&pad_color=ffffff",
-      "first_seen": "2026-12-08T06:24:42.257386+00:00"
-    },
-    {
       "shop": "EMC24",
       "category": "Auto & moto",
       "name": "VALVE ROCKER ARM ASSY",
@@ -11858,18 +11198,6 @@
     },
     {
       "shop": "Outlet PC",
-      "category": "Lapset & vauvat",
-      "name": "Koko: 5 - Pampers Progressi Mutandino Junior Vaipat 12-18 kg 17 kpl",
-      "disc": 60,
-      "sale": 9.99,
-      "reg": 25.0,
-      "inStock": true,
-      "link": "https://outlet-pc.com/FI/products/talla-5-pampers-progressi-mutandino-junior-panales-12-18-kg-17-unidades",
-      "img": "https://cdn.shopify.com/s/files/1/0680/4219/5247/files/81Pc0ZNBf3L_b57613af-6fba-4917-a3e6-fe56e2d50707.jpg?v=1783624601&width=240&height=240&pad_color=ffffff",
-      "first_seen": "2026-12-08T06:01:12.593367+00:00"
-    },
-    {
-      "shop": "Outlet PC",
       "category": "Elintarvikkeet",
       "name": "Pakkaus: Artiach Filipinos Tummalla suklaalla kuorrutetut keksit 12 x 120 g (Yhteensä 1,44 kg) (Vanh: 21/02/2027)",
       "disc": 60,
@@ -11939,18 +11267,6 @@
       "link": "https://outlet-pc.com/FI/products/pack-hero-solo-hervido-de-verduras-de-la-huerta-12x235g-total-2-82-kg-cad-02-04-2027",
       "img": "https://cdn.shopify.com/s/files/1/0680/4219/5247/files/20261110T092209784Z-702.jpg?v=1794430598&width=240&height=240&pad_color=ffffff",
       "first_seen": "2026-12-03T18:35:13.278332+00:00"
-    },
-    {
-      "shop": "Outlet PC",
-      "category": "Työkalut & rakentaminen",
-      "name": "Geberit 241.290.00.1 Täydellinen Twico-huuhteluventtiili Sigma-huuhtelusäiliöön 8 cm korilla",
-      "disc": 60,
-      "sale": 9.99,
-      "reg": 25.0,
-      "inStock": true,
-      "link": "https://outlet-pc.com/FI/products/geberit-241-290-00-1-valvula-de-descarga-completa-twico-para-cisterna-sigma-8-cm-con-cesta",
-      "img": "https://cdn.shopify.com/s/files/1/0680/4219/5247/files/20261117T122442062Z-467.jpg?v=1795120050&width=240&height=240&pad_color=ffffff",
-      "first_seen": "2026-12-08T06:01:12.593367+00:00"
     },
     {
       "shop": "Outlet PC",
@@ -12203,18 +11519,6 @@
       "link": "https://www.emc24.fi/tuote/all-balls-takaiskunvaimentajan-puslasarja-arctic-cat",
       "img": "https://www.emc24.fi/wp-content/uploads/2023/01/50-1157A-300x300.jpg",
       "first_seen": "2026-12-03T07:51:50.071689+00:00"
-    },
-    {
-      "shop": "Motonet",
-      "category": "Elektroniikka",
-      "name": "Safemate optinen palovaroitin 10 vuoden paristolla",
-      "disc": 60,
-      "sale": 11.9,
-      "reg": 29.9,
-      "inStock": false,
-      "link": "https://www.motonet.fi/tuote/safemate-optinen-palovaroitin-10-vuoden-paristolla?product=86-01153",
-      "img": "https://cdn.broman.group/api/image/v2/image/motonet/productcode/86-01153/300/300/80/FFFFFF00.webp",
-      "first_seen": "2026-12-08T06:24:42.257386+00:00"
     },
     {
       "shop": "EMC24",
@@ -13263,6 +12567,18 @@
     {
       "shop": "Outlet PC",
       "category": "Työkalut & rakentaminen",
+      "name": "DeWalt DCB182Q-XJ Liukuakku XR 18V Li-Ion 4 Ah Vaurioitunut pakkaus",
+      "disc": 60,
+      "sale": 39.99,
+      "reg": 99.0,
+      "inStock": true,
+      "link": "https://outlet-pc.com/FI/products/dewalt-dcb182-xj-bateria-carril-xr-18v-li-ion-4-ah-embalaje-deteriorado",
+      "img": "https://cdn.shopify.com/s/files/1/0680/4219/5247/files/DCB182_1_resize_530x530_8bd5522b-81fd-432c-b664-d89c6e41f43a.jpg?v=1782501430&width=240&height=240&pad_color=ffffff",
+      "first_seen": "2026-12-08T07:01:19.973636+00:00"
+    },
+    {
+      "shop": "Outlet PC",
+      "category": "Työkalut & rakentaminen",
       "name": "Bosch Expert SDS Max-8X Vasaraporanterä 20 x 600 x 720 mm raudoitetulle betonille",
       "disc": 60,
       "sale": 39.99,
@@ -13895,6 +13211,18 @@
       "link": "https://www.emc24.fi/tuote/sym-front-caliper-assy-45100-ata-000-r",
       "img": "https://www.emc24.fi/wp-content/uploads/2024/01/45100-ATA-000-R.jpg",
       "first_seen": "2026-12-03T07:51:50.071689+00:00"
+    },
+    {
+      "shop": "Power",
+      "category": "Elektroniikka",
+      "name": "Nespresso Vertuo Next kapselikeitin By Delonghi, tummanharmaa",
+      "disc": 60,
+      "sale": 67.0,
+      "reg": 167.5,
+      "inStock": true,
+      "link": "https://www.power.fi/keittion-pienkoneet/kahvi-ja-tee/kapselikeittimet/nespresso-vertuo-next-kapselikeitin-by-delonghi-tummanharmaa/p-1120294/o-961829",
+      "img": "https://media.power-cdn.net/images/h-932b7cabb423483152ba4d7490a23b18/products/1120294/1120294_19_300x300_t_g.webp",
+      "first_seen": "2026-12-08T07:01:19.973636+00:00"
     },
     {
       "shop": "EMC24",
@@ -15061,16 +14389,28 @@
       "first_seen": "2026-12-08T06:24:42.257386+00:00"
     },
     {
-      "shop": "Outlet PC",
-      "category": "Vaatteet & kengät",
-      "name": "Koko: Medium - Carhartt Cold Snap miesten eristetyt työkäsineet mustat",
+      "shop": "Power",
+      "category": "Lelut & pelit",
+      "name": "Saints Row - Criminal Customs Edition (PS5)",
       "disc": 59,
-      "sale": 19.99,
+      "sale": 19.0,
       "reg": 49.0,
       "inStock": true,
-      "link": "https://outlet-pc.com/FI/products/talla-medium-carhartt-cold-snap-guantes-de-trabajo-con-aislamiento-para-hombre-negros",
-      "img": "https://cdn.shopify.com/s/files/1/0680/4219/5247/files/51VWc0x5YiL.jpg?v=1783454794&width=240&height=240&pad_color=ffffff",
-      "first_seen": "2026-12-06T06:01:03.295867+00:00"
+      "link": "https://www.power.fi/pelaaminen/playstation/playstation-pelit/saints-row-criminal-customs-edition-ps5/p-1200929",
+      "img": "https://media.power-cdn.net/images/h-fdfa6a3a91a1ffd8f7456e9adee32a63/products/1200929/1200929_1_600x600_w_g.webp",
+      "first_seen": "2026-12-08T07:01:19.973636+00:00"
+    },
+    {
+      "shop": "Power",
+      "category": "Elektroniikka",
+      "name": "FEEL Air 400 True Wireless -kuulokkeet, musta",
+      "disc": 59,
+      "sale": 19.0,
+      "reg": 49.0,
+      "inStock": true,
+      "link": "https://www.power.fi/tv-ja-audio/kuulokkeet/true-wireless-kuulokkeet/feel-air-400-true-wireless-kuulokkeet-musta/p-3121649",
+      "img": "https://media.power-cdn.net/images/h-54e11b6ba2b72ef14474b2b99ef9dc08/products/3121649/3121649_13_300x300_t_g.webp",
+      "first_seen": "2026-12-08T07:01:19.973636+00:00"
     },
     {
       "shop": "EMC24",
@@ -15133,6 +14473,18 @@
       "first_seen": "2026-12-03T07:51:50.071689+00:00"
     },
     {
+      "shop": "Power",
+      "category": "Koti & sisustus",
+      "name": "Kulz KLE14C250C E14 3W 250LM LED-lamppu",
+      "disc": 58,
+      "sale": 2.0,
+      "reg": 6.9,
+      "inStock": true,
+      "link": "https://www.power.fi/koti-ja-piha/valaistus/lamput/kulz-kle14c250c-e14-3w-250lm-led-lamppu/p-1887554",
+      "img": "https://media.power-cdn.net/images/h-955eadbe3e4836464060c450efd3fc26/products/1887554/1887554_2_300x300_w_g.webp",
+      "first_seen": "2026-12-08T07:01:19.973636+00:00"
+    },
+    {
       "shop": "EMC24",
       "category": "Auto & moto",
       "name": "HF175 HiFlo ÖLJYNSUODATIN, Harley Davidson XG500/750 2015-, Indian 2015-16",
@@ -15143,18 +14495,6 @@
       "link": "https://www.emc24.fi/tuote/hf175-hiflo-oljynsuodatin-harley-davidson-xg500750-2015-indian-2015-16",
       "img": "https://www.emc24.fi/wp-content/uploads/2026/11/HF175-Oil-Filter-2017_03_14-300x300.jpg",
       "first_seen": "2026-12-03T07:51:50.071689+00:00"
-    },
-    {
-      "shop": "Motonet",
-      "category": "Muut",
-      "name": "MTX Automotive Kuitukangasliina 300 g",
-      "disc": 58,
-      "sale": 4.99,
-      "reg": 11.9,
-      "inStock": false,
-      "link": "https://www.motonet.fi/tuote/mtx-automotive-kuitukangasliina-300-g?product=60-5501",
-      "img": "https://cdn.broman.group/api/image/v2/image/motonet/productcode/60-5501/300/300/80/FFFFFF00.webp",
-      "first_seen": "2026-12-08T06:24:42.257386+00:00"
     },
     {
       "shop": "Outlet PC",
@@ -15267,18 +14607,6 @@
     {
       "shop": "Outlet PC",
       "category": "Työkalut & rakentaminen",
-      "name": "COOK CONCEPT KA4789 Piknik-setti 2 hengelle, jossa on eväsrasia ja tarvikkeita - Khaki, valkoinen ja vihreä",
-      "disc": 58,
-      "sale": 4.99,
-      "reg": 12.0,
-      "inStock": true,
-      "link": "https://outlet-pc.com/FI/products/1-unidad-modelo-aleatorio-cook-concept-ka4789-juego-de-picnic-para-2-personas-con-fiambrera-y-accesorios-caqui-blanco-y-verde",
-      "img": "https://cdn.shopify.com/s/files/1/0680/4219/5247/files/81S1RTUog4L.jpg?v=1796071523&width=240&height=240&pad_color=ffffff",
-      "first_seen": "2026-12-07T06:01:09.204077+00:00"
-    },
-    {
-      "shop": "Outlet PC",
-      "category": "Työkalut & rakentaminen",
       "name": "Tenax Quadra 10 Monikäyttöinen muoviverkko ruskea 0,50x5 m",
       "disc": 58,
       "sale": 4.99,
@@ -15287,6 +14615,18 @@
       "link": "https://outlet-pc.com/FI/products/tenax-quadra-10-malla-plastica-multiuso-marron-0-50x5-m",
       "img": "https://cdn.shopify.com/s/files/1/0680/4219/5247/files/91SQxtZTY3L.jpg?v=1791401073&width=240&height=240&pad_color=ffffff",
       "first_seen": "2026-12-06T06:01:03.295867+00:00"
+    },
+    {
+      "shop": "Outlet PC",
+      "category": "Työkalut & rakentaminen",
+      "name": "COOK CONCEPT KA4789 Piknik-setti 2 hengelle, jossa on eväsrasia ja tarvikkeita - Khaki, valkoinen ja vihreä",
+      "disc": 58,
+      "sale": 4.99,
+      "reg": 12.0,
+      "inStock": true,
+      "link": "https://outlet-pc.com/FI/products/1-unidad-modelo-aleatorio-cook-concept-ka4789-juego-de-picnic-para-2-personas-con-fiambrera-y-accesorios-caqui-blanco-y-verde",
+      "img": "https://cdn.shopify.com/s/files/1/0680/4219/5247/files/81S1RTUog4L.jpg?v=1796071523&width=240&height=240&pad_color=ffffff",
+      "first_seen": "2026-12-07T06:01:09.204077+00:00"
     },
     {
       "shop": "Outlet PC",
@@ -15338,6 +14678,18 @@
     },
     {
       "shop": "Outlet PC",
+      "category": "Elintarvikkeet",
+      "name": "Pakkaus: IXL Ananasviipaleita omassa mehussaan 6 x 820 g (Yhteensä 4,92 kg) (Vanh: 30/05/2027)",
+      "disc": 58,
+      "sale": 9.99,
+      "reg": 23.99,
+      "inStock": true,
+      "link": "https://outlet-pc.com/FI/products/pack-ixl-pina-en-rodajas-en-su-jugo-6-x-802-g-total-4-81-kg-cad-30-05-2027",
+      "img": "https://cdn.shopify.com/s/files/1/0680/4219/5247/files/20261112T170351253Z-176.jpg?v=1794514388&width=240&height=240&pad_color=ffffff",
+      "first_seen": "2026-12-03T18:35:13.278332+00:00"
+    },
+    {
+      "shop": "Outlet PC",
       "category": "Piha & puutarha",
       "name": "Picart Select Kitten Märkäruoka kissanpennuille, kana ja nauta 24 x 95 g (Vanh: 20/09/2027)",
       "disc": 58,
@@ -15361,18 +14713,6 @@
       "first_seen": "2026-12-05T06:01:08.285759+00:00"
     },
     {
-      "shop": "Outlet PC",
-      "category": "Elintarvikkeet",
-      "name": "Pakkaus: IXL Ananasviipaleita omassa mehussaan 6 x 820 g (Yhteensä 4,92 kg) (Vanh: 30/05/2027)",
-      "disc": 58,
-      "sale": 9.99,
-      "reg": 23.99,
-      "inStock": true,
-      "link": "https://outlet-pc.com/FI/products/pack-ixl-pina-en-rodajas-en-su-jugo-6-x-802-g-total-4-81-kg-cad-30-05-2027",
-      "img": "https://cdn.shopify.com/s/files/1/0680/4219/5247/files/20261112T170351253Z-176.jpg?v=1794514388&width=240&height=240&pad_color=ffffff",
-      "first_seen": "2026-12-03T18:35:13.278332+00:00"
-    },
-    {
       "shop": "EMC24",
       "category": "Auto & moto",
       "name": "Kawasaki ILMANSUODATIN, ZX-12R 2004-06",
@@ -15383,6 +14723,18 @@
       "link": "https://www.emc24.fi/tuote/kawasaki-ilmansuodatin-zx-12r-2004-06",
       "img": "https://www.emc24.fi/wp-content/uploads/2022/06/11013-0005-300x300.png",
       "first_seen": "2026-12-03T07:51:50.071689+00:00"
+    },
+    {
+      "shop": "Power",
+      "category": "Elektroniikka",
+      "name": "Åviken vohvelirauta jäätelötötteröille",
+      "disc": 58,
+      "sale": 24.0,
+      "reg": 59.9,
+      "inStock": true,
+      "link": "https://www.power.fi/keittion-pienkoneet/paistaminen-ja-kypsentaminen/vohveliraudat/aaviken-vohvelirauta-jaatelototteroille/p-1122311",
+      "img": "https://media.power-cdn.net/images/h-bd0d5e049e299144232245a4d56288f5/products/1122311/1122311_2_300x300_t_g.webp",
+      "first_seen": "2026-12-08T07:01:19.973636+00:00"
     },
     {
       "shop": "Outlet PC",
@@ -15675,18 +15027,6 @@
     {
       "shop": "Outlet PC",
       "category": "Työkalut & rakentaminen",
-      "name": "Einhell GC-EL 3024 E Sähkökäyttöinen lehtipuhallin/imuri - Imu- ja puhallustoiminto, kapasiteetti 650 m³/h, silppuaminen 10:1, puhallus 240 ",
-      "disc": 57,
-      "sale": 29.99,
-      "reg": 69.99,
-      "inStock": true,
-      "link": "https://outlet-pc.com/FI/products/aspirador-electrico-de-hojas-einhell-gc-el-3024-e-funcion-de-aspiracion-y-soplado-capacidad-de-650-m-h-trituracion-10-1-soplado-de-240-km-h-bolsa-colectora-de-40l-y-tubo-de-aspiracion-o-75-mm-embalaje-deteriorado",
-      "img": "https://cdn.shopify.com/s/files/1/0680/4219/5247/files/1438208_dd20e1a2-e33e-40d3-bccc-b23ef738dcf2.jpg?v=1774898051&width=240&height=240&pad_color=ffffff",
-      "first_seen": "2026-12-07T06:01:09.204077+00:00"
-    },
-    {
-      "shop": "Outlet PC",
-      "category": "Työkalut & rakentaminen",
       "name": "Black+Decker BEG210Q-QS Kulmahiomakone 115mm 900W, 12.000 RPM, sivukahva 3 asentoa Vaurioitunut pakkaus",
       "disc": 57,
       "sale": 29.99,
@@ -15718,18 +15058,6 @@
       "inStock": true,
       "link": "https://outlet-pc.com/FI/products/bosch-expert-sds-max-8x-broca-para-martillo-perforador-20-x-920-mm-para-hormigon-armado",
       "img": "https://cdn.shopify.com/s/files/1/0680/4219/5247/files/41KF9lwCbkL_0b85272f-b176-4c5b-87b6-fe28a9defaca.jpg?v=1784315684&width=240&height=240&pad_color=ffffff",
-      "first_seen": "2026-12-06T06:01:03.295867+00:00"
-    },
-    {
-      "shop": "Outlet PC",
-      "category": "Työkalut & rakentaminen",
-      "name": "MEM Fix-Fertig-Fugenmörtel Fein Käyttövalmis saumalaasti Kivenharmaa 20 kg Vaurioitunut pakkaus",
-      "disc": 57,
-      "sale": 29.99,
-      "reg": 70.0,
-      "inStock": true,
-      "link": "https://outlet-pc.com/FI/products/mem-fix-fertig-fugenmortel-fein-mortero-de-lechada-listo-para-usar-gris-piedra-20-kg-embalaje-deteriorado",
-      "img": "https://cdn.shopify.com/s/files/1/0680/4219/5247/files/71ZNdb9rmwL.jpg?v=1784142633&width=240&height=240&pad_color=ffffff",
       "first_seen": "2026-12-06T06:01:03.295867+00:00"
     },
     {
@@ -15842,18 +15170,6 @@
     },
     {
       "shop": "Outlet PC",
-      "category": "Elintarvikkeet",
-      "name": "Corega-puhdistustabletit Bio-aktiivinen happi hammasproteeseille, 66 kpl Vaurioitunut pakkaus (Vanh: 31/01/2029)",
-      "disc": 56,
-      "sale": 6.99,
-      "reg": 16.0,
-      "inStock": true,
-      "link": "https://outlet-pc.com/FI/products/tabletas-limpiadoras-corega-oxigeno-bio-activo-para-protesis-dentales-66-unidades-embalaje-deteriorado-cad-31-01-2029",
-      "img": "https://cdn.shopify.com/s/files/1/0680/4219/5247/files/81dWuxRFjRL_4e49f31a-63ac-4b26-a353-48379dba34d9.jpg?v=1787253217&width=240&height=240&pad_color=ffffff",
-      "first_seen": "2026-12-08T06:24:42.257386+00:00"
-    },
-    {
-      "shop": "Outlet PC",
       "category": "Työkalut & rakentaminen",
       "name": "Rothenberger Industrial Minicut II PRO Putkileikkuri kuparille, messingille ja alumiinille 6-22 mm Vaurioitunut pakkaus",
       "disc": 56,
@@ -15863,6 +15179,18 @@
       "link": "https://outlet-pc.com/FI/products/rothenberger-industrial-minicut-ii-pro-cortatubos-para-cobre-laton-y-aluminio-6-22-mm-embalaje-deteriorado",
       "img": "https://cdn.shopify.com/s/files/1/0680/4219/5247/files/20260722T074722252Z-904.png?v=1784834174&width=240&height=240&pad_color=ffffff",
       "first_seen": "2026-12-06T06:01:03.295867+00:00"
+    },
+    {
+      "shop": "Power",
+      "category": "Auto & moto",
+      "name": "Electrolux KIT22 suutinsarja",
+      "disc": 56,
+      "sale": 12.0,
+      "reg": 29.0,
+      "inStock": true,
+      "link": "https://www.power.fi/koti-ja-piha/imurointi-ja-siivous/imurointitarvikkeet/imurin-suulakkeet/electrolux-kit22-suutinsarja/p-1202173",
+      "img": "https://media.power-cdn.net/images/h-8825363920984181f6d58cca8165788a/products/1202173/1202173_3_300x300_t_g.webp",
+      "first_seen": "2026-12-08T07:01:19.973636+00:00"
     },
     {
       "shop": "Outlet PC",
@@ -15985,16 +15313,16 @@
       "first_seen": "2026-12-03T07:51:50.071689+00:00"
     },
     {
-      "shop": "Outlet PC",
-      "category": "Piha & puutarha",
-      "name": "Robottiruohonleikkuri Garland Bernie Keeper 20V 500 500 m²:lle Wi-Fi- ja Bluetooth-yhteydellä",
+      "shop": "Power",
+      "category": "Elektroniikka",
+      "name": "Roborock Qrevo 5AE -robotti-imuri, musta",
       "disc": 56,
-      "sale": 199.0,
-      "reg": 449.0,
+      "sale": 349.0,
+      "reg": 799.0,
       "inStock": true,
-      "link": "https://outlet-pc.com/FI/products/robot-cortacesped-garland-bernie-keeper-20v-500-para-500-m-con-wi-fi-y-bluetooth",
-      "img": "https://cdn.shopify.com/s/files/1/0680/4219/5247/files/20261015T104810319Z-117.jpg?v=1792178013&width=240&height=240&pad_color=ffffff",
-      "first_seen": "2026-12-06T06:01:03.295867+00:00"
+      "link": "https://www.power.fi/koti-ja-piha/imurointi-ja-siivous/robotti-imurit/roborock-qrevo-5ae-robotti-imuri-musta/p-3985979",
+      "img": "https://media.power-cdn.net/images/h-0d84a35d303dfea2fa2bd7bc24c173a3/products/3985979/3985979_10_300x300_t_g.webp",
+      "first_seen": "2026-12-08T07:01:19.973636+00:00"
     },
     {
       "shop": "Outlet PC",
@@ -16201,6 +15529,18 @@
       "first_seen": "2026-12-08T06:01:12.593367+00:00"
     },
     {
+      "shop": "Power",
+      "category": "Elektroniikka",
+      "name": "Eletra Mini jack -kaapeli uros-uros 5M, musta",
+      "disc": 54,
+      "sale": 5.0,
+      "reg": 12.9,
+      "inStock": true,
+      "link": "https://www.power.fi/tv-ja-audio/audiotarvikkeet/audiokaapelit/eletra-mini-jack-kaapeli-uros-uros-5m-musta/p-1057114",
+      "img": "https://media.power-cdn.net/images/h-3770f6186808333457306b0230ecac8c/products/1057114/1057114_3_300x300_t_g.webp",
+      "first_seen": "2026-12-08T07:01:19.973636+00:00"
+    },
+    {
       "shop": "Säästökuoppa",
       "category": "Kauneus & terveys",
       "name": "Jeanne Arthes SKIL Body Mist Soiree Dancing Queen 250ml",
@@ -16235,6 +15575,30 @@
       "link": "https://www.saastokuoppa.fi/kauneus-ja-terveys/jeanne-arthes-skil-body-mist-soiree-party-time-250ml/p/3430750792660/",
       "img": "https://www.saastokuoppa.fi/storage/product_images/0/listaus_jeannearthesskilbodymistsoireepartytime_3430750792660_8a244cc266d9_1.webp",
       "first_seen": "2026-12-03T07:51:50.071689+00:00"
+    },
+    {
+      "shop": "Outlet PC",
+      "category": "Elintarvikkeet",
+      "name": "Pack: Gullón Cuor di Cereale Maissikakut tummalla suklaalla 10 x 100 g (Yhteensä 1 kg) (Vanh: 21/08/2027)",
+      "disc": 54,
+      "sale": 5.99,
+      "reg": 12.99,
+      "inStock": true,
+      "link": "https://outlet-pc.com/FI/products/pack-gullon-cuor-di-cereale-tortitas-de-maiz-con-chocolate-negro-10-x-100-g-total-1-kg-cad-21-08-2027",
+      "img": "https://cdn.shopify.com/s/files/1/0680/4219/5247/files/20261116T081344881Z-544.jpg?v=1794816985&width=240&height=240&pad_color=ffffff",
+      "first_seen": "2026-12-08T07:01:19.973636+00:00"
+    },
+    {
+      "shop": "Power",
+      "category": "Elektroniikka",
+      "name": "Dacota RCA Stereo M-M 1,5 m, valkoinen",
+      "disc": 54,
+      "sale": 6.0,
+      "reg": 14.9,
+      "inStock": true,
+      "link": "https://www.power.fi/tv-ja-audio/audiotarvikkeet/audiokaapelit/dacota-rca-stereo-m-m-15-m-valkoinen/p-3278113",
+      "img": "https://media.power-cdn.net/images/h-58083f29e7c5568ce7a86946392ce1e3/products/3278113/3278113_7_300x300_t_g.webp",
+      "first_seen": "2026-12-08T07:01:19.973636+00:00"
     },
     {
       "shop": "Säästökuoppa",
@@ -16319,6 +15683,18 @@
       "link": "https://www.emc24.fi/tuote/hd-mens-willie-g-skull-viper-shirt",
       "img": "https://www.emc24.fi/wp-content/uploads/2024/06/96226-24VM_F-300x300.jpg",
       "first_seen": "2026-12-03T07:51:50.071689+00:00"
+    },
+    {
+      "shop": "Power",
+      "category": "Elektroniikka",
+      "name": "Philips TAA6709BK/00 True Wireless urheilukuulokkeet",
+      "disc": 54,
+      "sale": 59.0,
+      "reg": 129.0,
+      "inStock": true,
+      "link": "https://www.power.fi/tv-ja-audio/kuulokkeet/true-wireless-kuulokkeet/philips-taa6709bk00-true-wireless-urheilukuulokkeet/p-3917207",
+      "img": "https://media.power-cdn.net/images/h-ad79033f2978634ff6ff292920395ff8/products/3917207/3917207_16_300x300_t_g.webp",
+      "first_seen": "2026-12-08T07:01:19.973636+00:00"
     },
     {
       "shop": "EMC24",
@@ -16559,6 +15935,18 @@
       "link": "https://www.saastokuoppa.fi/kodintekniikka/duracell-usb-a-2-0-autolaturi-2-os-2-4a/p/5055190145517/",
       "img": "https://www.saastokuoppa.fi/storage/product_images/7/listaus_duracellusb2.0-autolaturi2-os2.4a_5055190145517_174a56b3521b_1.webp",
       "first_seen": "2026-12-03T07:51:50.071689+00:00"
+    },
+    {
+      "shop": "Power",
+      "category": "Elektroniikka",
+      "name": "FEEL Hike 3 Bluetooth-kaiutin, musta",
+      "disc": 53,
+      "sale": 11.0,
+      "reg": 23.4,
+      "inStock": true,
+      "link": "https://www.power.fi/tv-ja-audio/langattomat-kaiuttimet/bluetooth-ja-minikaiuttimet/feel-hike-3-bluetooth-kaiutin-musta/p-3135404/o-1064863",
+      "img": "https://media.power-cdn.net/images/h-5231af26278a3460d1c38bcb9ca0e744/products/3135404/3135404_7_300x300_t_g.webp",
+      "first_seen": "2026-12-08T06:24:42.257386+00:00"
     },
     {
       "shop": "EMC24",
@@ -16969,6 +16357,18 @@
       "first_seen": "2026-12-06T06:01:03.295867+00:00"
     },
     {
+      "shop": "Outlet PC",
+      "category": "Työkalut & rakentaminen",
+      "name": "Garland Indiana 2-V21 Bensiinikäyttöinen moottorisaha vaihdettavilla laipoilla, 2-tahtimoottori, Vaurioitunut pakkaus",
+      "disc": 52,
+      "sale": 94.99,
+      "reg": 199.0,
+      "inStock": true,
+      "link": "https://outlet-pc.com/FI/products/garland-indiana-2-v21-motosierra-a-gasolina-con-espadas-intercambiables-motor-de-2-tiempos-embalaje-deteriorado",
+      "img": "https://cdn.shopify.com/s/files/1/0680/4219/5247/files/garland-indiana-2-v21-40g-0161.jpg?v=1793995894&width=240&height=240&pad_color=ffffff",
+      "first_seen": "2026-12-08T07:01:19.973636+00:00"
+    },
+    {
       "shop": "Verkkokauppa.com",
       "category": "Elektroniikka",
       "name": "Lenovo ThinkPad Hybrid USB-C with USB-A Dock -porttitoistin",
@@ -17017,6 +16417,18 @@
       "first_seen": "2026-12-08T06:01:12.593367+00:00"
     },
     {
+      "shop": "Power",
+      "category": "Elektroniikka",
+      "name": "Dacota Angled Fabricord -virtajohto C7 1M, musta",
+      "disc": 51,
+      "sale": 3.0,
+      "reg": 7.9,
+      "inStock": true,
+      "link": "https://www.power.fi/tv-ja-audio/kaapelit/virtajohdot/dacota-angled-fabricord-virtajohto-c7-1m-musta/p-3237433",
+      "img": "https://media.power-cdn.net/images/h-1d9b484d256740fd3788d1659a472f5a/products/3237433/3237433_7_300x300_t_g.webp",
+      "first_seen": "2026-12-08T07:01:19.973636+00:00"
+    },
+    {
       "shop": "Moposport",
       "category": "Elektroniikka",
       "name": "Paristo, 1.5V LR03 AAA, 24kpl",
@@ -17027,6 +16439,18 @@
       "link": "https://moposport.fi/paristo-1-5v-lr03-aaa-24kpl",
       "img": "https://moposport.fi/wp-content/uploads/2023/05/LR03-PK24-T-150x150.jpg",
       "first_seen": "2026-12-08T06:01:12.593367+00:00"
+    },
+    {
+      "shop": "Power",
+      "category": "Elektroniikka",
+      "name": "Senz Mini Jack M-F 5 m, musta",
+      "disc": 51,
+      "sale": 4.0,
+      "reg": 9.9,
+      "inStock": true,
+      "link": "https://www.power.fi/tv-ja-audio/audiotarvikkeet/audiokaapelit/senz-mini-jack-m-f-5-m-musta/p-3278093",
+      "img": "https://media.power-cdn.net/images/h-c7c49e1769823948be176f958d90a37c/products/3278093/3278093_5_300x300_t_g.webp",
+      "first_seen": "2026-12-08T07:01:19.973636+00:00"
     },
     {
       "shop": "Moposport",
@@ -17715,18 +17139,6 @@
     {
       "shop": "Outlet PC",
       "category": "Elintarvikkeet",
-      "name": "Snatt's Vehnätikut oliiveilla ja seesamilla 60 g (Vanh: 27/02/2027)",
-      "disc": 50,
-      "sale": 0.99,
-      "reg": 1.99,
-      "inStock": true,
-      "link": "https://outlet-pc.com/FI/products/snatts-palitos-de-trigo-con-olivas-y-sesamo-60-g-cad-27-02-2027",
-      "img": "https://cdn.shopify.com/s/files/1/0680/4219/5247/files/61weqjy2U6L_878a5896-2bcd-4ab1-b67e-d336af330586.jpg?v=1790710108&width=240&height=240&pad_color=ffffff",
-      "first_seen": "2026-12-03T18:35:13.278332+00:00"
-    },
-    {
-      "shop": "Outlet PC",
-      "category": "Elintarvikkeet",
       "name": "Gullón Cuor di Cereale Maissikakut tummalla suklaalla 100 g (Vanh: 21/08/2027)",
       "disc": 50,
       "sale": 0.99,
@@ -17734,6 +17146,18 @@
       "inStock": true,
       "link": "https://outlet-pc.com/FI/products/gullon-cuor-di-cereale-tortas-de-maiz-con-chocolate-negro-100-g-cad-21-08-2027",
       "img": "https://cdn.shopify.com/s/files/1/0680/4219/5247/files/20261116T081740181Z-483.png?v=1794817089&width=240&height=240&pad_color=ffffff",
+      "first_seen": "2026-12-03T18:35:13.278332+00:00"
+    },
+    {
+      "shop": "Outlet PC",
+      "category": "Elintarvikkeet",
+      "name": "Snatt's Vehnätikut oliiveilla ja seesamilla 60 g (Vanh: 27/02/2027)",
+      "disc": 50,
+      "sale": 0.99,
+      "reg": 1.99,
+      "inStock": true,
+      "link": "https://outlet-pc.com/FI/products/snatts-palitos-de-trigo-con-olivas-y-sesamo-60-g-cad-27-02-2027",
+      "img": "https://cdn.shopify.com/s/files/1/0680/4219/5247/files/61weqjy2U6L_878a5896-2bcd-4ab1-b67e-d336af330586.jpg?v=1790710108&width=240&height=240&pad_color=ffffff",
       "first_seen": "2026-12-03T18:35:13.278332+00:00"
     },
     {
@@ -17922,7 +17346,7 @@
       "name": "Depend 5ml minilakka",
       "disc": 50,
       "sale": 1.25,
-      "reg": 2.49,
+      "reg": 250.0,
       "inStock": true,
       "link": "https://www.karkkainen.com/verkkokauppa/depend-5ml-minilakka-p1694789369247148",
       "img": "https://img.karkkainen.com/images/e_trim:4/c_pad%2Cf_auto%2Ch_234%2Cq_auto%2Cw_234/v1/tuotekuvat/73215264/depend-5-ml-savy-853-minilakka.jpg",
@@ -18047,54 +17471,6 @@
       "link": "https://www.emc24.fi/tuote/oljytiiviste-15x25x6mm-tunturi-city-puch-kaynnistinpolkimen-akseli",
       "img": "",
       "first_seen": "2026-12-03T07:51:50.071689+00:00"
-    },
-    {
-      "shop": "Motonet",
-      "category": "Elintarvikkeet",
-      "name": "Marabou Maitosuklaa nappirulla 74 g",
-      "disc": 50,
-      "sale": 1.49,
-      "reg": 2.99,
-      "inStock": false,
-      "link": "https://www.motonet.fi/tuote/marabou-maitosuklaa-nappirulla-74-g?product=86-03528",
-      "img": "https://cdn.broman.group/api/image/v2/image/motonet/productcode/86-03528/300/300/80/FFFFFF00.webp",
-      "first_seen": "2026-12-08T06:24:42.257386+00:00"
-    },
-    {
-      "shop": "Motonet",
-      "category": "Elintarvikkeet",
-      "name": "Marabou Minttusuklaa nappirulla 78 g",
-      "disc": 50,
-      "sale": 1.49,
-      "reg": 2.99,
-      "inStock": false,
-      "link": "https://www.motonet.fi/tuote/marabou-minttusuklaa-nappirulla-78-g?product=86-03525",
-      "img": "https://cdn.broman.group/api/image/v2/image/motonet/productcode/86-03525/300/300/80/FFFFFF00.webp",
-      "first_seen": "2026-12-08T06:24:42.257386+00:00"
-    },
-    {
-      "shop": "Motonet",
-      "category": "Muut",
-      "name": "Marabou Daim nappirulla 67 g",
-      "disc": 50,
-      "sale": 1.49,
-      "reg": 2.99,
-      "inStock": false,
-      "link": "https://www.motonet.fi/tuote/marabou-daim-nappirulla-67-g?product=86-03533",
-      "img": "https://cdn.broman.group/api/image/v2/image/motonet/productcode/86-03533/300/300/80/FFFFFF00.webp",
-      "first_seen": "2026-12-08T06:24:42.257386+00:00"
-    },
-    {
-      "shop": "Motonet",
-      "category": "Muut",
-      "name": "Marabou Smil Caramel nappirulla 78 g",
-      "disc": 50,
-      "sale": 1.49,
-      "reg": 2.99,
-      "inStock": false,
-      "link": "https://www.motonet.fi/tuote/marabou-smil-caramel-nappirulla-78-g?product=86-04904",
-      "img": "https://cdn.broman.group/api/image/v2/image/motonet/productcode/86-04904/300/300/80/FFFFFF00.webp",
-      "first_seen": "2026-12-08T06:24:42.257386+00:00"
     },
     {
       "shop": "Outlet PC",
@@ -18279,6 +17655,30 @@
     {
       "shop": "Outlet PC",
       "category": "Kauneus & terveys",
+      "name": "Sensodyne Kokonaisvaltainen hoito Kolmitehoinen Hammastahna 75 ml",
+      "disc": 50,
+      "sale": 1.5,
+      "reg": 3.0,
+      "inStock": true,
+      "link": "https://outlet-pc.com/FI/products/sensodyne-cuidado-completo-triple-accion-pasta-de-dientes-75-ml",
+      "img": "https://cdn.shopify.com/s/files/1/0680/4219/5247/files/31tDzZdpniL_c4b19b7f-9926-4a49-8c28-06c2af296299.jpg?v=1781723711&width=240&height=240&pad_color=ffffff",
+      "first_seen": "2026-12-08T07:01:19.973636+00:00"
+    },
+    {
+      "shop": "Outlet PC",
+      "category": "Elintarvikkeet",
+      "name": "Nestlé Pyjama Maito ja viljat hunajalla 2 x 250 ml (Vanh: 12/05/2027)",
+      "disc": 50,
+      "sale": 1.5,
+      "reg": 2.99,
+      "inStock": true,
+      "link": "https://outlet-pc.com/FI/products/nestle-pijama-leche-y-cereales-con-miel-2-x-250-ml-cad-12-05-2027",
+      "img": "https://cdn.shopify.com/s/files/1/0680/4219/5247/files/81NYDIIVZbL.jpg?v=1792092614&width=240&height=240&pad_color=ffffff",
+      "first_seen": "2026-12-03T18:35:13.278332+00:00"
+    },
+    {
+      "shop": "Outlet PC",
+      "category": "Kauneus & terveys",
       "name": "NIVEA Creme Care Hoitava suihkugeeli 250 ml",
       "disc": 50,
       "sale": 1.5,
@@ -18286,18 +17686,6 @@
       "inStock": true,
       "link": "https://outlet-pc.com/FI/products/nivea-creme-care-gel-de-ducha-nutritivo-250-ml",
       "img": "https://cdn.shopify.com/s/files/1/0680/4219/5247/files/71SMWLRoYzL.jpg?v=1788463550&width=240&height=240&pad_color=ffffff",
-      "first_seen": "2026-12-03T18:35:13.278332+00:00"
-    },
-    {
-      "shop": "Outlet PC",
-      "category": "Elintarvikkeet",
-      "name": "Bref WC Power Activ Ocean WC-raikastin 50 g",
-      "disc": 50,
-      "sale": 1.5,
-      "reg": 3.0,
-      "inStock": true,
-      "link": "https://outlet-pc.com/FI/products/bref-wc-power-activ-ocean-bloque-para-inodoro-50-g",
-      "img": "https://cdn.shopify.com/s/files/1/0680/4219/5247/files/8192DD2CX-L.jpg?v=1781723622&width=240&height=240&pad_color=ffffff",
       "first_seen": "2026-12-03T18:35:13.278332+00:00"
     },
     {
@@ -18315,26 +17703,14 @@
     {
       "shop": "Outlet PC",
       "category": "Elintarvikkeet",
-      "name": "Nestlé Pyjama Maito ja viljat hunajalla 2 x 250 ml (Vanh: 12/05/2027)",
+      "name": "Bref WC Power Activ Ocean WC-raikastin 50 g",
       "disc": 50,
       "sale": 1.5,
-      "reg": 2.99,
+      "reg": 3.0,
       "inStock": true,
-      "link": "https://outlet-pc.com/FI/products/nestle-pijama-leche-y-cereales-con-miel-2-x-250-ml-cad-12-05-2027",
-      "img": "https://cdn.shopify.com/s/files/1/0680/4219/5247/files/81NYDIIVZbL.jpg?v=1792092614&width=240&height=240&pad_color=ffffff",
+      "link": "https://outlet-pc.com/FI/products/bref-wc-power-activ-ocean-bloque-para-inodoro-50-g",
+      "img": "https://cdn.shopify.com/s/files/1/0680/4219/5247/files/8192DD2CX-L.jpg?v=1781723622&width=240&height=240&pad_color=ffffff",
       "first_seen": "2026-12-03T18:35:13.278332+00:00"
-    },
-    {
-      "shop": "Outlet PC",
-      "category": "Työkalut & rakentaminen",
-      "name": "Bottari 10 kierrätettyä jätesäkkiä 110L 70x110cm läpinäkyvät, solmimisnauhallinen sulku, vahingoittunut pakkaus",
-      "disc": 50,
-      "sale": 1.5,
-      "reg": 2.99,
-      "inStock": true,
-      "link": "https://outlet-pc.com/FI/products/bottari-10-bolsas-de-basura-110l-70x110cm-transparentes-recicladas-cierre-con-lazo-embalaje-deteriorado",
-      "img": "https://cdn.shopify.com/s/files/1/0680/4219/5247/files/20250901T084050882Z-87.png?v=1793046388&width=240&height=240&pad_color=ffffff",
-      "first_seen": "2026-12-06T06:01:03.295867+00:00"
     },
     {
       "shop": "EMC24",
@@ -18594,7 +17970,7 @@
       "name": "Depend 7day 5 ml Hybridilakka",
       "disc": 50,
       "sale": 1.85,
-      "reg": 3.69,
+      "reg": 738.0,
       "inStock": true,
       "link": "https://www.karkkainen.com/verkkokauppa/depend-7day-5-ml-hybridilakka-kynsilakka-p1694789364916402",
       "img": "https://img.karkkainen.com/images/e_trim:4/c_pad%2Cf_auto%2Ch_234%2Cq_auto%2Cw_234/v1/tuotekuvat/73207535/depend-7day-5mlsavy-7346-hybridilakka.jpg",
@@ -18734,12 +18110,12 @@
     },
     {
       "shop": "Motonet",
-      "category": "Muut",
+      "category": "Piha & puutarha",
       "name": "MTX Garden monitoimisirotin 700 ml",
       "disc": 50,
       "sale": 1.99,
       "reg": 3.99,
-      "inStock": false,
+      "inStock": true,
       "link": "https://www.motonet.fi/tuote/mtx-garden-monitoimisirotin-700-ml?product=85-02733",
       "img": "https://cdn.broman.group/api/image/v2/image/motonet/productcode/85-02733/300/300/80/FFFFFF00.webp",
       "first_seen": "2026-12-08T06:24:42.257386+00:00"
@@ -18902,18 +18278,6 @@
     },
     {
       "shop": "Outlet PC",
-      "category": "Elintarvikkeet",
-      "name": "Dorita Tyynenmeren jättiläiskalmaripaloja musteessa Pack 3 x 80g (Vanh: 15/12/2027)",
-      "disc": 50,
-      "sale": 1.99,
-      "reg": 3.99,
-      "inStock": true,
-      "link": "https://outlet-pc.com/FI/products/dorita-trozos-de-poton-del-pacifico-en-su-tinta-pack-3-x-80g-cad-15-12-2027",
-      "img": "https://cdn.shopify.com/s/files/1/0680/4219/5247/files/20260507T150449749Z-446.jpg?v=1778267829&width=240&height=240&pad_color=ffffff",
-      "first_seen": "2026-12-03T18:35:13.278332+00:00"
-    },
-    {
-      "shop": "Outlet PC",
       "category": "Vaatteet & kengät",
       "name": "Iberitos Valikoima Musta oliivipatee 140 g (Vanh: 30/01/2027)",
       "disc": 50,
@@ -18922,6 +18286,18 @@
       "inStock": true,
       "link": "https://outlet-pc.com/FI/products/iberitos-seleccion-pate-de-aceituna-negra-140-g-cad-30-01-2027",
       "img": "https://cdn.shopify.com/s/files/1/0680/4219/5247/files/20261106T104032326Z-81.jpg?v=1794256091&width=240&height=240&pad_color=ffffff",
+      "first_seen": "2026-12-03T18:35:13.278332+00:00"
+    },
+    {
+      "shop": "Outlet PC",
+      "category": "Elintarvikkeet",
+      "name": "Dorita Tyynenmeren jättiläiskalmaripaloja musteessa Pack 3 x 80g (Vanh: 15/12/2027)",
+      "disc": 50,
+      "sale": 1.99,
+      "reg": 3.99,
+      "inStock": true,
+      "link": "https://outlet-pc.com/FI/products/dorita-trozos-de-poton-del-pacifico-en-su-tinta-pack-3-x-80g-cad-15-12-2027",
+      "img": "https://cdn.shopify.com/s/files/1/0680/4219/5247/files/20260507T150449749Z-446.jpg?v=1778267829&width=240&height=240&pad_color=ffffff",
       "first_seen": "2026-12-03T18:35:13.278332+00:00"
     },
     {
@@ -18938,14 +18314,14 @@
     },
     {
       "shop": "Outlet PC",
-      "category": "Elintarvikkeet",
-      "name": "Vileda Super Mocio -mopin vaihtopää",
+      "category": "Kauneus & terveys",
+      "name": "Axe Suihkugeeli Black 400ml, Vakio Vaurioitunut pakkaus",
       "disc": 50,
       "sale": 1.99,
       "reg": 4.0,
       "inStock": true,
-      "link": "https://outlet-pc.com/FI/products/recambio-de-cabezal-para-fregona-vileda-super-mocio",
-      "img": "https://cdn.shopify.com/s/files/1/0680/4219/5247/files/71gYi_2Bq6fsL_1a00a8e4-b263-4b15-afb4-0e7eaa7420fc.jpg?v=1781550631&width=240&height=240&pad_color=ffffff",
+      "link": "https://outlet-pc.com/FI/products/axe-gel-de-ducha-black-400ml-estandar-embalaje-deteriorado",
+      "img": "https://cdn.shopify.com/s/files/1/0680/4219/5247/files/1054594.jpg?v=1771532832&width=240&height=240&pad_color=ffffff",
       "first_seen": "2026-12-03T18:35:13.278332+00:00"
     },
     {
@@ -18962,14 +18338,14 @@
     },
     {
       "shop": "Outlet PC",
-      "category": "Kauneus & terveys",
-      "name": "Axe Suihkugeeli Black 400ml, Vakio Vaurioitunut pakkaus",
+      "category": "Elintarvikkeet",
+      "name": "Vileda Super Mocio -mopin vaihtopää",
       "disc": 50,
       "sale": 1.99,
       "reg": 4.0,
       "inStock": true,
-      "link": "https://outlet-pc.com/FI/products/axe-gel-de-ducha-black-400ml-estandar-embalaje-deteriorado",
-      "img": "https://cdn.shopify.com/s/files/1/0680/4219/5247/files/1054594.jpg?v=1771532832&width=240&height=240&pad_color=ffffff",
+      "link": "https://outlet-pc.com/FI/products/recambio-de-cabezal-para-fregona-vileda-super-mocio",
+      "img": "https://cdn.shopify.com/s/files/1/0680/4219/5247/files/71gYi_2Bq6fsL_1a00a8e4-b263-4b15-afb4-0e7eaa7420fc.jpg?v=1781550631&width=240&height=240&pad_color=ffffff",
       "first_seen": "2026-12-03T18:35:13.278332+00:00"
     },
     {
@@ -19022,14 +18398,14 @@
     },
     {
       "shop": "Outlet PC",
-      "category": "Elintarvikkeet",
-      "name": "Twinings Vadelma- ja granaattiomenainfuusio Erikoispainos 20 pussia (Vanh: 18/08/2029)",
+      "category": "Kauneus & terveys",
+      "name": "AXE Fine Fragrance Collection Black Vanilla Suihkugeeli 225 ml",
       "disc": 50,
       "sale": 1.99,
       "reg": 4.0,
       "inStock": true,
-      "link": "https://outlet-pc.com/FI/products/twinings-raspberry-and-pomegranate-infusion-special-edition-20-bolsitas-cad-18-08-2029",
-      "img": "https://cdn.shopify.com/s/files/1/0680/4219/5247/files/61JShfEZ32L_17493845-dba1-48f9-9856-04e19c09dfd9.jpg?v=1794255492&width=240&height=240&pad_color=ffffff",
+      "link": "https://outlet-pc.com/FI/products/axe-fine-fragrance-collection-black-vanilla-gel-de-ducha-225-ml",
+      "img": "https://cdn.shopify.com/s/files/1/0680/4219/5247/files/71W1CcBadTL_2511e1a3-0239-4fb1-8af5-61ed1226410a.jpg?v=1781724608&width=240&height=240&pad_color=ffffff",
       "first_seen": "2026-12-03T18:35:13.278332+00:00"
     },
     {
@@ -19046,14 +18422,14 @@
     },
     {
       "shop": "Outlet PC",
-      "category": "Kauneus & terveys",
-      "name": "AXE Fine Fragrance Collection Black Vanilla Suihkugeeli 225 ml",
+      "category": "Elintarvikkeet",
+      "name": "Twinings Vadelma- ja granaattiomenainfuusio Erikoispainos 20 pussia (Vanh: 18/08/2029)",
       "disc": 50,
       "sale": 1.99,
       "reg": 4.0,
       "inStock": true,
-      "link": "https://outlet-pc.com/FI/products/axe-fine-fragrance-collection-black-vanilla-gel-de-ducha-225-ml",
-      "img": "https://cdn.shopify.com/s/files/1/0680/4219/5247/files/71W1CcBadTL_2511e1a3-0239-4fb1-8af5-61ed1226410a.jpg?v=1781724608&width=240&height=240&pad_color=ffffff",
+      "link": "https://outlet-pc.com/FI/products/twinings-raspberry-and-pomegranate-infusion-special-edition-20-bolsitas-cad-18-08-2029",
+      "img": "https://cdn.shopify.com/s/files/1/0680/4219/5247/files/61JShfEZ32L_17493845-dba1-48f9-9856-04e19c09dfd9.jpg?v=1794255492&width=240&height=240&pad_color=ffffff",
       "first_seen": "2026-12-03T18:35:13.278332+00:00"
     },
     {
@@ -19067,6 +18443,18 @@
       "link": "https://outlet-pc.com/FI/products/caffe-borbone-miniciock-chocolate-caliente-compatible-nespresso-caja-de-10-capsulas-cad-05-05-2028",
       "img": "https://cdn.shopify.com/s/files/1/0680/4219/5247/files/20260812T074138297Z-493_f65d9999-f961-47cf-b565-65428094380e.png?v=1788549197&width=240&height=240&pad_color=ffffff",
       "first_seen": "2026-12-05T06:01:08.285759+00:00"
+    },
+    {
+      "shop": "Outlet PC",
+      "category": "Elintarvikkeet",
+      "name": "Twinings Vadelma- ja granaattiomenainfuusio Erikoispainos 20 pussia (Vanh: 14/06/2029)",
+      "disc": 50,
+      "sale": 1.99,
+      "reg": 4.0,
+      "inStock": true,
+      "link": "https://outlet-pc.com/FI/products/twinings-raspberry-and-pomegranate-infusion-special-edition-20-bolsitas-cad-14-06-2029",
+      "img": "https://cdn.shopify.com/s/files/1/0680/4219/5247/files/61JShfEZ32L_26880059-1a9d-40ef-8f89-45fe6f5b304e.jpg?v=1791314107&width=240&height=240&pad_color=ffffff",
+      "first_seen": "2026-12-03T18:35:13.278332+00:00"
     },
     {
       "shop": "Outlet PC",
@@ -19091,18 +18479,6 @@
       "link": "https://outlet-pc.com/FI/products/lipton-tchae-te-verde-con-menta-20-bolsitas-piramide-cad-31-01-2028",
       "img": "https://cdn.shopify.com/s/files/1/0680/4219/5247/files/810lntsfh-L_3bd03d48-72fe-4e49-a5ce-db55c673bce8.jpg?v=1795811131&width=240&height=240&pad_color=ffffff",
       "first_seen": "2026-12-06T06:01:03.295867+00:00"
-    },
-    {
-      "shop": "Outlet PC",
-      "category": "Elintarvikkeet",
-      "name": "Twinings Vadelma- ja granaattiomenainfuusio Erikoispainos 20 pussia (Vanh: 14/06/2029)",
-      "disc": 50,
-      "sale": 1.99,
-      "reg": 4.0,
-      "inStock": true,
-      "link": "https://outlet-pc.com/FI/products/twinings-raspberry-and-pomegranate-infusion-special-edition-20-bolsitas-cad-14-06-2029",
-      "img": "https://cdn.shopify.com/s/files/1/0680/4219/5247/files/61JShfEZ32L_26880059-1a9d-40ef-8f89-45fe6f5b304e.jpg?v=1791314107&width=240&height=240&pad_color=ffffff",
-      "first_seen": "2026-12-03T18:35:13.278332+00:00"
     },
     {
       "shop": "Outlet PC",
@@ -19503,18 +18879,6 @@
     {
       "shop": "Outlet PC",
       "category": "Elintarvikkeet",
-      "name": "BayMar ALC005 Latva-artisokan sydämet suolavedessä 314 ml 15/20 palaa (Vanh:09/09/2027)",
-      "disc": 50,
-      "sale": 2.5,
-      "reg": 4.99,
-      "inStock": true,
-      "link": "https://outlet-pc.com/FI/products/baymar-alc005-corazones-de-alcachofa-al-natural-314-ml-15-20-piezas-caducidad-09-09-2027",
-      "img": "https://cdn.shopify.com/s/files/1/0680/4219/5247/files/20260929T145413195Z-762.jpg?v=1790709766&width=240&height=240&pad_color=ffffff",
-      "first_seen": "2026-12-03T18:35:13.278332+00:00"
-    },
-    {
-      "shop": "Outlet PC",
-      "category": "Elintarvikkeet",
       "name": "Pakkaus: Cidacos Sokerimaissi XXL 4 x 140 g (Yhteensä 560 g) (Vanh: 30/04/2030)",
       "disc": 50,
       "sale": 2.5,
@@ -19522,6 +18886,18 @@
       "inStock": true,
       "link": "https://outlet-pc.com/FI/products/pack-cidacos-maiz-dulce-xxl-4-x-140-g-total-560-g-cad-30-04-2030",
       "img": "https://cdn.shopify.com/s/files/1/0680/4219/5247/files/20260611T141115247Z-555_93e23d7e-ccd9-4436-938d-90ce6a090b6b.jpg?v=1782156213&width=240&height=240&pad_color=ffffff",
+      "first_seen": "2026-12-03T18:35:13.278332+00:00"
+    },
+    {
+      "shop": "Outlet PC",
+      "category": "Elintarvikkeet",
+      "name": "BayMar ALC005 Latva-artisokan sydämet suolavedessä 314 ml 15/20 palaa (Vanh:09/09/2027)",
+      "disc": 50,
+      "sale": 2.5,
+      "reg": 4.99,
+      "inStock": true,
+      "link": "https://outlet-pc.com/FI/products/baymar-alc005-corazones-de-alcachofa-al-natural-314-ml-15-20-piezas-caducidad-09-09-2027",
+      "img": "https://cdn.shopify.com/s/files/1/0680/4219/5247/files/20260929T145413195Z-762.jpg?v=1790709766&width=240&height=240&pad_color=ffffff",
       "first_seen": "2026-12-03T18:35:13.278332+00:00"
     },
     {
@@ -19551,18 +18927,6 @@
     {
       "shop": "Outlet PC",
       "category": "Elintarvikkeet",
-      "name": "Le Petit Marseillais Erittäin mieto suihkuvoide Makea mantelimaito 650 ml",
-      "disc": 50,
-      "sale": 2.5,
-      "reg": 5.0,
-      "inStock": true,
-      "link": "https://outlet-pc.com/FI/products/le-petit-marseillais-crema-de-ducha-extra-suave-leche-de-almendras-dulces-650-ml",
-      "img": "https://cdn.shopify.com/s/files/1/0680/4219/5247/files/71V-GknYJAL.jpg?v=1794430641&width=240&height=240&pad_color=ffffff",
-      "first_seen": "2026-12-03T18:35:13.278332+00:00"
-    },
-    {
-      "shop": "Outlet PC",
-      "category": "Elintarvikkeet",
       "name": "Lindt Excellence Tumma Suklaa 85% kaakaota 100 g levy (Vanh: 30/04/2027)",
       "disc": 50,
       "sale": 2.5,
@@ -19570,6 +18934,18 @@
       "inStock": true,
       "link": "https://outlet-pc.com/FI/products/lindt-excellence-chocolate-negro-85-cacao-pack-de-20-tabletas-de-100-g-cad-30-04-2027",
       "img": "https://cdn.shopify.com/s/files/1/0680/4219/5247/files/B0037VR0L6_0_1777902821187_8decee15-ca4b-441f-a96d-63f969061996.jpg?v=1781118819&width=240&height=240&pad_color=ffffff",
+      "first_seen": "2026-12-03T18:35:13.278332+00:00"
+    },
+    {
+      "shop": "Outlet PC",
+      "category": "Elintarvikkeet",
+      "name": "Le Petit Marseillais Erittäin mieto suihkuvoide Makea mantelimaito 650 ml",
+      "disc": 50,
+      "sale": 2.5,
+      "reg": 5.0,
+      "inStock": true,
+      "link": "https://outlet-pc.com/FI/products/le-petit-marseillais-crema-de-ducha-extra-suave-leche-de-almendras-dulces-650-ml",
+      "img": "https://cdn.shopify.com/s/files/1/0680/4219/5247/files/71V-GknYJAL.jpg?v=1794430641&width=240&height=240&pad_color=ffffff",
       "first_seen": "2026-12-03T18:35:13.278332+00:00"
     },
     {
@@ -19738,6 +19114,54 @@
       "inStock": true,
       "link": "https://www.karkkainen.com/verkkokauppa/construction-truck-10-kpl-lyijykynat",
       "img": "https://img.karkkainen.com/images/e_trim:4/c_pad%2Cf_auto%2Ch_234%2Cq_auto%2Cw_234/v1/tuotekuvat/6416570048870/construction-truck-10-kpl-lyijykynat.jpg",
+      "first_seen": "2026-12-08T06:24:42.257386+00:00"
+    },
+    {
+      "shop": "Motonet",
+      "category": "Elintarvikkeet",
+      "name": "Marabou Maitosuklaa nappirulla 74 g (4 kpl)",
+      "disc": 50,
+      "sale": 2.99,
+      "reg": 5.96,
+      "inStock": true,
+      "link": "https://www.motonet.fi/tuote/marabou-maitosuklaa-nappirulla-74-g?product=86-03528",
+      "img": "https://cdn.broman.group/api/image/v2/image/motonet/productcode/86-03528/300/300/80/FFFFFF00.webp",
+      "first_seen": "2026-12-08T06:24:42.257386+00:00"
+    },
+    {
+      "shop": "Motonet",
+      "category": "Elintarvikkeet",
+      "name": "Marabou Minttusuklaa nappirulla 78 g (4 kpl)",
+      "disc": 50,
+      "sale": 2.99,
+      "reg": 5.96,
+      "inStock": true,
+      "link": "https://www.motonet.fi/tuote/marabou-minttusuklaa-nappirulla-78-g?product=86-03525",
+      "img": "https://cdn.broman.group/api/image/v2/image/motonet/productcode/86-03525/300/300/80/FFFFFF00.webp",
+      "first_seen": "2026-12-08T06:24:42.257386+00:00"
+    },
+    {
+      "shop": "Motonet",
+      "category": "Elintarvikkeet",
+      "name": "Marabou Daim nappirulla 67 g (4 kpl)",
+      "disc": 50,
+      "sale": 2.99,
+      "reg": 5.96,
+      "inStock": true,
+      "link": "https://www.motonet.fi/tuote/marabou-daim-nappirulla-67-g?product=86-03533",
+      "img": "https://cdn.broman.group/api/image/v2/image/motonet/productcode/86-03533/300/300/80/FFFFFF00.webp",
+      "first_seen": "2026-12-08T06:24:42.257386+00:00"
+    },
+    {
+      "shop": "Motonet",
+      "category": "Elintarvikkeet",
+      "name": "Marabou Smil Caramel nappirulla 78 g (4 kpl)",
+      "disc": 50,
+      "sale": 2.99,
+      "reg": 5.96,
+      "inStock": true,
+      "link": "https://www.motonet.fi/tuote/marabou-smil-caramel-nappirulla-78-g?product=86-04904",
+      "img": "https://cdn.broman.group/api/image/v2/image/motonet/productcode/86-04904/300/300/80/FFFFFF00.webp",
       "first_seen": "2026-12-08T06:24:42.257386+00:00"
     },
     {
@@ -20174,7 +19598,7 @@
     },
     {
       "shop": "Kärkkäinen",
-      "category": "Koti & sisustus",
+      "category": "Työkalut & rakentaminen",
       "name": "Tramontina 200g harjapäävasara",
       "disc": 50,
       "sale": 3.95,
@@ -20270,18 +19694,6 @@
     },
     {
       "shop": "Outlet PC",
-      "category": "Elintarvikkeet",
-      "name": "Pakkaus: Natrue Kaura-mantelikasvijuoma 6 x 1 L (Vanh: 16/01/2027)",
-      "disc": 50,
-      "sale": 3.99,
-      "reg": 7.99,
-      "inStock": true,
-      "link": "https://outlet-pc.com/FI/products/pack-natrue-bebida-vegetal-de-avena-y-almendra-6-x-1-l-cad-16-01-2027",
-      "img": "https://cdn.shopify.com/s/files/1/0680/4219/5247/files/20260924T093549847Z-17.png?v=1790277480&width=240&height=240&pad_color=ffffff",
-      "first_seen": "2026-12-05T06:01:08.285759+00:00"
-    },
-    {
-      "shop": "Outlet PC",
       "category": "Elektroniikka",
       "name": "Pakkaus Goodies BBQ Crocodile Puffs Uunissa paistetut maissisnacksit 9 x 30 g (Yhteensä 270 g) (Vanh: 18/01/2027)",
       "disc": 50,
@@ -20291,6 +19703,18 @@
       "link": "https://outlet-pc.com/FI/products/pack-goodies-bbq-crocodile-puffs-snacks-de-maiz-horneado-9-x-30-g-total-270-g-cad-18-01-2027",
       "img": "https://cdn.shopify.com/s/files/1/0680/4219/5247/files/20260921T083429727Z-462.png?v=1790018158&width=240&height=240&pad_color=ffffff",
       "first_seen": "2026-12-03T18:35:13.278332+00:00"
+    },
+    {
+      "shop": "Outlet PC",
+      "category": "Elintarvikkeet",
+      "name": "Pakkaus: Natrue Kaura-mantelikasvijuoma 6 x 1 L (Vanh: 16/01/2027)",
+      "disc": 50,
+      "sale": 3.99,
+      "reg": 7.99,
+      "inStock": true,
+      "link": "https://outlet-pc.com/FI/products/pack-natrue-bebida-vegetal-de-avena-y-almendra-6-x-1-l-cad-16-01-2027",
+      "img": "https://cdn.shopify.com/s/files/1/0680/4219/5247/files/20260924T093549847Z-17.png?v=1790277480&width=240&height=240&pad_color=ffffff",
+      "first_seen": "2026-12-05T06:01:08.285759+00:00"
     },
     {
       "shop": "Outlet PC",
@@ -20498,7 +19922,7 @@
     },
     {
       "shop": "Kärkkäinen",
-      "category": "Koti & sisustus",
+      "category": "Työkalut & rakentaminen",
       "name": "Tramontina 300g harjapäävasara",
       "disc": 50,
       "sale": 4.45,
@@ -20834,7 +20258,7 @@
     },
     {
       "shop": "Kärkkäinen",
-      "category": "Koti & sisustus",
+      "category": "Työkalut & rakentaminen",
       "name": "Tramontina 400g harjapäävasara",
       "disc": 50,
       "sale": 4.95,
@@ -20965,18 +20389,6 @@
       "first_seen": "2026-12-08T06:01:12.593367+00:00"
     },
     {
-      "shop": "Motonet",
-      "category": "Muut",
-      "name": "Roastmaster sytytyspussit 100 kpl",
-      "disc": 50,
-      "sale": 4.99,
-      "reg": 10.0,
-      "inStock": false,
-      "link": "https://www.motonet.fi/tuote/roastmaster-sytytyspussit-100-kpl?product=85-02479",
-      "img": "https://cdn.broman.group/api/image/v2/image/motonet/productcode/85-02479/300/300/80/FFFFFF00.webp",
-      "first_seen": "2026-12-08T06:24:42.257386+00:00"
-    },
-    {
       "shop": "Outlet PC",
       "category": "Koti & sisustus",
       "name": "Ariel Nestemäinen pyykinpesuaine 1,13L Raikkauden tunne, Kylmäpesu, 25 Pesukertaa",
@@ -20991,18 +20403,6 @@
     {
       "shop": "Outlet PC",
       "category": "Elintarvikkeet",
-      "name": "Pakkaus: Elagón Herneitä säilyketölkissä Ensiluokkainen laatu 24x185g (Vanh: 31/12/2027)",
-      "disc": 50,
-      "sale": 4.99,
-      "reg": 9.99,
-      "inStock": true,
-      "link": "https://outlet-pc.com/FI/products/pack-de-24-latas-de-guisantes-elagon-calidad-primera-en-conserva-cad-31-12-2027",
-      "img": "https://cdn.shopify.com/s/files/1/0680/4219/5247/files/20260515T074558177Z-795_7704533a-f995-495e-b756-c50c9a8c1f87.jpg?v=1779736343&width=240&height=240&pad_color=ffffff",
-      "first_seen": "2026-12-03T18:35:13.278332+00:00"
-    },
-    {
-      "shop": "Outlet PC",
-      "category": "Elintarvikkeet",
       "name": "Mimosín Origins tiivistetty huuhteluaine Villibergamotti, 95 pesukertaa",
       "disc": 50,
       "sale": 4.99,
@@ -21010,6 +20410,18 @@
       "inStock": true,
       "link": "https://outlet-pc.com/FI/products/mimosin-origins-suavizante-concentrado-bergamota-salvaje-de-95-lavados",
       "img": "https://cdn.shopify.com/s/files/1/0680/4219/5247/files/20260610T115058274Z-719.png?v=1781118837&width=240&height=240&pad_color=ffffff",
+      "first_seen": "2026-12-03T18:35:13.278332+00:00"
+    },
+    {
+      "shop": "Outlet PC",
+      "category": "Elintarvikkeet",
+      "name": "Pakkaus: Elagón Herneitä säilyketölkissä Ensiluokkainen laatu 24x185g (Vanh: 31/12/2027)",
+      "disc": 50,
+      "sale": 4.99,
+      "reg": 9.99,
+      "inStock": true,
+      "link": "https://outlet-pc.com/FI/products/pack-de-24-latas-de-guisantes-elagon-calidad-primera-en-conserva-cad-31-12-2027",
+      "img": "https://cdn.shopify.com/s/files/1/0680/4219/5247/files/20260515T074558177Z-795_7704533a-f995-495e-b756-c50c9a8c1f87.jpg?v=1779736343&width=240&height=240&pad_color=ffffff",
       "first_seen": "2026-12-03T18:35:13.278332+00:00"
     },
     {
@@ -21035,6 +20447,18 @@
       "link": "https://outlet-pc.com/FI/products/el-pinguino-migas-de-atun-en-aceite-de-girasol-1-kg-cad-09-12-2027",
       "img": "https://cdn.shopify.com/s/files/1/0680/4219/5247/files/20260608T155903600Z-13_160f7d4e-ccb8-4338-8518-8d03df843eeb.jpg?v=1781118796&width=240&height=240&pad_color=ffffff",
       "first_seen": "2026-12-03T18:35:13.278332+00:00"
+    },
+    {
+      "shop": "Outlet PC",
+      "category": "Elintarvikkeet",
+      "name": "Pack: Maggi Fusian Itämaiset Pasta Nuudelit Curry-maku 10 x 71 g (Yhteensä 710 g) (Vanh: 30/04/2027)",
+      "disc": 50,
+      "sale": 4.99,
+      "reg": 9.99,
+      "inStock": true,
+      "link": "https://outlet-pc.com/FI/products/pack-maggi-fusian-pasta-oriental-noodles-sabor-curry-10-x-71-g-total-710-g-cad-30-04-2027",
+      "img": "https://cdn.shopify.com/s/files/1/0680/4219/5247/files/20261015T073926331Z-318.jpg?v=1792092127&width=240&height=240&pad_color=ffffff",
+      "first_seen": "2026-12-08T07:01:19.973636+00:00"
     },
     {
       "shop": "Outlet PC",
@@ -21325,6 +20749,18 @@
       "first_seen": "2026-12-08T06:24:42.257386+00:00"
     },
     {
+      "shop": "Motonet",
+      "category": "Muut",
+      "name": "Day uudelleensuljettava kestopussi 2 kpl (2 kpl)",
+      "disc": 50,
+      "sale": 5.0,
+      "reg": 9.98,
+      "inStock": true,
+      "link": "https://www.motonet.fi/tuote/day-uudelleensuljettava-kestopussi-2-kpl?product=86-04583",
+      "img": "https://cdn.broman.group/api/image/v2/image/motonet/productcode/86-04583/300/300/80/FFFFFF00.webp",
+      "first_seen": "2026-12-08T07:01:19.973636+00:00"
+    },
+    {
       "shop": "EMC24",
       "category": "Auto & moto",
       "name": "Scott Hustle ajolasien kasvosuoja, MX one size",
@@ -21450,7 +20886,7 @@
       "name": "Milani Fruit Fetish huuliöljy",
       "disc": 50,
       "sale": 5.85,
-      "reg": 9.75,
+      "reg": 975.0,
       "inStock": true,
       "link": "https://www.karkkainen.com/verkkokauppa/milani-fruit-fetish-huulioljy",
       "img": "https://img.karkkainen.com/images/e_trim:4/c_pad%2Cf_auto%2Ch_234%2Cq_auto%2Cw_234/v1/tuotekuvat/717489591034/milani-fruit-fetish-140-huulioljy.jpg",
@@ -21515,18 +20951,6 @@
       "link": "https://outlet-pc.com/FI/products/pack-hero-solo-frutas-variadas-con-cereales-12-x-190-g-total-2-28-kg-cad-25-02-2027",
       "img": "https://cdn.shopify.com/s/files/1/0680/4219/5247/files/20260930T152904975Z-892.png?v=1790797766&width=240&height=240&pad_color=ffffff",
       "first_seen": "2026-12-03T18:35:13.278332+00:00"
-    },
-    {
-      "shop": "Outlet PC",
-      "category": "Elintarvikkeet",
-      "name": "Illycaffè - 1 kpl 250g purkki Bold Roast -kahvipapuja, vaurioitunut pakkaus (Vanh: 31/03/2028)",
-      "disc": 50,
-      "sale": 5.99,
-      "reg": 12.0,
-      "inStock": true,
-      "link": "https://outlet-pc.com/FI/products/illycaffe-1-lata-de-250g-de-bold-roast-cafe-en-grano-embalaje-deteriorado-cad-31-03-2028",
-      "img": "https://cdn.shopify.com/s/files/1/0680/4219/5247/files/61rdcJdKWeL_e9824328-9c54-483d-8d1a-ccb2efefd2bc.jpg?v=1787253489&width=240&height=240&pad_color=ffffff",
-      "first_seen": "2026-12-08T06:01:12.593367+00:00"
     },
     {
       "shop": "EMC24",
@@ -21626,7 +21050,7 @@
     },
     {
       "shop": "Kärkkäinen",
-      "category": "Muut",
+      "category": "Työkalut & rakentaminen",
       "name": "GeeTee lasikuituvarsi kuulapäävasara",
       "disc": 50,
       "sale": 6.45,
@@ -22273,6 +21697,18 @@
       "first_seen": "2026-12-06T16:01:09.182916+00:00"
     },
     {
+      "shop": "Power",
+      "category": "Elektroniikka",
+      "name": "Dacota RCA Stereo U-U 3 m, valkoinen",
+      "disc": 50,
+      "sale": 8.0,
+      "reg": 17.9,
+      "inStock": true,
+      "link": "https://www.power.fi/tv-ja-audio/audiotarvikkeet/audiokaapelit/dacota-rca-stereo-u-u-3-m-valkoinen/p-3278115",
+      "img": "https://media.power-cdn.net/images/h-072880df00b11b45a88d9937643ebe7f/products/3278115/3278115_7_300x300_t_g.webp",
+      "first_seen": "2026-12-08T07:01:19.973636+00:00"
+    },
+    {
       "shop": "Kärkkäinen",
       "category": "Muut",
       "name": "Villeroy & Boch Basic White kahvikuppi 0,20 l",
@@ -22622,12 +22058,12 @@
     },
     {
       "shop": "Motonet",
-      "category": "Muut",
+      "category": "Vapaa-aika & urheilu",
       "name": "Kalastajan joulukalenteri",
       "disc": 50,
       "sale": 9.95,
       "reg": 19.9,
-      "inStock": false,
+      "inStock": true,
       "link": "https://www.motonet.fi/tuote/kalastajan-joulukalenteri?product=55-24768",
       "img": "https://cdn.broman.group/api/image/v2/image/motonet/productcode/55-24768/300/300/80/FFFFFF00.webp",
       "first_seen": "2026-12-08T06:24:42.257386+00:00"
@@ -22658,18 +22094,6 @@
     },
     {
       "shop": "Outlet PC",
-      "category": "Kauneus & terveys",
-      "name": "Meritene Extra Suklaa - Proteiini- ja kaloripitoinen ravintolisä potilaille, joilla on erityistarpeita - Jauhemuoto 450 g Vaurioitunut pakka",
-      "disc": 50,
-      "sale": 9.99,
-      "reg": 20.0,
-      "inStock": true,
-      "link": "https://outlet-pc.com/FI/products/meritene-extra-chocolate-suplemento-nutricional-proteico-y-calorico-para-pacientes-con-necesidades-especiales-formato-en-polvo-de-450-g-embalaje-deteriorado-cad-21-09-2027",
-      "img": "https://cdn.shopify.com/s/files/1/0680/4219/5247/files/41jJa0shDGL_6ee94354-959a-4553-9927-0a4e0e1f5caf.jpg?v=1796155941&width=240&height=240&pad_color=ffffff",
-      "first_seen": "2026-12-05T06:01:08.285759+00:00"
-    },
-    {
-      "shop": "Outlet PC",
       "category": "Elintarvikkeet",
       "name": "Pakkaus: Corny BIG Suolainen karamelli 24 x 40 g (Yhteensä 960 g) (Vanh: 26/01/2027)",
       "disc": 50,
@@ -22691,6 +22115,18 @@
       "link": "https://outlet-pc.com/FI/products/pack-cuetara-krit-canape-original-24-x-100-g-total-2-40-kg-cad-31-05-2027",
       "img": "https://cdn.shopify.com/s/files/1/0680/4219/5247/files/20260609T094646607Z-229_a80c3d86-ab7c-417d-952b-6e01fd6e71e3.jpg?v=1781205112&width=240&height=240&pad_color=ffffff",
       "first_seen": "2026-12-08T06:24:42.257386+00:00"
+    },
+    {
+      "shop": "Outlet PC",
+      "category": "Kauneus & terveys",
+      "name": "Meritene Extra Suklaa - Proteiini- ja kaloripitoinen ravintolisä potilaille, joilla on erityistarpeita - Jauhemuoto 450 g Vaurioitunut pakka",
+      "disc": 50,
+      "sale": 9.99,
+      "reg": 20.0,
+      "inStock": true,
+      "link": "https://outlet-pc.com/FI/products/meritene-extra-chocolate-suplemento-nutricional-proteico-y-calorico-para-pacientes-con-necesidades-especiales-formato-en-polvo-de-450-g-embalaje-deteriorado-cad-21-09-2027",
+      "img": "https://cdn.shopify.com/s/files/1/0680/4219/5247/files/41jJa0shDGL_6ee94354-959a-4553-9927-0a4e0e1f5caf.jpg?v=1796155941&width=240&height=240&pad_color=ffffff",
+      "first_seen": "2026-12-05T06:01:08.285759+00:00"
     },
     {
       "shop": "Outlet PC",
@@ -22775,6 +22211,18 @@
       "link": "https://www.karkkainen.com/verkkokauppa/coruu-primadonna-kaulakoru",
       "img": "https://img.karkkainen.com/images/e_trim:4/c_pad%2Cf_auto%2Ch_234%2Cq_auto%2Cw_234/v1/tuotekuvat/6430066310623/coruu-primadonnu-mu-kaulakoru.jpg",
       "first_seen": "2026-12-08T06:24:42.257386+00:00"
+    },
+    {
+      "shop": "Motonet",
+      "category": "Vaatteet & kengät",
+      "name": "Työsukat 5 paria (2 kpl)",
+      "disc": 50,
+      "sale": 10.0,
+      "reg": 19.98,
+      "inStock": false,
+      "link": "https://www.motonet.fi/tuote/tyosukat-5-paria?product=70-23449",
+      "img": "https://cdn.broman.group/api/image/v2/image/motonet/productcode/70-23449/300/300/80/FFFFFF00.webp",
+      "first_seen": "2026-12-08T07:01:19.973636+00:00"
     },
     {
       "shop": "EMC24",
@@ -22981,6 +22429,18 @@
       "first_seen": "2026-12-03T07:51:50.071689+00:00"
     },
     {
+      "shop": "Power",
+      "category": "Elektroniikka",
+      "name": "PanzerGlass Samsung Galaxy S25-Hoops kameralinssin suoja, musta",
+      "disc": 50,
+      "sale": 11.0,
+      "reg": 22.9,
+      "inStock": true,
+      "link": "https://www.power.fi/puhelimet-ja-kamerat/puhelintarvikkeet/naytonsuojat/panzerglass-samsung-galaxy-s25-hoops-kameralinssin-suoja-musta/p-3757555",
+      "img": "https://media.power-cdn.net/images/h-150d3fce54683f736d3f6db6deb4d073/products/3757555/3757555_9_300x300_t_g.webp",
+      "first_seen": "2026-12-08T07:01:19.973636+00:00"
+    },
+    {
       "shop": "EMC24",
       "category": "Auto & moto",
       "name": "MIW ILMANSUODATIN H1306, Honda CRF 1000 Africa Twin",
@@ -23030,7 +22490,7 @@
     },
     {
       "shop": "Kärkkäinen",
-      "category": "Vaatteet & kengät",
+      "category": "Vapaa-aika & urheilu",
       "name": "Salon Bucket Hat Classic Musta kalastajanhattu",
       "disc": 50,
       "sale": 11.45,
@@ -23366,7 +22826,7 @@
     },
     {
       "shop": "Kärkkäinen",
-      "category": "Muut",
+      "category": "Työkalut & rakentaminen",
       "name": "GeeTee 16 oz kirvesmiehenvasara",
       "disc": 50,
       "sale": 12.95,
@@ -23423,18 +22883,6 @@
       "link": "https://www.emc24.fi/tuote/miw-ilmansuodatin-y4180-yamaha-fzs1000-fazer-01-05",
       "img": "https://www.emc24.fi/wp-content/uploads/2021/05/264845_1-300x300.jpg",
       "first_seen": "2026-12-03T07:51:50.071689+00:00"
-    },
-    {
-      "shop": "Kärkkäinen",
-      "category": "Muut",
-      "name": "Ratioparts 122-133 laakeripukki Rider 13,15,16",
-      "disc": 50,
-      "sale": 13.15,
-      "reg": 119.0,
-      "inStock": true,
-      "link": "https://www.karkkainen.com/verkkokauppa/ratioparts-122-133-laakeripukki-rider-13-15-16",
-      "img": "https://img.karkkainen.com/images/e_trim:4/c_pad%2Cf_auto%2Ch_234%2Cq_auto%2Cw_234/v1/tuotekuvat/4050444152878/ratioparts-122-133-laakeripukki.jpg",
-      "first_seen": "2026-12-08T06:24:42.257386+00:00"
     },
     {
       "shop": "EMC24",
@@ -23726,18 +23174,6 @@
     },
     {
       "shop": "Outlet PC",
-      "category": "Elintarvikkeet",
-      "name": "Olaplex No. 7 Bonding Oil Korjaava öljy ja lämpösuoja 30 ml Vaurioitunut pakkaus",
-      "disc": 50,
-      "sale": 14.99,
-      "reg": 30.0,
-      "inStock": true,
-      "link": "https://outlet-pc.com/FI/products/olaplex-no-7-aceite-reparador-de-enlaces-capilares-aloe-30ml-embalaje-deteriorado",
-      "img": "https://cdn.shopify.com/s/files/1/0680/4219/5247/files/909163_f136f514-d355-4606-af9a-4a489985e520.jpg?v=1782156019&width=240&height=240&pad_color=ffffff",
-      "first_seen": "2026-12-08T06:01:12.593367+00:00"
-    },
-    {
-      "shop": "Outlet PC",
       "category": "Työkalut & rakentaminen",
       "name": "Einhell TE-SD 4513501 Akkuruuvinväännin 3,6/1 Li (Li-Ion, 3,6 V, vääntömomentti 4,5 Nm, Micro-USB-laturi, magneettinen kärjenpidin, LED-vala",
       "disc": 50,
@@ -23747,6 +23183,18 @@
       "link": "https://outlet-pc.com/FI/products/einhell-te-sd-4513501-atornillador-a-bateria-3-6-1-li-li-ion-3-6-v-apriete-4-5-nm-cargador-micro-usb-portapuntas-magnetico-iluminacion-led-empunadura-suave-incl-10-pcs-juego-de-puntas-caja-metalica",
       "img": "https://cdn.shopify.com/s/files/1/0680/4219/5247/files/71OXrH_252525252BhEsL_b9e8bafd-358e-4c58-89ae-4ce6ff2d04a4.jpg?v=1772829169&width=240&height=240&pad_color=ffffff",
       "first_seen": "2026-12-03T18:35:13.278332+00:00"
+    },
+    {
+      "shop": "Outlet PC",
+      "category": "Työkalut & rakentaminen",
+      "name": "Layposy UCP 206 2 kpl laakeriyksikkö 30 mm akselille Vaurioitunut pakkaus",
+      "disc": 50,
+      "sale": 14.99,
+      "reg": 30.0,
+      "inStock": true,
+      "link": "https://outlet-pc.com/FI/products/layposy-ucp-206-pack-de-2-rodamientos-con-soporte-de-almohadilla-para-eje-de-30-mm-embalaje-deteriorado",
+      "img": "https://cdn.shopify.com/s/files/1/0680/4219/5247/files/61KtWD9Y0YL.jpg?v=1795032895&width=240&height=240&pad_color=ffffff",
+      "first_seen": "2026-12-06T06:01:03.295867+00:00"
     },
     {
       "shop": "Outlet PC",
@@ -23763,14 +23211,14 @@
     {
       "shop": "Outlet PC",
       "category": "Työkalut & rakentaminen",
-      "name": "Layposy UCP 206 2 kpl laakeriyksikkö 30 mm akselille Vaurioitunut pakkaus",
+      "name": "Koko: Yksi koko - HULKAY Säädettävä keinonahkainen työesiliina taskuilla Ruskea Vaurioitunut pakkaus",
       "disc": 50,
       "sale": 14.99,
       "reg": 30.0,
       "inStock": true,
-      "link": "https://outlet-pc.com/FI/products/layposy-ucp-206-pack-de-2-rodamientos-con-soporte-de-almohadilla-para-eje-de-30-mm-embalaje-deteriorado",
-      "img": "https://cdn.shopify.com/s/files/1/0680/4219/5247/files/61KtWD9Y0YL.jpg?v=1795032895&width=240&height=240&pad_color=ffffff",
-      "first_seen": "2026-12-06T06:01:03.295867+00:00"
+      "link": "https://outlet-pc.com/FI/products/talla-talla-unica-hulkay-delantal-de-trabajo-de-piel-sintetica-ajustable-con-bolsillos-marron-embalaje-deteriorado",
+      "img": "https://cdn.shopify.com/s/files/1/0680/4219/5247/files/518nXX6MomL.jpg?v=1793046610&width=240&height=240&pad_color=ffffff",
+      "first_seen": "2026-12-08T07:01:19.973636+00:00"
     },
     {
       "shop": "Outlet PC",
@@ -24254,12 +23702,12 @@
     },
     {
       "shop": "Motonet",
-      "category": "Muut",
+      "category": "Työkalut & rakentaminen",
       "name": "Fiskars PRO IsoCore kirvesmiehen vasara 16 oz",
       "disc": 50,
       "sale": 19.9,
       "reg": 39.9,
-      "inStock": false,
+      "inStock": true,
       "link": "https://www.motonet.fi/tuote/fiskars-pro-isocore-kirvesmiehen-vasara-16-oz?product=70-03123",
       "img": "https://cdn.broman.group/api/image/v2/image/motonet/productcode/70-03123/300/300/80/FFFFFF00.webp",
       "first_seen": "2026-12-08T06:24:42.257386+00:00"
@@ -24358,18 +23806,6 @@
       "inStock": true,
       "link": "https://outlet-pc.com/FI/products/einhell-4139694-set-aire-comprimido-10-piezas-con-bolsa-medidor-y-8-adaptadores-embalaje-deteriorado",
       "img": "https://cdn.shopify.com/s/files/1/0680/4219/5247/files/81qGJULnyrL.jpg?v=1794342157&width=240&height=240&pad_color=ffffff",
-      "first_seen": "2026-12-06T06:01:03.295867+00:00"
-    },
-    {
-      "shop": "Outlet PC",
-      "category": "Työkalut & rakentaminen",
-      "name": "Black+Decker BCRTA01Q-XJ Yleiskäyttöinen sähköruuvinväännin HEXDRIVER, erityisesti kalusteiden kokoamiseen, 3,6V, 1,5Ah, LED-valolla Pakkaus",
-      "disc": 50,
-      "sale": 19.99,
-      "reg": 39.99,
-      "inStock": true,
-      "link": "https://outlet-pc.com/FI/products/black-decker-bcrta01q-xj-atornillador-electrico-universal-hexdriver-especial-para-muebles-en-kit-3-6v-1-5ah-con-luz-led-embalaje-deteriorado",
-      "img": "https://cdn.shopify.com/s/files/1/0680/4219/5247/files/41c0ycQPFTL.jpg?v=1772741855&width=240&height=240&pad_color=ffffff",
       "first_seen": "2026-12-06T06:01:03.295867+00:00"
     },
     {
@@ -25139,6 +24575,18 @@
       "link": "https://moposport.fi/kauluspaita-lyhyet-hihat-l-punainen-malossi",
       "img": "https://moposport.fi/wp-content/uploads/2020/08/4111880.50-1-150x150.jpg",
       "first_seen": "2026-12-08T06:01:12.593367+00:00"
+    },
+    {
+      "shop": "Outlet PC",
+      "category": "Työkalut & rakentaminen",
+      "name": "Black+Decker BEH710Q-QS Iskuporakone johdolla 710 W, 13 mm istukka, 2900 rpm, 4 poranterää mukana Pakkaus vaurioitunut",
+      "disc": 50,
+      "sale": 29.99,
+      "reg": 59.99,
+      "inStock": true,
+      "link": "https://outlet-pc.com/FI/products/black-decker-beh710q-qs-taladro-percutor-con-cable-710-w-portabrocas-13-mm-2900-rpm-4-brocas-incluidas-embalaje-deteriorado",
+      "img": "https://cdn.shopify.com/s/files/1/0680/4219/5247/files/71ZY2shMdEL.jpg?v=1774038292&width=240&height=240&pad_color=ffffff",
+      "first_seen": "2026-12-08T07:01:19.973636+00:00"
     },
     {
       "shop": "Outlet PC",
@@ -25970,12 +25418,12 @@
     },
     {
       "shop": "Motonet",
-      "category": "Muut",
+      "category": "Vapaa-aika & urheilu",
       "name": "Westin Predator joulukalenteri 2026",
       "disc": 50,
       "sale": 49.95,
       "reg": 99.9,
-      "inStock": false,
+      "inStock": true,
       "link": "https://www.motonet.fi/tuote/westin-predator-joulukalenteri-2026?product=55-25374",
       "img": "https://cdn.broman.group/api/image/v2/image/motonet/productcode/55-25374/300/300/80/FFFFFF00.webp",
       "first_seen": "2026-12-08T06:24:42.257386+00:00"
@@ -26233,6 +25681,18 @@
       "first_seen": "2026-12-08T06:24:42.257386+00:00"
     },
     {
+      "shop": "Kärkkäinen",
+      "category": "Muut",
+      "name": "Ratioparts 122-133 laakeripukki Rider 13,15,16",
+      "disc": 50,
+      "sale": 59.5,
+      "reg": 119.0,
+      "inStock": true,
+      "link": "https://www.karkkainen.com/verkkokauppa/ratioparts-122-133-laakeripukki-rider-13-15-16",
+      "img": "https://img.karkkainen.com/images/e_trim:4/c_pad%2Cf_auto%2Ch_234%2Cq_auto%2Cw_234/v1/tuotekuvat/4050444152878/ratioparts-122-133-laakeripukki.jpg",
+      "first_seen": "2026-12-08T06:24:42.257386+00:00"
+    },
+    {
       "shop": "EMC24",
       "category": "Auto & moto",
       "name": "Gates 25G4238 G-FORCE VARIAATTORINHIHNA 32x1099mm, (90-1049, 90-53006) Lynx, Yamaha",
@@ -26279,6 +25739,18 @@
       "link": "https://www.emc24.fi/tuote/rh-side-cover-wh006",
       "img": "",
       "first_seen": "2026-12-03T07:51:50.071689+00:00"
+    },
+    {
+      "shop": "Power",
+      "category": "Elektroniikka",
+      "name": "Point Soma -jalkahierontalaite",
+      "disc": 50,
+      "sale": 64.0,
+      "reg": 128.0,
+      "inStock": true,
+      "link": "https://www.power.fi/kauneus-ja-terveys/terveys-ja-hyvinvointi/hierontalaitteet/point-soma-jalkahierontalaite/p-4105106/o-1159737",
+      "img": "https://media.power-cdn.net/images/h-ff73ffb239e58a4f83e6351efaf25a7d/products/4105106/4105106_8_600x600_t_g.webp",
+      "first_seen": "2026-12-08T07:01:19.973636+00:00"
     },
     {
       "shop": "EMC24",
@@ -26783,18 +26255,6 @@
       "link": "https://outlet-pc.com/FI/products/einhell-sierra-circular-tp-cs-18-190-li-bl-brushless-18v-hoja-190-mm-embalaje-deteriorado",
       "img": "https://cdn.shopify.com/s/files/1/0680/4219/5247/files/20261021T143035951Z-383.png?v=1793219416&width=240&height=240&pad_color=ffffff",
       "first_seen": "2026-12-05T06:01:08.285759+00:00"
-    },
-    {
-      "shop": "Outlet PC",
-      "category": "Piha & puutarha",
-      "name": "Garland CHIPPER 100E-V20 Sähkökäyttöinen oksasilppuri 2500W jopa 45 mm:n oksille",
-      "disc": 50,
-      "sale": 99.0,
-      "reg": 199.0,
-      "inStock": true,
-      "link": "https://outlet-pc.com/FI/products/garland-chipper-100e-v20-biotriturador-electrico-2500w-para-ramas-de-hasta-45-mm",
-      "img": "https://cdn.shopify.com/s/files/1/0680/4219/5247/files/61R8QxrLkyL_d4f8e3da-313d-4010-91b8-1c1a57509288.jpg?v=1792178006&width=240&height=240&pad_color=ffffff",
-      "first_seen": "2026-12-06T06:01:03.295867+00:00"
     },
     {
       "shop": "Outlet PC",
