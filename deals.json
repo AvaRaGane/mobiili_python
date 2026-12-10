@@ -1,15 +1,15 @@
 {
-  "updated_at": "2026-12-10T06:01:11.171805+00:00",
+  "updated_at": "2026-12-10T16:01:11.305201+00:00",
   "counts": {
-    "Säästökuoppa": 87,
-    "EMC24": 1073,
-    "Moposport": 58,
-    "Kärkkäinen": 487,
+    "Säästökuoppa": 89,
+    "EMC24": 1074,
+    "Moposport": 59,
+    "Kärkkäinen": 427,
     "Verkkokauppa.com": 11,
     "Motonet": 9,
-    "Power": 20,
-    "Outlet PC": 645,
-    "total": 2390
+    "Power": 22,
+    "Outlet PC": 650,
+    "total": 2341
   },
   "items": [
     {
@@ -28,8 +28,8 @@
       "shop": "Outlet PC",
       "category": "Elintarvikkeet",
       "name": "PME Harry Potter 3 sokerikoristeen setti Syötävät taikasauvat kuppikakkuihin HPW611 (Vanh: 29/01/2027)",
-      "disc": 95,
-      "sale": 0.79,
+      "disc": 96,
+      "sale": 0.69,
       "reg": 15.99,
       "inStock": true,
       "link": "https://outlet-pc.com/FI/products/pme-harry-potter-set-de-3-toppers-de-azucar-varitas-para-cupcakes-hpw611-cad-29-01-2027",
@@ -975,6 +975,18 @@
     {
       "shop": "Outlet PC",
       "category": "Elintarvikkeet",
+      "name": "Bamboo Tree Riisinuudelit Hu Tieu 1 mm 400 g (Vanh: 10/03/2027)",
+      "disc": 80,
+      "sale": 0.79,
+      "reg": 3.99,
+      "inStock": true,
+      "link": "https://outlet-pc.com/FI/products/bamboo-tree-fideos-de-arroz-pho-1-mm-400-g-cad-10-03-2027",
+      "img": "https://cdn.shopify.com/s/files/1/0680/4219/5247/files/20261209T124029899Z-400.png?v=1796847534&width=240&height=240&pad_color=ffffff",
+      "first_seen": "2026-12-03T18:35:13.278332+00:00"
+    },
+    {
+      "shop": "Outlet PC",
+      "category": "Elintarvikkeet",
       "name": "Kleenex Nenäliinapakkaus 8824, 72 arkkia, 3 kerrosta, Pehmeät ja Kestävät, Hajusteeton, Valkoinen, Alkuperäinen Pakkaus Vaurioitunut",
       "disc": 80,
       "sale": 0.99,
@@ -1477,6 +1489,18 @@
       "first_seen": "2026-12-03T18:35:13.278332+00:00"
     },
     {
+      "shop": "Verkkokauppa.com",
+      "category": "Muut",
+      "name": "Insta360 X4 Air Premium Lens Guards linssisuoja",
+      "disc": 78,
+      "sale": 9.6,
+      "reg": 42.99,
+      "inStock": true,
+      "link": "https://www.verkkokauppa.com/fi/outlet/yksittaiskappaleet/1761470",
+      "img": "https://static.verkcdn.com/kuvastin/w:208/h:128/rt:fit/q:80/exar:1/sh:0.5/t:1/plain/images/8/2_1017443-423x800.jpg",
+      "first_seen": "2026-12-06T06:01:03.295867+00:00"
+    },
+    {
       "shop": "Outlet PC",
       "category": "Työkalut & rakentaminen",
       "name": "Lov'yc 019000911 Huurtumisenesto-liina silmälaseille, uudelleenkäytettävä, 1 kappale, jopa 200 käyttökertaa",
@@ -1645,6 +1669,18 @@
       "first_seen": "2026-12-03T07:51:50.071689+00:00"
     },
     {
+      "shop": "Verkkokauppa.com",
+      "category": "Muut",
+      "name": "Planet GT-802S -mediamuunnin",
+      "disc": 76,
+      "sale": 22.0,
+      "reg": 89.99,
+      "inStock": true,
+      "link": "https://www.verkkokauppa.com/fi/outlet/yksittaiskappaleet/1761452",
+      "img": "https://static.verkcdn.com/kuvastin/w:208/h:128/rt:fit/q:80/exar:1/sh:0.5/t:1/plain/images/23/2_180622-800x531.jpeg",
+      "first_seen": "2026-12-06T06:01:03.295867+00:00"
+    },
+    {
       "shop": "EMC24",
       "category": "Auto & moto",
       "name": "Harley-Davidson (Poisto) Etuhaarukan Kiinnityksen SUOJA, Dominion",
@@ -1702,18 +1738,6 @@
       "inStock": true,
       "link": "https://outlet-pc.com/FI/products/pedigree-schmackos-multi-mix-snacks-para-perros-adultos-20-unidades-144-g-cad-07-09-2027",
       "img": "https://cdn.shopify.com/s/files/1/0680/4219/5247/files/20260924T083418059Z-139.jpg?v=1792437070&width=240&height=240&pad_color=ffffff",
-      "first_seen": "2026-12-03T18:35:13.278332+00:00"
-    },
-    {
-      "shop": "Outlet PC",
-      "category": "Elintarvikkeet",
-      "name": "Bamboo Tree Riisinuudelit Hu Tieu 1 mm 400 g (Vanh: 10/03/2027)",
-      "disc": 75,
-      "sale": 0.99,
-      "reg": 3.99,
-      "inStock": true,
-      "link": "https://outlet-pc.com/FI/products/bamboo-tree-fideos-de-arroz-pho-1-mm-400-g-cad-10-03-2027",
-      "img": "https://cdn.shopify.com/s/files/1/0680/4219/5247/files/20261209T124029899Z-400.png?v=1796847534&width=240&height=240&pad_color=ffffff",
       "first_seen": "2026-12-03T18:35:13.278332+00:00"
     },
     {
@@ -1801,6 +1825,30 @@
       "first_seen": "2026-12-08T16:01:35.108751+00:00"
     },
     {
+      "shop": "Outlet PC",
+      "category": "Työkalut & rakentaminen",
+      "name": "Quilosa Professional Sintesel Synteettinen puutiiviste pyökinvärinen 125 ml (Vanh: 01/03/2027)",
+      "disc": 75,
+      "sale": 0.99,
+      "reg": 3.99,
+      "inStock": true,
+      "link": "https://outlet-pc.com/FI/products/quilosa-professional-sintesel-sellador-sintetico-para-madera-color-haya-125-ml-cad-01-03-2027",
+      "img": "https://cdn.shopify.com/s/files/1/0680/4219/5247/files/20261023T085912827Z-25.jpg?v=1792782800&width=240&height=240&pad_color=ffffff",
+      "first_seen": "2026-12-06T06:01:03.295867+00:00"
+    },
+    {
+      "shop": "Outlet PC",
+      "category": "Työkalut & rakentaminen",
+      "name": "Quilosa Professional Sintesel Puu Saumausaine sisä- ja ulkokäyttöön Väri Mänty 125 ml (Vanh: 01/03/2027)",
+      "disc": 75,
+      "sale": 0.99,
+      "reg": 3.99,
+      "inStock": true,
+      "link": "https://outlet-pc.com/FI/products/quilosa-professional-sintesel-madera-sellador-de-juntas-para-interior-y-exterior-color-pino-125-ml-cad-01-03-2027",
+      "img": "https://cdn.shopify.com/s/files/1/0680/4219/5247/files/61U6H5wquTL.jpg?v=1792783244&width=240&height=240&pad_color=ffffff",
+      "first_seen": "2026-12-08T16:01:35.108751+00:00"
+    },
+    {
       "shop": "EMC24",
       "category": "Auto & moto",
       "name": "HD Here’s some money -juhlakortti",
@@ -1811,6 +1859,18 @@
       "link": "https://www.emc24.fi/tuote/hd-heres-some-money-juhlakortti",
       "img": "https://www.emc24.fi/wp-content/uploads/2023/08/HDL-20084_main-01.default-300x300.jpg",
       "first_seen": "2026-12-03T07:51:50.071689+00:00"
+    },
+    {
+      "shop": "Outlet PC",
+      "category": "Elintarvikkeet",
+      "name": "Damira Ensimmäiset keksini Maidoton Laktoositon 8 kuukauden iästä alkaen 24 kpl (Vanh: 09/02/2027)",
+      "disc": 75,
+      "sale": 1.49,
+      "reg": 5.99,
+      "inStock": true,
+      "link": "https://outlet-pc.com/FI/products/damira-mis-primeras-galletas-sin-leche-sin-lactosa-desde-8-meses-24-unidades-cad-09-02-2027",
+      "img": "https://cdn.shopify.com/s/files/1/0680/4219/5247/files/20261008T142731562Z-654.jpg?v=1791487549&width=240&height=240&pad_color=ffffff",
+      "first_seen": "2026-12-03T18:35:13.278332+00:00"
     },
     {
       "shop": "Outlet PC",
@@ -1929,7 +1989,7 @@
       "reg": 19.9,
       "inStock": true,
       "link": "https://www.power.fi/koti-ja-piha/valaistus/lamput/kulz-kle27a1400f-e27-12w-1400lm-led-lamppu/p-1887550",
-      "img": "https://media.power-cdn.net/images/h-cadd3f2b269f26b7361cc07ad714b5a0/products/1887550/1887550_2_300x300_w_g.webp",
+      "img": "https://media.power-cdn.net/images/h-cadd3f2b269f26b7361cc07ad714b5a0/products/1887550/1887550_2_600x600_w_g.webp",
       "first_seen": "2026-12-08T07:01:19.973636+00:00"
     },
     {
@@ -2245,6 +2305,18 @@
       "first_seen": "2026-12-08T16:01:35.108751+00:00"
     },
     {
+      "shop": "Verkkokauppa.com",
+      "category": "Muut",
+      "name": "Wilfa CM11 Daily varakannu ja kansi",
+      "disc": 74,
+      "sale": 7.7,
+      "reg": 29.9,
+      "inStock": true,
+      "link": "https://www.verkkokauppa.com/fi/outlet/yksittaiskappaleet/1761926",
+      "img": "https://static.verkcdn.com/kuvastin/w:208/h:128/rt:fit/q:80/exar:1/sh:0.5/t:1/plain/images/51/2_1012598-1125x1125.jpg",
+      "first_seen": "2026-12-09T06:01:11.907915+00:00"
+    },
+    {
       "shop": "EMC24",
       "category": "Auto & moto",
       "name": "509 Kingpin varalinssit",
@@ -2471,30 +2543,6 @@
       "link": "https://outlet-pc.com/FI/products/conjunto-de-4-patas-para-muebles-regulables-de-metal-redondas",
       "img": "https://cdn.shopify.com/s/files/1/0680/4219/5247/files/61FPK3NUQFL.jpg?v=1793824269&width=240&height=240&pad_color=ffffff",
       "first_seen": "2026-12-09T06:01:11.907915+00:00"
-    },
-    {
-      "shop": "Verkkokauppa.com",
-      "category": "Elektroniikka",
-      "name": "TP-LINK MC210CS mediamuunnin",
-      "disc": 72,
-      "sale": 9.6,
-      "reg": 33.99,
-      "inStock": true,
-      "link": "https://www.verkkokauppa.com/fi/outlet/yksittaiskappaleet/1757282",
-      "img": "https://static.verkcdn.com/kuvastin/w:208/h:128/rt:fit/q:80/exar:1/sh:0.5/t:1/plain/images/15/2_289271-527x423.jpeg",
-      "first_seen": "2026-12-03T07:51:50.071689+00:00"
-    },
-    {
-      "shop": "Verkkokauppa.com",
-      "category": "Muut",
-      "name": "Insta360 X4 Air Premium Lens Guards linssisuoja",
-      "disc": 72,
-      "sale": 12.0,
-      "reg": 42.99,
-      "inStock": true,
-      "link": "https://www.verkkokauppa.com/fi/outlet/yksittaiskappaleet/1761470",
-      "img": "https://static.verkcdn.com/kuvastin/w:208/h:128/rt:fit/q:80/exar:1/sh:0.5/t:1/plain/images/8/2_1017443-423x800.jpg",
-      "first_seen": "2026-12-06T06:01:03.295867+00:00"
     },
     {
       "shop": "Outlet PC",
@@ -2749,30 +2797,6 @@
       "first_seen": "2026-12-09T16:01:08.073985+00:00"
     },
     {
-      "shop": "Outlet PC",
-      "category": "Työkalut & rakentaminen",
-      "name": "Quilosa Professional Sintesel Synteettinen puutiiviste pyökinvärinen 125 ml (Vanh: 01/03/2027)",
-      "disc": 70,
-      "sale": 1.2,
-      "reg": 3.99,
-      "inStock": true,
-      "link": "https://outlet-pc.com/FI/products/quilosa-professional-sintesel-sellador-sintetico-para-madera-color-haya-125-ml-cad-01-03-2027",
-      "img": "https://cdn.shopify.com/s/files/1/0680/4219/5247/files/20261023T085912827Z-25.jpg?v=1792782800&width=240&height=240&pad_color=ffffff",
-      "first_seen": "2026-12-06T06:01:03.295867+00:00"
-    },
-    {
-      "shop": "Outlet PC",
-      "category": "Työkalut & rakentaminen",
-      "name": "Quilosa Professional Sintesel Puu Saumausaine sisä- ja ulkokäyttöön Väri Mänty 125 ml (Vanh: 01/03/2027)",
-      "disc": 70,
-      "sale": 1.2,
-      "reg": 3.99,
-      "inStock": true,
-      "link": "https://outlet-pc.com/FI/products/quilosa-professional-sintesel-madera-sellador-de-juntas-para-interior-y-exterior-color-pino-125-ml-cad-01-03-2027",
-      "img": "https://cdn.shopify.com/s/files/1/0680/4219/5247/files/61U6H5wquTL.jpg?v=1792783244&width=240&height=240&pad_color=ffffff",
-      "first_seen": "2026-12-08T16:01:35.108751+00:00"
-    },
-    {
       "shop": "Kärkkäinen",
       "category": "Lelut & pelit",
       "name": "Pokemon kuulakärkikynä muotoilulla topperilla",
@@ -2798,6 +2822,18 @@
     },
     {
       "shop": "Outlet PC",
+      "category": "Elintarvikkeet",
+      "name": "Tabasco punainen kastike mieto maku pullo 256 ml (Vanh: 13/02/2027)",
+      "disc": 70,
+      "sale": 1.49,
+      "reg": 5.0,
+      "inStock": true,
+      "link": "https://outlet-pc.com/FI/products/salsa-tabasco-roja-sabor-suave-botella-256-ml-cad-13-02-2027",
+      "img": "https://cdn.shopify.com/s/files/1/0680/4219/5247/files/51UICbZyyfL_7474538a-b1f9-4f55-b44e-fbb93bf518f7.jpg?v=1785957355&width=240&height=240&pad_color=ffffff",
+      "first_seen": "2026-12-03T18:35:13.278332+00:00"
+    },
+    {
+      "shop": "Outlet PC",
       "category": "Lelut & pelit",
       "name": "NAYECO Mini TPR -lelu palloilla ja renkailla 15,3 cm koirille",
       "disc": 70,
@@ -2819,6 +2855,18 @@
       "link": "https://www.karkkainen.com/verkkokauppa/elmex-expert-precision-interdental-medium-hammasharja",
       "img": "https://img.karkkainen.com/images/e_trim:4/c_pad%2Cf_auto%2Ch_234%2Cq_auto%2Cw_234/v1/tuotekuvat/8718951666962/elmex-expert-precision-interde-med-harja.jpg",
       "first_seen": "2026-12-09T06:01:11.907915+00:00"
+    },
+    {
+      "shop": "Outlet PC",
+      "category": "Työkalut & rakentaminen",
+      "name": "Quilosa Professional Perfect Finish Saniteetti neutraali silikoni 280 ml Beige (Vanh: 31/01/2027)",
+      "disc": 70,
+      "sale": 1.79,
+      "reg": 5.99,
+      "inStock": true,
+      "link": "https://outlet-pc.com/FI/products/quilosa-professional-perfect-finish-silicona-neutra-sanitaria-280-ml-beige-cad-31-01-2027",
+      "img": "https://cdn.shopify.com/s/files/1/0680/4219/5247/files/20261023T085637525Z-598_36407491-eabf-44bc-b782-81eed64154fc.jpg?v=1793046963&width=240&height=240&pad_color=ffffff",
+      "first_seen": "2026-12-06T06:01:03.295867+00:00"
     },
     {
       "shop": "Kärkkäinen",
@@ -2858,18 +2906,6 @@
     },
     {
       "shop": "Kärkkäinen",
-      "category": "Muut",
-      "name": "Harry Potter matka värityssetti",
-      "disc": 70,
-      "sale": 2.4,
-      "reg": 7.99,
-      "inStock": true,
-      "link": "https://www.karkkainen.com/verkkokauppa/harry-potter-matka-varityssetti",
-      "img": "https://img.karkkainen.com/images/e_trim:4/c_pad%2Cf_auto%2Ch_234%2Cq_auto%2Cw_234/v1/tuotekuvat/5056563713517/harry-potter-matka-varityssetti.jpg",
-      "first_seen": "2026-12-09T06:01:11.907915+00:00"
-    },
-    {
-      "shop": "Kärkkäinen",
       "category": "Koti & sisustus",
       "name": "Peli muki 50 cl sininen",
       "disc": 70,
@@ -2878,18 +2914,6 @@
       "inStock": true,
       "link": "https://www.karkkainen.com/verkkokauppa/peli-muki-50-cl-sininen-pillimuki",
       "img": "https://img.karkkainen.com/images/e_trim:4/c_pad%2Cf_auto%2Ch_234%2Cq_auto%2Cw_234/v1/tuotekuvat/6410416313672/tt-peli-50-cl-sininen-muki.jpg",
-      "first_seen": "2026-12-09T06:01:11.907915+00:00"
-    },
-    {
-      "shop": "Kärkkäinen",
-      "category": "Koti & sisustus",
-      "name": "Peli muki 50 cl musta",
-      "disc": 70,
-      "sale": 2.55,
-      "reg": 8.5,
-      "inStock": true,
-      "link": "https://www.karkkainen.com/verkkokauppa/peli-muki-50-cl-musta-pillimuki",
-      "img": "https://img.karkkainen.com/images/e_trim:4/c_pad%2Cf_auto%2Ch_234%2Cq_auto%2Cw_234/v1/tuotekuvat/6410416359144/tt-peli-50-cl-musta-muki.jpg",
       "first_seen": "2026-12-09T06:01:11.907915+00:00"
     },
     {
@@ -2907,18 +2931,6 @@
     {
       "shop": "Kärkkäinen",
       "category": "Muut",
-      "name": "Gabby's Dollhouse leimasinsetti boksissa",
-      "disc": 70,
-      "sale": 2.97,
-      "reg": 9.9,
-      "inStock": true,
-      "link": "https://www.karkkainen.com/verkkokauppa/gabby-s-dollhouse-leimasinsetti-boksissa",
-      "img": "https://img.karkkainen.com/images/e_trim:4/c_pad%2Cf_auto%2Ch_234%2Cq_auto%2Cw_234/v1/tuotekuvat/5949043792617/gabby-s-dollhouse-leimasinsetti-boksissa.jpg",
-      "first_seen": "2026-12-08T06:01:12.593367+00:00"
-    },
-    {
-      "shop": "Kärkkäinen",
-      "category": "Muut",
       "name": "Ryhmä Hau leimasinsetti boksissa",
       "disc": 70,
       "sale": 2.97,
@@ -2927,6 +2939,18 @@
       "link": "https://www.karkkainen.com/verkkokauppa/ryhma-hau-leimasinsetti-boksissa",
       "img": "https://img.karkkainen.com/images/e_trim:4/c_pad%2Cf_auto%2Ch_234%2Cq_auto%2Cw_234/v1/tuotekuvat/3801030140011/ryhma-hau-leimasinssetti-boksissa.jpg",
       "first_seen": "2026-12-09T06:01:11.907915+00:00"
+    },
+    {
+      "shop": "Kärkkäinen",
+      "category": "Muut",
+      "name": "Gabby's Dollhouse leimasinsetti boksissa",
+      "disc": 70,
+      "sale": 2.97,
+      "reg": 9.9,
+      "inStock": true,
+      "link": "https://www.karkkainen.com/verkkokauppa/gabby-s-dollhouse-leimasinsetti-boksissa",
+      "img": "https://img.karkkainen.com/images/e_trim:4/c_pad%2Cf_auto%2Ch_234%2Cq_auto%2Cw_234/v1/tuotekuvat/5949043792617/gabby-s-dollhouse-leimasinsetti-boksissa.jpg",
+      "first_seen": "2026-12-08T06:01:12.593367+00:00"
     },
     {
       "shop": "Kärkkäinen",
@@ -2951,6 +2975,18 @@
       "link": "https://www.karkkainen.com/verkkokauppa/irwin-turbomax-metalliporantera",
       "img": "https://img.karkkainen.com/images/e_trim:4/c_pad%2Cf_auto%2Ch_234%2Cq_auto%2Cw_234/v1/tuotekuvat/5709131232940/irwin-11mm-turbomax-metalliporantera.jpg",
       "first_seen": "2026-12-09T16:01:08.073985+00:00"
+    },
+    {
+      "shop": "Säästökuoppa",
+      "category": "Kauneus & terveys",
+      "name": "Biozell Prof Men Muotoilutahna 100ml",
+      "disc": 70,
+      "sale": 2.99,
+      "reg": 9.95,
+      "inStock": true,
+      "link": "https://www.saastokuoppa.fi/kauneus-ja-terveys/biozell-prof-men-muotoilutahna-100ml/p/6414400081653/",
+      "img": "https://www.saastokuoppa.fi/storage/product_images/3/listaus_biozellprofmenmuotoilutahna100ml_6414400081653_f401531122f3_1.webp",
+      "first_seen": "2026-12-03T07:51:50.071689+00:00"
     },
     {
       "shop": "Outlet PC",
@@ -3350,18 +3386,6 @@
     },
     {
       "shop": "Kärkkäinen",
-      "category": "Muut",
-      "name": "Pro Forest 3/8(1.3mm)-12\" terälaippa",
-      "disc": 70,
-      "sale": 5.37,
-      "reg": 17.9,
-      "inStock": true,
-      "link": "https://www.karkkainen.com/verkkokauppa/pro-forest-3-8-1-3mm--12-teralaippa",
-      "img": "https://img.karkkainen.com/images/e_trim:4/c_pad%2Cf_auto%2Ch_234%2Cq_auto%2Cw_234/v1/tuotekuvat/6405337059556/pro-forest-3-8-1-3mm--12-teralaippa.jpg",
-      "first_seen": "2026-12-09T16:01:08.073985+00:00"
-    },
-    {
-      "shop": "Kärkkäinen",
       "category": "Vaatteet & kengät",
       "name": "Under Armour Breathe Balance naisten sukat",
       "disc": 70,
@@ -3446,18 +3470,6 @@
     },
     {
       "shop": "Kärkkäinen",
-      "category": "Muut",
-      "name": "Pro Forest .325-13\" (1.5mm) terälaippa",
-      "disc": 70,
-      "sale": 7.47,
-      "reg": 24.9,
-      "inStock": true,
-      "link": "https://www.karkkainen.com/verkkokauppa/pro-forest-325-13-1-5mm-teralaippa",
-      "img": "https://img.karkkainen.com/images/e_trim:4/c_pad%2Cf_auto%2Ch_234%2Cq_auto%2Cw_234/v1/tuotekuvat/6405337059518/pro-forest-325-13-1-5mm-teralaippa.jpg",
-      "first_seen": "2026-12-09T16:01:08.073985+00:00"
-    },
-    {
-      "shop": "Kärkkäinen",
       "category": "Vaatteet & kengät",
       "name": "Anar Manna musta lasten merinovilla t-paita",
       "disc": 70,
@@ -3471,14 +3483,14 @@
     {
       "shop": "Kärkkäinen",
       "category": "Muut",
-      "name": "Lasten ninjarooliasu",
+      "name": "Naisten kultainen jumalatar rooliasu",
       "disc": 70,
       "sale": 7.47,
       "reg": 24.9,
       "inStock": true,
-      "link": "https://www.karkkainen.com/verkkokauppa/lasten-ninjarooliasu",
-      "img": "https://img.karkkainen.com/images/e_trim:4/c_pad%2Cf_auto%2Ch_234%2Cq_auto%2Cw_234/v1/tuotekuvat/192937075890/lasten-ninja-8-10-v-rooliasu.jpg",
-      "first_seen": "2026-12-10T06:01:11.171805+00:00"
+      "link": "https://www.karkkainen.com/verkkokauppa/naisten-kultainen-jumalatar-rooliasu",
+      "img": "https://img.karkkainen.com/images/e_trim:4/c_pad%2Cf_auto%2Ch_234%2Cq_auto%2Cw_234/v1/tuotekuvat/194099046480/naisten-kultainen-jumalatar-l-rooliasu.jpg",
+      "first_seen": "2026-12-09T06:01:11.907915+00:00"
     },
     {
       "shop": "Kärkkäinen",
@@ -3490,18 +3502,6 @@
       "inStock": true,
       "link": "https://www.karkkainen.com/verkkokauppa/terranova-microbiome-travel-50-kaps-ravintolisa",
       "img": "https://img.karkkainen.com/images/e_trim:4/c_pad%2Cf_auto%2Ch_234%2Cq_auto%2Cw_234/v1/tuotekuvat/5060203790875/terranova-microbiome-travel-50kaps.jpg",
-      "first_seen": "2026-12-09T06:01:11.907915+00:00"
-    },
-    {
-      "shop": "Kärkkäinen",
-      "category": "Muut",
-      "name": "Naisten kultainen jumalatar rooliasu",
-      "disc": 70,
-      "sale": 7.47,
-      "reg": 24.9,
-      "inStock": true,
-      "link": "https://www.karkkainen.com/verkkokauppa/naisten-kultainen-jumalatar-rooliasu",
-      "img": "https://img.karkkainen.com/images/e_trim:4/c_pad%2Cf_auto%2Ch_234%2Cq_auto%2Cw_234/v1/tuotekuvat/194099046480/naisten-kultainen-jumalatar-l-rooliasu.jpg",
       "first_seen": "2026-12-09T06:01:11.907915+00:00"
     },
     {
@@ -3591,13 +3591,25 @@
     {
       "shop": "Kärkkäinen",
       "category": "Muut",
+      "name": "Pro Forest 1/4\" 12\" 1,1mm \"Micro\" terälaippa",
+      "disc": 70,
+      "sale": 10.77,
+      "reg": 35.9,
+      "inStock": true,
+      "link": "https://www.karkkainen.com/verkkokauppa/pro-forest-1-4-12-1-1mm-micro-teralaippa",
+      "img": "https://img.karkkainen.com/images/e_trim:4/c_pad%2Cf_auto%2Ch_234%2Cq_auto%2Cw_234/v1/tuotekuvat/6405337059457_1/pro-forest-1-4-12-1-1mm-teralaippa.jpg",
+      "first_seen": "2026-12-10T16:01:11.305201+00:00"
+    },
+    {
+      "shop": "Kärkkäinen",
+      "category": "Muut",
       "name": "Anar Gahta miesten shortsit",
       "disc": 70,
       "sale": 11.7,
       "reg": 39.0,
       "inStock": true,
       "link": "https://www.karkkainen.com/verkkokauppa/anar-gahta-miesten-shortsit",
-      "img": "https://img.karkkainen.com/images/e_trim:4/c_pad%2Cf_auto%2Ch_234%2Cq_auto%2Cw_234/v1/tuotekuvat/6438014285313/anar-gahta-blkm-l-shortsit.jpg",
+      "img": "https://img.karkkainen.com/images/e_trim:4/c_pad%2Cf_auto%2Ch_234%2Cq_auto%2Cw_234/v1/tuotekuvat/6438014285313/anar-gahta-blkm-xs-shortsit.jpg",
       "first_seen": "2026-12-09T06:01:11.907915+00:00"
     },
     {
@@ -3659,30 +3671,6 @@
       "link": "https://outlet-pc.com/FI/products/pack-givers-puppy-perro-pavo-y-pollo-24-x-150-g-total-3-60-kg-cad-12-04-2027",
       "img": "https://cdn.shopify.com/s/files/1/0680/4219/5247/files/20260923T134225079Z-916.png?v=1790191784&width=240&height=240&pad_color=ffffff",
       "first_seen": "2026-12-03T18:35:13.278332+00:00"
-    },
-    {
-      "shop": "Kärkkäinen",
-      "category": "Muut",
-      "name": "STIHL iMOW 5/6/7 18 kpl vaihtoterät",
-      "disc": 70,
-      "sale": 19.77,
-      "reg": 65.9,
-      "inStock": true,
-      "link": "https://www.karkkainen.com/verkkokauppa/stihl-imow-5-6-7-18-kpl-vaihtoterat",
-      "img": "https://img.karkkainen.com/images/e_trim:4/c_pad%2Cf_auto%2Ch_234%2Cq_auto%2Cw_234/v1/tuotekuvat/886661793624_1/stihl-imow-5-6-7-terat-18-kpl.jpg",
-      "first_seen": "2026-12-10T06:01:11.171805+00:00"
-    },
-    {
-      "shop": "Kärkkäinen",
-      "category": "Muut",
-      "name": "Scott Primal Snow Cross royal blue/orange blue ajolasit",
-      "disc": 70,
-      "sale": 20.97,
-      "reg": 69.9,
-      "inStock": true,
-      "link": "https://www.karkkainen.com/verkkokauppa/scott-primal-snow-cross-royal-blue-orange-blue-ajolasit",
-      "img": "https://img.karkkainen.com/images/e_trim:4/c_pad%2Cf_auto%2Ch_234%2Cq_auto%2Cw_234/v1/tuotekuvat/7615523637669_1/scott-primal-snow-cross-rblue-orange.jpg",
-      "first_seen": "2026-12-03T08:10:34.655133+00:00"
     },
     {
       "shop": "Kärkkäinen",
@@ -3769,6 +3757,18 @@
       "first_seen": "2026-12-06T06:01:03.295867+00:00"
     },
     {
+      "shop": "Verkkokauppa.com",
+      "category": "Elektroniikka",
+      "name": "Targus SafePort Rugged Max -suojakotelo iPad Air 11\", iPad Air 10.9\" ja iPad Pro 11\", läpinäkyvä",
+      "disc": 70,
+      "sale": 24.0,
+      "reg": 79.99,
+      "inStock": true,
+      "link": "https://www.verkkokauppa.com/fi/outlet/yksittaiskappaleet/1761581",
+      "img": "https://static.verkcdn.com/kuvastin/w:208/h:128/rt:fit/q:80/exar:1/sh:0.5/t:1/plain/images/5/2_1028159-720x933.jpg",
+      "first_seen": "2026-12-08T06:01:12.593367+00:00"
+    },
+    {
       "shop": "Kärkkäinen",
       "category": "Muut",
       "name": "Scott Fury Snow Cross black clear ajolasit",
@@ -3791,18 +3791,6 @@
       "link": "https://outlet-pc.com/FI/products/fischer-broca-metal-hss-g-din340-7-5x102-156-10unidadess-embalaje-deteriorado",
       "img": "https://cdn.shopify.com/s/files/1/0680/4219/5247/files/x10_fe613f48-8d8e-4d4f-b333-2f8ebb917cb9.jpg?v=1793910704&width=240&height=240&pad_color=ffffff",
       "first_seen": "2026-12-10T06:01:11.171805+00:00"
-    },
-    {
-      "shop": "Verkkokauppa.com",
-      "category": "Muut",
-      "name": "Planet GT-802S -mediamuunnin",
-      "disc": 70,
-      "sale": 27.0,
-      "reg": 89.99,
-      "inStock": true,
-      "link": "https://www.verkkokauppa.com/fi/outlet/yksittaiskappaleet/1761452",
-      "img": "https://static.verkcdn.com/kuvastin/w:208/h:128/rt:fit/q:80/exar:1/sh:0.5/t:1/plain/images/23/2_180622-800x531.jpeg",
-      "first_seen": "2026-12-06T06:01:03.295867+00:00"
     },
     {
       "shop": "Outlet PC",
@@ -4045,6 +4033,18 @@
       "first_seen": "2026-12-03T07:51:50.071689+00:00"
     },
     {
+      "shop": "Verkkokauppa.com",
+      "category": "Elektroniikka",
+      "name": "Marmitek Connect HA13 HDMI > SCART-muunnin",
+      "disc": 69,
+      "sale": 15.0,
+      "reg": 47.99,
+      "inStock": true,
+      "link": "https://www.verkkokauppa.com/fi/outlet/yksittaiskappaleet/1762289",
+      "img": "https://static.verkcdn.com/kuvastin/w:208/h:128/rt:fit/q:80/exar:1/sh:0.5/t:1/plain/images/63/2_1028126-1600x1600.jpg",
+      "first_seen": "2026-12-06T16:01:09.182916+00:00"
+    },
+    {
       "shop": "EMC24",
       "category": "Työkalut & rakentaminen",
       "name": "EPI ULOSVETÄJÄ Polaris 550 Fuji motors with CV Tech PB-50 clutches 2014-22",
@@ -4103,18 +4103,6 @@
       "link": "https://www.emc24.fi/tuote/tuulilasin-o-rengas-nelioprofiili-arctic-cat-malli",
       "img": "https://www.emc24.fi/wp-content/uploads/2026/11/6c005c8b8c861e8f77f63853daaf3b17b3aa5b64_86_186.jpg",
       "first_seen": "2026-12-03T07:51:50.071689+00:00"
-    },
-    {
-      "shop": "Kärkkäinen",
-      "category": "Muut",
-      "name": "Fun Stickers Zoo Buddies tarrat",
-      "disc": 68,
-      "sale": 0.51,
-      "reg": 1.6,
-      "inStock": true,
-      "link": "https://www.karkkainen.com/verkkokauppa/fun-stickers-zoo-buddies-tarrat",
-      "img": "https://img.karkkainen.com/images/e_trim:4/c_pad%2Cf_auto%2Ch_234%2Cq_auto%2Cw_234/v1/tuotekuvat/5060683270836/fun-stickers-zoo-buddies-tarrat.jpg",
-      "first_seen": "2026-12-09T06:01:11.907915+00:00"
     },
     {
       "shop": "EMC24",
@@ -4247,18 +4235,6 @@
       "link": "https://www.emc24.fi/tuote/bronco-pyoranlaakerisarjaetutaka-kymco-uvx500-vm-00-suzuki-lt450-750-05-14",
       "img": "https://www.emc24.fi/wp-content/uploads/2026/11/33666bd7f24e41f6b081071e4e08c1cc516558fe_79_06666-300x300.jpg",
       "first_seen": "2026-12-03T07:51:50.071689+00:00"
-    },
-    {
-      "shop": "Verkkokauppa.com",
-      "category": "Muut",
-      "name": "Wilfa CM11 Daily varakannu ja kansi",
-      "disc": 68,
-      "sale": 9.6,
-      "reg": 29.9,
-      "inStock": true,
-      "link": "https://www.verkkokauppa.com/fi/outlet/yksittaiskappaleet/1761926",
-      "img": "https://static.verkcdn.com/kuvastin/w:136/h:84/rt:fit/q:80/exar:1/sh:0.5/t:1/plain/images/51/2_1012598-1125x1125.jpg",
-      "first_seen": "2026-12-09T06:01:11.907915+00:00"
     },
     {
       "shop": "EMC24",
@@ -4610,6 +4586,18 @@
     },
     {
       "shop": "Outlet PC",
+      "category": "Piha & puutarha",
+      "name": "Grefusa El Piponazo Gourmet Aguasal Auringonkukansiemenet 105g (Vanh: 24/01/2027)",
+      "disc": 67,
+      "sale": 0.99,
+      "reg": 2.99,
+      "inStock": true,
+      "link": "https://outlet-pc.com/FI/products/grefusa-el-piponazo-gourmet-aguasal-pipas-de-girasol-105g-cad-24-01-2027",
+      "img": "https://cdn.shopify.com/s/files/1/0680/4219/5247/files/71haRTh-i8L_e8f5888c-270a-47a1-a48c-09fb4f77331c.jpg?v=1794342218&width=240&height=240&pad_color=ffffff",
+      "first_seen": "2026-12-03T18:35:13.278332+00:00"
+    },
+    {
+      "shop": "Outlet PC",
       "category": "Elintarvikkeet",
       "name": "MORE Nutrition Zerup Juomatiiviste sitruunan ja limetin makuinen 65 ml sokeriton (Vanh: 03/12/2027)",
       "disc": 67,
@@ -4827,6 +4815,18 @@
     {
       "shop": "Outlet PC",
       "category": "Elintarvikkeet",
+      "name": "Grefusa MisterCorn Cocktail Mix 5 pähkinää BBQ-maulla 160 g (Vanh: 21/02/2027)",
+      "disc": 67,
+      "sale": 0.99,
+      "reg": 2.99,
+      "inStock": true,
+      "link": "https://outlet-pc.com/FI/products/grefusa-mistercorn-coctel-mix-5-frutos-secos-con-sabor-barbacoa-160-g-cad-21-02-2027",
+      "img": "https://cdn.shopify.com/s/files/1/0680/4219/5247/files/71agLtdnSSL_57d7e3bc-8276-4424-beb9-2489ad1f4947.jpg?v=1794342083&width=240&height=240&pad_color=ffffff",
+      "first_seen": "2026-12-03T18:35:13.278332+00:00"
+    },
+    {
+      "shop": "Outlet PC",
+      "category": "Elintarvikkeet",
       "name": "Perugina Nero Tumma Suklaa Extra 95% Kaakao Levy 85g Gluteeniton (Vanh: 30/09/2027)",
       "disc": 67,
       "sale": 0.99,
@@ -5030,18 +5030,6 @@
     },
     {
       "shop": "Outlet PC",
-      "category": "Elintarvikkeet",
-      "name": "Damira Ensimmäiset keksini Maidoton Laktoositon 8 kuukauden iästä alkaen 24 kpl (Vanh: 09/02/2027)",
-      "disc": 67,
-      "sale": 1.99,
-      "reg": 5.99,
-      "inStock": true,
-      "link": "https://outlet-pc.com/FI/products/damira-mis-primeras-galletas-sin-leche-sin-lactosa-desde-8-meses-24-unidades-cad-09-02-2027",
-      "img": "https://cdn.shopify.com/s/files/1/0680/4219/5247/files/20261008T142731562Z-654.jpg?v=1791487549&width=240&height=240&pad_color=ffffff",
-      "first_seen": "2026-12-03T18:35:13.278332+00:00"
-    },
-    {
-      "shop": "Outlet PC",
       "category": "Piha & puutarha",
       "name": "Pakkaus 2 kumikinnasta NAYECO karvanpoistoon ja hierontaan lemmikeille 13 cm, Pistaasinvihreä ja oranssi",
       "disc": 67,
@@ -5062,18 +5050,6 @@
       "inStock": true,
       "link": "https://outlet-pc.com/FI/products/magmont-ciano-viscosidad-media-20gr",
       "img": "https://cdn.shopify.com/s/files/1/0680/4219/5247/files/image_fcda4f89-0ca6-45cf-aa54-62314bdc8b47.png?v=1794601139&width=240&height=240&pad_color=ffffff",
-      "first_seen": "2026-12-06T06:01:03.295867+00:00"
-    },
-    {
-      "shop": "Outlet PC",
-      "category": "Työkalut & rakentaminen",
-      "name": "Quilosa Professional Perfect Finish Saniteetti neutraali silikoni 280 ml Beige (Vanh: 31/01/2027)",
-      "disc": 67,
-      "sale": 1.99,
-      "reg": 5.99,
-      "inStock": true,
-      "link": "https://outlet-pc.com/FI/products/quilosa-professional-perfect-finish-silicona-neutra-sanitaria-280-ml-beige-cad-31-01-2027",
-      "img": "https://cdn.shopify.com/s/files/1/0680/4219/5247/files/20261023T085637525Z-598_36407491-eabf-44bc-b782-81eed64154fc.jpg?v=1793046963&width=240&height=240&pad_color=ffffff",
       "first_seen": "2026-12-06T06:01:03.295867+00:00"
     },
     {
@@ -5533,6 +5509,18 @@
       "first_seen": "2026-12-09T16:01:08.073985+00:00"
     },
     {
+      "shop": "Power",
+      "category": "Lelut & pelit",
+      "name": "Deathloop (PS5)",
+      "disc": 67,
+      "sale": 19.0,
+      "reg": 59.9,
+      "inStock": true,
+      "link": "https://www.power.fi/pelaaminen/playstation/playstation-pelit/deathloop-ps5/p-1186114",
+      "img": "https://media.power-cdn.net/images/h-fe830c9edfd570a30350048abb29f613/products/1186114/1186114_2_300x300_t_g.webp",
+      "first_seen": "2026-12-10T16:01:11.305201+00:00"
+    },
+    {
       "shop": "Outlet PC",
       "category": "Elintarvikkeet",
       "name": "Pakkaus: Perfect Fit Adult 1+ Steriloidut kissat Runsaasti kanaa 5 x 1,4 kg (Yhteensä 7 kg) (Vanh: 16/12/2027)",
@@ -5543,6 +5531,18 @@
       "link": "https://outlet-pc.com/FI/products/pack-perfect-fit-adult-1-gatos-esterilizados-rico-en-pollo-5-x-1-4-kg-total-7-kg-cad-16-12-2027",
       "img": "https://cdn.shopify.com/s/files/1/0680/4219/5247/files/20261120T105754117Z-821.jpg?v=1795465248&width=240&height=240&pad_color=ffffff",
       "first_seen": "2026-12-03T18:35:13.278332+00:00"
+    },
+    {
+      "shop": "Outlet PC",
+      "category": "Työkalut & rakentaminen",
+      "name": "GEB Gebajoint Tiivistysmassa 500g Ammattimainen Liima Saumoihin ja Korjauksiin Vaurioitunut Pakkaus (Vanh: 07/01/2027)",
+      "disc": 66,
+      "sale": 3.79,
+      "reg": 11.0,
+      "inStock": true,
+      "link": "https://outlet-pc.com/FI/products/geb-gebajoint-masilla-selladora-500g-adhesivo-profesional-para-juntas-y-reparaciones-embalaje-deteriorado-cad-07-01-2027",
+      "img": "https://cdn.shopify.com/s/files/1/0680/4219/5247/files/61-zc8juuJL.jpg?v=1770149602&width=240&height=240&pad_color=ffffff",
+      "first_seen": "2026-12-06T06:01:03.295867+00:00"
     },
     {
       "shop": "Outlet PC",
@@ -5738,6 +5738,18 @@
     },
     {
       "shop": "Outlet PC",
+      "category": "Elintarvikkeet",
+      "name": "Pack: Powergym Isotonic Jauhevalmiste isotonista appelsiininmakuista juomaa varten 12 x 20 g (Yhteensä 240 g) (Vanh: 28/02/2027)",
+      "disc": 64,
+      "sale": 1.79,
+      "reg": 4.99,
+      "inStock": true,
+      "link": "https://outlet-pc.com/FI/products/pack-powergym-isotonic-preparado-en-polvo-para-bebida-isotonica-sabor-naranja-12-x-20-g-total-240-g-cad-28-02-2027",
+      "img": "https://cdn.shopify.com/s/files/1/0680/4219/5247/files/20261124T123629187Z-3.png?v=1795551258&width=240&height=240&pad_color=ffffff",
+      "first_seen": "2026-12-03T18:35:13.278332+00:00"
+    },
+    {
+      "shop": "Outlet PC",
       "category": "Vaatteet & kengät",
       "name": "Gold Kili Tontin Oolong-tee 100 pussia 200g (Vanh: 01/07/2027)",
       "disc": 64,
@@ -5759,18 +5771,6 @@
       "link": "https://www.emc24.fi/tuote/oxford-cotton-kyparahuppu",
       "img": "https://www.emc24.fi/wp-content/uploads/2024/05/1402068-ca001_1-2-3-1000-300x300.jpg",
       "first_seen": "2026-12-03T07:51:50.071689+00:00"
-    },
-    {
-      "shop": "Outlet PC",
-      "category": "Työkalut & rakentaminen",
-      "name": "GEB Gebajoint Tiivistysmassa 500g Ammattimainen Liima Saumoihin ja Korjauksiin Vaurioitunut Pakkaus (Vanh: 07/01/2027)",
-      "disc": 64,
-      "sale": 3.99,
-      "reg": 11.0,
-      "inStock": true,
-      "link": "https://outlet-pc.com/FI/products/geb-gebajoint-masilla-selladora-500g-adhesivo-profesional-para-juntas-y-reparaciones-embalaje-deteriorado-cad-07-01-2027",
-      "img": "https://cdn.shopify.com/s/files/1/0680/4219/5247/files/61-zc8juuJL.jpg?v=1770149602&width=240&height=240&pad_color=ffffff",
-      "first_seen": "2026-12-06T06:01:03.295867+00:00"
     },
     {
       "shop": "Outlet PC",
@@ -5857,18 +5857,6 @@
       "first_seen": "2026-12-03T18:35:13.278332+00:00"
     },
     {
-      "shop": "Verkkokauppa.com",
-      "category": "Elektroniikka",
-      "name": "Marmitek Connect AE14 ARC HDMI > HDMI + Optinen Audio -erotin",
-      "disc": 64,
-      "sale": 29.0,
-      "reg": 79.99,
-      "inStock": true,
-      "link": "https://www.verkkokauppa.com/fi/outlet/yksittaiskappaleet/1761455",
-      "img": "https://static.verkcdn.com/kuvastin/w:208/h:128/rt:fit/q:80/exar:1/sh:0.5/t:1/plain/images/51/2_848647-1083x828.jpeg",
-      "first_seen": "2026-12-09T16:01:08.073985+00:00"
-    },
-    {
       "shop": "EMC24",
       "category": "Auto & moto",
       "name": "SYM STEERING HANDLE COMP, JET4 R 50 NAKED 53100-XDE-000",
@@ -5951,6 +5939,18 @@
       "link": "https://outlet-pc.com/FI/products/sanex-desodorante-corporal-completo-crema-sensible-75-ml-proteccion-72h-sin-sales-de-aluminio",
       "img": "https://cdn.shopify.com/s/files/1/0680/4219/5247/files/6127MP4a7UL.jpg?v=1795119100&width=240&height=240&pad_color=ffffff",
       "first_seen": "2026-12-08T16:01:35.108751+00:00"
+    },
+    {
+      "shop": "EMC24",
+      "category": "Auto & moto",
+      "name": "JARRUPALASARJA (05-15235, 85-150), BRP – Lynx/Ski-Doo",
+      "disc": 63,
+      "sale": 9.9,
+      "reg": 27.0,
+      "inStock": true,
+      "link": "https://www.emc24.fi/tuote/jarrupalasarja-05-15235-85-150-brp-lynx-ski-doo",
+      "img": "https://www.emc24.fi/wp-content/uploads/2024/01/05-152-35-300x300.png",
+      "first_seen": "2026-12-10T16:01:11.305201+00:00"
     },
     {
       "shop": "EMC24",
@@ -6325,18 +6325,6 @@
       "first_seen": "2026-12-03T07:51:50.071689+00:00"
     },
     {
-      "shop": "Verkkokauppa.com",
-      "category": "Elektroniikka",
-      "name": "Targus SafePort Rugged Max -suojakotelo iPad Air 11\", iPad Air 10.9\" ja iPad Pro 11\", läpinäkyvä",
-      "disc": 62,
-      "sale": 30.0,
-      "reg": 79.99,
-      "inStock": true,
-      "link": "https://www.verkkokauppa.com/fi/outlet/yksittaiskappaleet/1761581",
-      "img": "https://static.verkcdn.com/kuvastin/w:208/h:128/rt:fit/q:80/exar:1/sh:0.5/t:1/plain/images/5/2_1028159-720x933.jpg",
-      "first_seen": "2026-12-08T06:01:12.593367+00:00"
-    },
-    {
       "shop": "Outlet PC",
       "category": "Työkalut & rakentaminen",
       "name": "Stanley SFMCW221BQ-XJ Yksityiskohtahiomakone V20 Li-Ion 18V, säädettävä nopeus, pohja 110mm/cm², liitäntä pölynimureille Vaurioitunut pakkau",
@@ -6369,7 +6357,7 @@
       "reg": 4.9,
       "inStock": true,
       "link": "https://www.power.fi/koti-ja-piha/valaistus/lamput/eletra-led-lamppu-e27-a60-85w-2-kpl/p-3063343",
-      "img": "https://media.power-cdn.net/images/h-0c4915ad821e7a29751ed2a4e6cd5567/products/3063343/3063343_4_600x600_t_g.webp",
+      "img": "https://media.power-cdn.net/images/h-0c4915ad821e7a29751ed2a4e6cd5567/products/3063343/3063343_4_300x300_t_g.webp",
       "first_seen": "2026-12-08T07:01:19.973636+00:00"
     },
     {
@@ -6623,6 +6611,18 @@
       "link": "https://moposport.fi/umpikypara-rafale-z-line-mattamusta-l",
       "img": "https://moposport.fi/wp-content/uploads/2022/02/642-LZR-ZL-L-150x150.jpg",
       "first_seen": "2026-12-08T06:01:12.593367+00:00"
+    },
+    {
+      "shop": "Verkkokauppa.com",
+      "category": "Elektroniikka",
+      "name": "Samsung Galaxy Tab S10 FE+ Book Cover Slim Keyboard näppäimistö/suojakotelo, musta",
+      "disc": 61,
+      "sale": 74.0,
+      "reg": 189.99,
+      "inStock": true,
+      "link": "https://www.verkkokauppa.com/fi/outlet/yksittaiskappaleet/1763114",
+      "img": "https://static.verkcdn.com/kuvastin/w:136/h:84/rt:fit/q:80/exar:1/sh:0.5/t:1/plain/images/56/2_1012139-1645x1238.jpg",
+      "first_seen": "2026-12-10T16:01:11.305201+00:00"
     },
     {
       "shop": "Outlet PC",
@@ -8666,18 +8666,6 @@
     },
     {
       "shop": "Outlet PC",
-      "category": "Piha & puutarha",
-      "name": "Grefusa El Piponazo Gourmet Aguasal Auringonkukansiemenet 105g (Vanh: 24/01/2027)",
-      "disc": 60,
-      "sale": 1.2,
-      "reg": 2.99,
-      "inStock": true,
-      "link": "https://outlet-pc.com/FI/products/grefusa-el-piponazo-gourmet-aguasal-pipas-de-girasol-105g-cad-24-01-2027",
-      "img": "https://cdn.shopify.com/s/files/1/0680/4219/5247/files/71haRTh-i8L_e8f5888c-270a-47a1-a48c-09fb4f77331c.jpg?v=1794342218&width=240&height=240&pad_color=ffffff",
-      "first_seen": "2026-12-03T18:35:13.278332+00:00"
-    },
-    {
-      "shop": "Outlet PC",
       "category": "Kauneus & terveys",
       "name": "Colgate Triple Action 75 ml | Fluorihammastahna | Hammastahna suojaamaan reikiintymiseltä | auttaa pitämään hampaat luonnollisen valkoisina ",
       "disc": 60,
@@ -9386,18 +9374,6 @@
     },
     {
       "shop": "Outlet PC",
-      "category": "Elintarvikkeet",
-      "name": "Tabasco punainen kastike mieto maku pullo 256 ml (Vanh: 13/02/2027)",
-      "disc": 60,
-      "sale": 1.99,
-      "reg": 5.0,
-      "inStock": true,
-      "link": "https://outlet-pc.com/FI/products/salsa-tabasco-roja-sabor-suave-botella-256-ml-cad-13-02-2027",
-      "img": "https://cdn.shopify.com/s/files/1/0680/4219/5247/files/51UICbZyyfL_7474538a-b1f9-4f55-b44e-fbb93bf518f7.jpg?v=1785957355&width=240&height=240&pad_color=ffffff",
-      "first_seen": "2026-12-03T18:35:13.278332+00:00"
-    },
-    {
-      "shop": "Outlet PC",
       "category": "Kauneus & terveys",
       "name": "L'Oréal Men Expert Thermic Resist Roll-on-deodorantti 50 ml",
       "disc": 60,
@@ -9514,18 +9490,6 @@
       "inStock": true,
       "link": "https://outlet-pc.com/FI/products/pearl-river-bridge-salsa-de-soja-oscura-superior-sabor-champinon-500-ml-cad-08-11-2027",
       "img": "https://cdn.shopify.com/s/files/1/0680/4219/5247/files/615VdHhCQAL.jpg?v=1790710119&width=240&height=240&pad_color=ffffff",
-      "first_seen": "2026-12-03T18:35:13.278332+00:00"
-    },
-    {
-      "shop": "Outlet PC",
-      "category": "Elintarvikkeet",
-      "name": "Pack: Powergym Isotonic Jauhevalmiste isotonista appelsiininmakuista juomaa varten 12 x 20 g (Yhteensä 240 g) (Vanh: 28/02/2027)",
-      "disc": 60,
-      "sale": 1.99,
-      "reg": 4.99,
-      "inStock": true,
-      "link": "https://outlet-pc.com/FI/products/pack-powergym-isotonic-preparado-en-polvo-para-bebida-isotonica-sabor-naranja-12-x-20-g-total-240-g-cad-28-02-2027",
-      "img": "https://cdn.shopify.com/s/files/1/0680/4219/5247/files/20261124T123629187Z-3.png?v=1795551258&width=240&height=240&pad_color=ffffff",
       "first_seen": "2026-12-03T18:35:13.278332+00:00"
     },
     {
@@ -10369,6 +10333,18 @@
       "first_seen": "2026-12-03T07:51:50.071689+00:00"
     },
     {
+      "shop": "Outlet PC",
+      "category": "Elintarvikkeet",
+      "name": "Pakkaus: GOODIES Keksit Suklaa Banaani 3 x 80 g (Yhteensä 240 g) (Vanh: 08/03/2027)",
+      "disc": 60,
+      "sale": 2.79,
+      "reg": 6.99,
+      "inStock": true,
+      "link": "https://outlet-pc.com/FI/products/pack-goodies-biscuits-choco-banana-3-x-80-g-total-240-g-cad-08-03-2027",
+      "img": "https://cdn.shopify.com/s/files/1/0680/4219/5247/files/20261110T091726053Z-364.jpg?v=1794429143&width=240&height=240&pad_color=ffffff",
+      "first_seen": "2026-12-05T06:01:08.285759+00:00"
+    },
+    {
       "shop": "EMC24",
       "category": "Auto & moto",
       "name": "AIR/C CONN. TUBE BAND 58",
@@ -10741,6 +10717,18 @@
       "first_seen": "2026-12-03T07:51:50.071689+00:00"
     },
     {
+      "shop": "Power",
+      "category": "Elektroniikka",
+      "name": "Kulz LED-lukuvalo",
+      "disc": 60,
+      "sale": 5.0,
+      "reg": 14.9,
+      "inStock": true,
+      "link": "https://www.power.fi/koti-ja-piha/valaistus/taskulamput-ja-retkivalot/taskulamput/kulz-led-lukuvalo/p-3287949",
+      "img": "https://media.power-cdn.net/images/h-9335da1df8af427c54ee1dd308cf7083/products/3287949/3287949_8_300x300_t_g.webp",
+      "first_seen": "2026-12-10T16:01:11.305201+00:00"
+    },
+    {
       "shop": "EMC24",
       "category": "Auto & moto",
       "name": "SIDE COVER L.STRIPE T2",
@@ -10966,6 +10954,18 @@
       "inStock": true,
       "link": "https://outlet-pc.com/FI/products/drena-e-estacion-meteorologica-digital",
       "img": "https://cdn.shopify.com/s/files/1/0680/4219/5247/files/Screenshot-2024-05-22-161747-removebg-preview.png?v=1771619535&width=240&height=240&pad_color=ffffff",
+      "first_seen": "2026-12-06T06:01:03.295867+00:00"
+    },
+    {
+      "shop": "Outlet PC",
+      "category": "Työkalut & rakentaminen",
+      "name": "Beaphar Keep Off Spray Ulkokäyttöön Karkote ja Koulutussuihke kissoille 500 ml (Vanh: 30/04/2027)",
+      "disc": 60,
+      "sale": 5.99,
+      "reg": 15.0,
+      "inStock": true,
+      "link": "https://outlet-pc.com/FI/products/beaphar-keep-off-spray-exteriores-repelente-y-educador-para-gatos-500-ml-cad-30-04-2027",
+      "img": "https://cdn.shopify.com/s/files/1/0680/4219/5247/files/61tmSayGi9L.jpg?v=1787685391&width=240&height=240&pad_color=ffffff",
       "first_seen": "2026-12-06T06:01:03.295867+00:00"
     },
     {
@@ -11811,18 +11811,6 @@
     {
       "shop": "EMC24",
       "category": "Auto & moto",
-      "name": "TL ÖLJYTIIVISTESARJA, Arctic Cat 570 2002-12",
-      "disc": 60,
-      "sale": 13.2,
-      "reg": 33.0,
-      "inStock": true,
-      "link": "https://www.emc24.fi/tuote/tl-ljytiivistesarja-arctic-cat-570-2002-12",
-      "img": "https://www.emc24.fi/wp-content/uploads/2024/05/09-55212.jpg",
-      "first_seen": "2026-12-03T07:51:50.071689+00:00"
-    },
-    {
-      "shop": "EMC24",
-      "category": "Auto & moto",
       "name": "START IDLE GEAR ASSY.",
       "disc": 60,
       "sale": 13.89,
@@ -11854,18 +11842,6 @@
       "inStock": true,
       "link": "https://www.emc24.fi/tuote/mercury-water-separating-fuel-filter-for-select-l6-and-5-7l-v10-300-425hp-verado-outboards",
       "img": "https://www.emc24.fi/wp-content/uploads/2026/08/8M0157616-300x300.webp",
-      "first_seen": "2026-12-03T07:51:50.071689+00:00"
-    },
-    {
-      "shop": "EMC24",
-      "category": "Auto & moto",
-      "name": "Moose virran ULOSOTTOPISTOKE suorakaide, yleismalli",
-      "disc": 60,
-      "sale": 14.8,
-      "reg": 37.0,
-      "inStock": true,
-      "link": "https://www.emc24.fi/tuote/moose-virran-ulosottopistoke-suorakaide-yleismalli",
-      "img": "https://www.emc24.fi/wp-content/uploads/2025/09/MD-9100.jpg",
       "first_seen": "2026-12-03T07:51:50.071689+00:00"
     },
     {
@@ -12073,18 +12049,6 @@
       "first_seen": "2026-12-03T07:51:50.071689+00:00"
     },
     {
-      "shop": "Verkkokauppa.com",
-      "category": "Elektroniikka",
-      "name": "Marmitek Connect HA13 HDMI > SCART-muunnin",
-      "disc": 60,
-      "sale": 19.0,
-      "reg": 47.99,
-      "inStock": true,
-      "link": "https://www.verkkokauppa.com/fi/outlet/yksittaiskappaleet/1762289",
-      "img": "https://static.verkcdn.com/kuvastin/w:208/h:128/rt:fit/q:80/exar:1/sh:0.5/t:1/plain/images/63/2_1028126-1600x1600.jpg",
-      "first_seen": "2026-12-06T16:01:09.182916+00:00"
-    },
-    {
       "shop": "EMC24",
       "category": "Auto & moto",
       "name": "AllBalls variaattorinakselin LAAKERI-/TIIVISTESARJA Yamaha",
@@ -12274,18 +12238,6 @@
       "inStock": true,
       "link": "https://www.emc24.fi/tuote/radial-ball-brg-tmb-201ac3",
       "img": "",
-      "first_seen": "2026-12-03T07:51:50.071689+00:00"
-    },
-    {
-      "shop": "EMC24",
-      "category": "Auto & moto",
-      "name": "TOP Performance SYLINTERINKANSI, Derbi Senda -2005",
-      "disc": 60,
-      "sale": 21.6,
-      "reg": 54.0,
-      "inStock": true,
-      "link": "https://www.emc24.fi/tuote/top-performance-sylinterinkansi-derbi-senda-2005",
-      "img": "https://www.emc24.fi/wp-content/uploads/2018/08/p4-9918160_copia-300x210.jpg",
       "first_seen": "2026-12-03T07:51:50.071689+00:00"
     },
     {
@@ -13755,18 +13707,6 @@
     {
       "shop": "EMC24",
       "category": "Auto & moto",
-      "name": "Takanapa (navan kuori) S1, alkuperäinen",
-      "disc": 60,
-      "sale": 99.6,
-      "reg": 249.0,
-      "inStock": true,
-      "link": "https://www.emc24.fi/tuote/takanapa-navan-kuori-s1-alkuperainen",
-      "img": "https://www.emc24.fi/wp-content/uploads/2016/06/1975-300x300.jpg",
-      "first_seen": "2026-12-03T07:51:50.071689+00:00"
-    },
-    {
-      "shop": "EMC24",
-      "category": "Auto & moto",
       "name": "H-D Jiffy Stand – Chrome V-ROD 49742-01A",
       "disc": 60,
       "sale": 102.0,
@@ -14617,6 +14557,18 @@
       "first_seen": "2026-12-08T07:01:19.973636+00:00"
     },
     {
+      "shop": "Power",
+      "category": "Elektroniikka",
+      "name": "FEEL Air 400 True Wireless -kuulokkeet, valkoinen",
+      "disc": 59,
+      "sale": 19.0,
+      "reg": 49.0,
+      "inStock": true,
+      "link": "https://www.power.fi/tv-ja-audio/kuulokkeet/true-wireless-kuulokkeet/feel-air-400-true-wireless-kuulokkeet-valkoinen/p-3121650",
+      "img": "https://media.power-cdn.net/images/h-1130228a8ca64787bf86fdb105eb9092/products/3121650/3121650_8_300x300_t_g.webp",
+      "first_seen": "2026-12-10T16:01:11.305201+00:00"
+    },
+    {
       "shop": "Outlet PC",
       "category": "Vaatteet & kengät",
       "name": "Koko: Medium - Carhartt Cold Snap miesten eristetyt työkäsineet mustat",
@@ -14893,6 +14845,18 @@
       "first_seen": "2026-12-06T06:01:03.295867+00:00"
     },
     {
+      "shop": "EMC24",
+      "category": "Auto & moto",
+      "name": "Parts+ POLTTOAINESUODATIN (87-07354) 8mm, BRP – Lynx/Ski-Doo 600/800/850 2009-",
+      "disc": 58,
+      "sale": 5.9,
+      "reg": 13.9,
+      "inStock": true,
+      "link": "https://www.emc24.fi/tuote/polttoainesuodatin-8mm-brp-lynx-ski-doo-600-800-850-2009",
+      "img": "https://www.emc24.fi/wp-content/uploads/2021/01/SM-07354-300x300.jpg",
+      "first_seen": "2026-12-10T16:01:11.305201+00:00"
+    },
+    {
       "shop": "Outlet PC",
       "category": "Elintarvikkeet",
       "name": "PICART Select Adult Sterilised Kana ja nauta märkäruoka steriloiduille kissoille 24 x 95 g (Vanh: 20/09/2027)",
@@ -15134,18 +15098,6 @@
     },
     {
       "shop": "Outlet PC",
-      "category": "Elintarvikkeet",
-      "name": "Pakkaus: GOODIES Keksit Suklaa Banaani 3 x 80 g (Yhteensä 240 g) (Vanh: 08/03/2027)",
-      "disc": 57,
-      "sale": 2.99,
-      "reg": 6.99,
-      "inStock": true,
-      "link": "https://outlet-pc.com/FI/products/pack-goodies-biscuits-choco-banana-3-x-80-g-total-240-g-cad-08-03-2027",
-      "img": "https://cdn.shopify.com/s/files/1/0680/4219/5247/files/20261110T091726053Z-364.jpg?v=1794429143&width=240&height=240&pad_color=ffffff",
-      "first_seen": "2026-12-05T06:01:08.285759+00:00"
-    },
-    {
-      "shop": "Outlet PC",
       "category": "Työkalut & rakentaminen",
       "name": "OR BRUN Puzolaanikate OBRPPOU6U 6 L Koristeellinen tulivuorikivi",
       "disc": 57,
@@ -15350,6 +15302,18 @@
     },
     {
       "shop": "Outlet PC",
+      "category": "Elektroniikka",
+      "name": "Pakkaus Goodies BBQ Crocodile Puffs Uunissa paistetut maissisnacksit 9 x 30 g (Yhteensä 270 g) (Vanh: 18/01/2027)",
+      "disc": 56,
+      "sale": 3.49,
+      "reg": 7.99,
+      "inStock": true,
+      "link": "https://outlet-pc.com/FI/products/pack-goodies-bbq-crocodile-puffs-snacks-de-maiz-horneado-9-x-30-g-total-270-g-cad-18-01-2027",
+      "img": "https://cdn.shopify.com/s/files/1/0680/4219/5247/files/20260921T083429727Z-462.png?v=1790018158&width=240&height=240&pad_color=ffffff",
+      "first_seen": "2026-12-03T18:35:13.278332+00:00"
+    },
+    {
+      "shop": "Outlet PC",
       "category": "Elintarvikkeet",
       "name": "Revlon Professional Orofluido Radiant Conditioner arganöljyllä 240 ml",
       "disc": 56,
@@ -15515,6 +15479,18 @@
       "link": "https://www.emc24.fi/tuote/kappa-perateline-triumph-bonneville-t100-17-22-t120-16-26",
       "img": "https://www.emc24.fi/wp-content/uploads/2023/08/KR6410-300x300.jpg",
       "first_seen": "2026-12-03T07:51:50.071689+00:00"
+    },
+    {
+      "shop": "Verkkokauppa.com",
+      "category": "Elektroniikka",
+      "name": "eLOAD SUKO sähköauton latauskaapeli, 3,7 kW, 16 A, 1-vaihe, Suko-Type2, 5 m",
+      "disc": 56,
+      "sale": 102.0,
+      "reg": 229.99,
+      "inStock": true,
+      "link": "https://www.verkkokauppa.com/fi/outlet/yksittaiskappaleet/1764461",
+      "img": "https://static.verkcdn.com/kuvastin/w:136/h:84/rt:fit/q:80/exar:1/sh:0.5/t:1/plain/images/42/2_756109-1050x1050.jpg",
+      "first_seen": "2026-12-10T06:01:11.171805+00:00"
     },
     {
       "shop": "Outlet PC",
@@ -16046,6 +16022,18 @@
     },
     {
       "shop": "Outlet PC",
+      "category": "Elintarvikkeet",
+      "name": "Lindt LINDOR Maitosuklaakonvehdit ja pistaasi 200g (Vanh: 31/01/2027)",
+      "disc": 53,
+      "sale": 6.99,
+      "reg": 15.0,
+      "inStock": true,
+      "link": "https://outlet-pc.com/FI/products/lindt-lindor-bombones-de-chocolate-con-leche-y-pistacho-200g-cad-31-01-2027",
+      "img": "https://cdn.shopify.com/s/files/1/0680/4219/5247/files/51qh9eDdb1L_7093fa79-9d19-45d9-a679-cf5fb3784d1a.jpg?v=1790622870&width=240&height=240&pad_color=ffffff",
+      "first_seen": "2026-12-10T16:01:11.305201+00:00"
+    },
+    {
+      "shop": "Outlet PC",
       "category": "Kauneus & terveys",
       "name": "Fluocaril Pakkaus Hammastahna Kariesta vastaan Bi-fluorattu 145mg Minttu 3 x 75 ml (Yhteensä 225 ml)",
       "disc": 53,
@@ -16066,18 +16054,6 @@
       "inStock": true,
       "link": "https://outlet-pc.com/FI/products/uhu-imedio-6310735-cola-para-papel-pintado-y-vinilo-2-5-kg-adhesivo-extra-fuerte-listo-para-usar",
       "img": "https://cdn.shopify.com/s/files/1/0680/4219/5247/files/71waNv9YxbL_f890e068-1c4a-4964-8bde-7eb5372004ef.jpg?v=1783452606&width=240&height=240&pad_color=ffffff",
-      "first_seen": "2026-12-06T06:01:03.295867+00:00"
-    },
-    {
-      "shop": "Outlet PC",
-      "category": "Työkalut & rakentaminen",
-      "name": "Beaphar Keep Off Spray Ulkokäyttöön Karkote ja Koulutussuihke kissoille 500 ml (Vanh: 30/04/2027)",
-      "disc": 53,
-      "sale": 6.99,
-      "reg": 15.0,
-      "inStock": true,
-      "link": "https://outlet-pc.com/FI/products/beaphar-keep-off-spray-exteriores-repelente-y-educador-para-gatos-500-ml-cad-30-04-2027",
-      "img": "https://cdn.shopify.com/s/files/1/0680/4219/5247/files/61tmSayGi9L.jpg?v=1787685391&width=240&height=240&pad_color=ffffff",
       "first_seen": "2026-12-06T06:01:03.295867+00:00"
     },
     {
@@ -16225,6 +16201,18 @@
       "first_seen": "2026-12-03T07:51:50.071689+00:00"
     },
     {
+      "shop": "Verkkokauppa.com",
+      "category": "Elektroniikka",
+      "name": "Garmin Bounce 2 lasten älykello, tummanharmaa",
+      "disc": 53,
+      "sale": 116.0,
+      "reg": 249.0,
+      "inStock": true,
+      "link": "https://www.verkkokauppa.com/fi/outlet/yksittaiskappaleet/1761227",
+      "img": "https://static.verkcdn.com/kuvastin/w:208/h:128/rt:fit/q:80/exar:1/sh:0.5/t:1/plain/images/20/2_1013771-3300x3300.jpg",
+      "first_seen": "2026-12-10T16:01:11.305201+00:00"
+    },
+    {
       "shop": "EMC24",
       "category": "Auto & moto",
       "name": "T-PAK BACKREST,CHOPPED,SMOOTH 2014-later Touring",
@@ -16295,6 +16283,18 @@
       "link": "https://www.emc24.fi/tuote/ngk-sytytystulppa-bpr5ey-11",
       "img": "https://www.emc24.fi/wp-content/uploads/2020/07/BPR5EY-11-300x300.jpg",
       "first_seen": "2026-12-03T07:51:50.071689+00:00"
+    },
+    {
+      "shop": "Outlet PC",
+      "category": "Elintarvikkeet",
+      "name": "CAPITÁN MANÍ Maapähkinävoi Original Sileä 500 g (Vanh: 27/01/2027)",
+      "disc": 52,
+      "sale": 2.49,
+      "reg": 5.19,
+      "inStock": true,
+      "link": "https://outlet-pc.com/FI/products/capitan-mani-crema-de-cacahuete-original-suave-500-g-cad-27-01-2027",
+      "img": "https://cdn.shopify.com/s/files/1/0680/4219/5247/files/41E2tQ2uFLL_781be3bf-1f6d-408c-8af7-aa84e3020cc0.jpg?v=1795551496&width=240&height=240&pad_color=ffffff",
+      "first_seen": "2026-12-10T16:01:11.305201+00:00"
     },
     {
       "shop": "EMC24",
@@ -16441,6 +16441,18 @@
       "first_seen": "2026-12-06T06:01:03.295867+00:00"
     },
     {
+      "shop": "EMC24",
+      "category": "Auto & moto",
+      "name": "Oxford Oximiser 900 akkulaturi",
+      "disc": 52,
+      "sale": 28.9,
+      "reg": 59.9,
+      "inStock": true,
+      "link": "https://www.emc24.fi/tuote/oxford-oximiser-900-euro-model",
+      "img": "https://www.emc24.fi/wp-content/uploads/2023/12/5a05e33bb84fe7.65287353-1-300x300.jpg",
+      "first_seen": "2026-12-10T16:01:11.305201+00:00"
+    },
+    {
       "shop": "Säästökuoppa",
       "category": "Vaatteet & kengät",
       "name": "Brandtex Copenhagen timanttimeko musta S",
@@ -16486,18 +16498,6 @@
       "inStock": true,
       "link": "https://www.emc24.fi/tuote/givi-specific-fitting-kit-for-1168a-honda-super-cub-c125-2018-23",
       "img": "https://www.emc24.fi/wp-content/uploads/2024/08/323-1168A-300x300.jpg",
-      "first_seen": "2026-12-03T07:51:50.071689+00:00"
-    },
-    {
-      "shop": "EMC24",
-      "category": "Auto & moto",
-      "name": "SnoX HÄTÄKATKAISIN, Arctic Cat (OEM# 5639-860)",
-      "disc": 52,
-      "sale": 32.0,
-      "reg": 67.0,
-      "inStock": true,
-      "link": "https://www.emc24.fi/tuote/snox-h-t-katkaisin-arctic-cat",
-      "img": "https://www.emc24.fi/wp-content/uploads/2025/09/81-01555-300x300.jpg",
       "first_seen": "2026-12-03T07:51:50.071689+00:00"
     },
     {
@@ -16595,6 +16595,18 @@
       "link": "https://moposport.fi/tiivistesarja-sylinteri-der-senda-h-3988-metrakit",
       "img": "https://moposport.fi/wp-content/uploads/2020/08/940D1610-1-150x150.jpg",
       "first_seen": "2026-12-08T06:01:12.593367+00:00"
+    },
+    {
+      "shop": "Moposport",
+      "category": "Auto & moto",
+      "name": "Jäänpoistaja, De-Icer 500ml",
+      "disc": 51,
+      "sale": 2.49,
+      "reg": 5.09,
+      "inStock": true,
+      "link": "https://moposport.fi/jaanpoistaja-de-icer",
+      "img": "https://moposport.fi/wp-content/uploads/2021/10/728-10204-150x150.jpg",
+      "first_seen": "2026-12-10T16:01:11.305201+00:00"
     },
     {
       "shop": "Power",
@@ -16957,18 +16969,6 @@
       "first_seen": "2026-12-09T06:01:11.907915+00:00"
     },
     {
-      "shop": "Kärkkäinen",
-      "category": "Muut",
-      "name": "Prym Nalle lastennappi",
-      "disc": 50,
-      "sale": 0.5,
-      "reg": 1.0,
-      "inStock": true,
-      "link": "https://www.karkkainen.com/verkkokauppa/prym-nalle-lastennappi",
-      "img": "https://img.karkkainen.com/images/e_trim:4/c_pad%2Cf_auto%2Ch_234%2Cq_auto%2Cw_234/v1/tuotekuvat/4015297027353/prym-nalle-15-mm-punainen-lastennappi.jpg",
-      "first_seen": "2026-12-09T06:01:11.907915+00:00"
-    },
-    {
       "shop": "Säästökuoppa",
       "category": "Kauneus & terveys",
       "name": "Essence kajaali 29",
@@ -17055,18 +17055,6 @@
     {
       "shop": "Kärkkäinen",
       "category": "Muut",
-      "name": "Dill Ø 2,3 cm nappi",
-      "disc": 50,
-      "sale": 0.75,
-      "reg": 1.5,
-      "inStock": true,
-      "link": "https://www.karkkainen.com/verkkokauppa/dill-2-3-cm-nappi-p3273177608477480",
-      "img": "https://img.karkkainen.com/images/e_trim:4/c_pad%2Cf_auto%2Ch_234%2Cq_auto%2Cw_234/v1/tuotekuvat/4019942511716/dill-251171-2-3-cm-va-mu-nappi.jpg",
-      "first_seen": "2026-12-09T06:01:11.907915+00:00"
-    },
-    {
-      "shop": "Kärkkäinen",
-      "category": "Muut",
       "name": "Prym Lehmä Ø18 mm nappi",
       "disc": 50,
       "sale": 0.75,
@@ -17074,6 +17062,18 @@
       "inStock": true,
       "link": "https://www.karkkainen.com/verkkokauppa/prym-lehma-18-mm-nappi",
       "img": "https://img.karkkainen.com/images/e_trim:4/c_pad%2Cf_auto%2Ch_234%2Cq_auto%2Cw_234/v1/tuotekuvat/4015297021610_1/prym-lehma-18-mm-nappi.jpg",
+      "first_seen": "2026-12-09T06:01:11.907915+00:00"
+    },
+    {
+      "shop": "Kärkkäinen",
+      "category": "Muut",
+      "name": "Dill Ø 2,3 cm nappi",
+      "disc": 50,
+      "sale": 0.75,
+      "reg": 1.5,
+      "inStock": true,
+      "link": "https://www.karkkainen.com/verkkokauppa/dill-2-3-cm-nappi-p3273177608477480",
+      "img": "https://img.karkkainen.com/images/e_trim:4/c_pad%2Cf_auto%2Ch_234%2Cq_auto%2Cw_234/v1/tuotekuvat/4019942511716/dill-251171-2-3-cm-va-mu-nappi.jpg",
       "first_seen": "2026-12-09T06:01:11.907915+00:00"
     },
     {
@@ -17099,6 +17099,18 @@
       "link": "https://www.karkkainen.com/verkkokauppa/dill-1-8-cm-nappi-p3273177608477341",
       "img": "https://img.karkkainen.com/images/e_trim:4/c_pad%2Cf_auto%2Ch_234%2Cq_auto%2Cw_234/v1/tuotekuvat/4019942513222/dill-251322-1-8-cm-valkoinen-nappi.jpg",
       "first_seen": "2026-12-10T06:01:11.171805+00:00"
+    },
+    {
+      "shop": "Kärkkäinen",
+      "category": "Muut",
+      "name": "Prym Possu Ø18 mm nappi",
+      "disc": 50,
+      "sale": 0.75,
+      "reg": 1.5,
+      "inStock": true,
+      "link": "https://www.karkkainen.com/verkkokauppa/prym-possu-18-mm-nappi",
+      "img": "https://img.karkkainen.com/images/e_trim:4/c_pad%2Cf_auto%2Ch_234%2Cq_auto%2Cw_234/v1/tuotekuvat/4015297019938_1/prym-possu-18-mm-lastennappi.jpg",
+      "first_seen": "2026-12-10T16:01:11.305201+00:00"
     },
     {
       "shop": "Kärkkäinen",
@@ -17231,30 +17243,6 @@
       "link": "https://www.emc24.fi/tuote/sym-base-packing",
       "img": "https://www.emc24.fi/wp-content/uploads/2024/01/sym-logo-1000x1000-1-300x300.png",
       "first_seen": "2026-12-03T07:51:50.071689+00:00"
-    },
-    {
-      "shop": "Kärkkäinen",
-      "category": "Muut",
-      "name": "Dill Ø 3,2 cm nappi",
-      "disc": 50,
-      "sale": 0.95,
-      "reg": 1.9,
-      "inStock": true,
-      "link": "https://www.karkkainen.com/verkkokauppa/dill-3-2-cm-nappi",
-      "img": "https://img.karkkainen.com/images/e_trim:4/c_pad%2Cf_auto%2Ch_234%2Cq_auto%2Cw_234/v1/tuotekuvat/4019943703271/dill-370327-3-2-cm-valkoinen-nappi.jpg",
-      "first_seen": "2026-12-10T06:01:11.171805+00:00"
-    },
-    {
-      "shop": "Kärkkäinen",
-      "category": "Muut",
-      "name": "Dill Pöllö 23 mm nappi",
-      "disc": 50,
-      "sale": 0.95,
-      "reg": 1.9,
-      "inStock": true,
-      "link": "https://www.karkkainen.com/verkkokauppa/dill-pollo-23-mm-nappi",
-      "img": "https://img.karkkainen.com/images/e_trim:4/c_pad%2Cf_auto%2Ch_234%2Cq_auto%2Cw_234/v1/tuotekuvat/4019943308025/dill-330802-oranssi-kelt-nappi.jpg",
-      "first_seen": "2026-12-10T06:01:11.171805+00:00"
     },
     {
       "shop": "Outlet PC",
@@ -17607,18 +17595,6 @@
     {
       "shop": "Kärkkäinen",
       "category": "Muut",
-      "name": "KM tasselinauha",
-      "disc": 50,
-      "sale": 1.3,
-      "reg": 2.59,
-      "inStock": true,
-      "link": "https://www.karkkainen.com/verkkokauppa/km-tasselinauha",
-      "img": "https://img.karkkainen.com/images/e_trim:4/c_pad%2Cf_auto%2Ch_234%2Cq_auto%2Cw_234/v1/tuotekuvat/8719987888908/km-491007310-tasselinauha.jpg",
-      "first_seen": "2026-12-10T06:01:11.171805+00:00"
-    },
-    {
-      "shop": "Kärkkäinen",
-      "category": "Muut",
       "name": "Prym kookosnappi",
       "disc": 50,
       "sale": 1.3,
@@ -17639,6 +17615,18 @@
       "link": "https://www.karkkainen.com/verkkokauppa/j-k-primeco-valkoinen-pullo-kuviokortti-5-kpl",
       "img": "https://img.karkkainen.com/images/e_trim:4/c_pad%2Cf_auto%2Ch_234%2Cq_auto%2Cw_234/v1/tuotekuvat/6417715078325/jkp-valkoinen-pullo-5kpl-kuviokortti.jpg",
       "first_seen": "2026-12-09T06:01:11.907915+00:00"
+    },
+    {
+      "shop": "Kärkkäinen",
+      "category": "Vaatteet & kengät",
+      "name": "Falk oliivipuunappi",
+      "disc": 50,
+      "sale": 1.3,
+      "reg": 2.6,
+      "inStock": true,
+      "link": "https://www.karkkainen.com/verkkokauppa/falk-oliivipuunappi-60324447167",
+      "img": "https://img.karkkainen.com/images/e_trim:4/c_pad%2Cf_auto%2Ch_234%2Cq_auto%2Cw_234/v1/tuotekuvat/5601563925929/falk-16258-glitteri-22mm-50-nappi.jpg",
+      "first_seen": "2026-12-10T16:01:11.305201+00:00"
     },
     {
       "shop": "EMC24",
@@ -17663,18 +17651,6 @@
       "link": "https://www.karkkainen.com/verkkokauppa/falk-kookosnappi-p64472833088",
       "img": "https://img.karkkainen.com/images/e_trim:4/c_pad%2Cf_auto%2Ch_234%2Cq_auto%2Cw_234/v1/tuotekuvat/5601563791753/falk-15958-kukka-22mm-vru-kookosnappi.jpg",
       "first_seen": "2026-12-09T16:01:08.073985+00:00"
-    },
-    {
-      "shop": "Kärkkäinen",
-      "category": "Vaatteet & kengät",
-      "name": "Falk oliivipuunappi",
-      "disc": 50,
-      "sale": 1.35,
-      "reg": 2.69,
-      "inStock": true,
-      "link": "https://www.karkkainen.com/verkkokauppa/falk-oliivipuunappi-p64472833793",
-      "img": "https://img.karkkainen.com/images/e_trim:4/c_pad%2Cf_auto%2Ch_234%2Cq_auto%2Cw_234/v1/tuotekuvat/5601563925981/falk-16258-glitteri-22mm-56-nappi.jpg",
-      "first_seen": "2026-12-10T06:01:11.171805+00:00"
     },
     {
       "shop": "Säästökuoppa",
@@ -17750,6 +17726,18 @@
     },
     {
       "shop": "Outlet PC",
+      "category": "Elintarvikkeet",
+      "name": "Grefusa MisterCorn Mix 5 Classic Pähkinät barbecue-maku 300 g (Vanh: 21/02/2027)",
+      "disc": 50,
+      "sale": 1.49,
+      "reg": 2.99,
+      "inStock": true,
+      "link": "https://outlet-pc.com/FI/products/grefusa-mistercorn-mix-5-classic-frutos-secos-sabor-barbacoa-300-g-cad-21-02-2027",
+      "img": "https://cdn.shopify.com/s/files/1/0680/4219/5247/files/71Zzz-0pZTL_de4e843f-e588-4052-ab9e-1d2ab2bc5979.jpg?v=1794342753&width=240&height=240&pad_color=ffffff",
+      "first_seen": "2026-12-10T16:01:11.305201+00:00"
+    },
+    {
+      "shop": "Outlet PC",
       "category": "Vaatteet & kengät",
       "name": "Pompadour Punainen tee Ananas ja Lime Sitruuna 25 pussia (Vanh: 28/12/2027)",
       "disc": 50,
@@ -17763,14 +17751,38 @@
     {
       "shop": "Outlet PC",
       "category": "Elintarvikkeet",
-      "name": "Grefusa MisterCorn Cocktail Mix 5 pähkinää BBQ-maulla 160 g (Vanh: 21/02/2027)",
+      "name": "Grefusa MisterCorn Mix 5 Pähkinäsekoitus barbecue-maku 300 g (Vanh: 26/01/2027)",
       "disc": 50,
       "sale": 1.49,
       "reg": 2.99,
       "inStock": true,
-      "link": "https://outlet-pc.com/FI/products/grefusa-mistercorn-coctel-mix-5-frutos-secos-con-sabor-barbacoa-160-g-cad-21-02-2027",
-      "img": "https://cdn.shopify.com/s/files/1/0680/4219/5247/files/71agLtdnSSL_57d7e3bc-8276-4424-beb9-2489ad1f4947.jpg?v=1794342083&width=240&height=240&pad_color=ffffff",
-      "first_seen": "2026-12-03T18:35:13.278332+00:00"
+      "link": "https://outlet-pc.com/FI/products/grefusa-mistercorn-mix-5-coctel-de-frutos-secos-sabor-barbacoa-300-g-cad-26-01-2027",
+      "img": "https://cdn.shopify.com/s/files/1/0680/4219/5247/files/71Zzz-0pZTL.jpg?v=1794341837&width=240&height=240&pad_color=ffffff",
+      "first_seen": "2026-12-10T16:01:11.305201+00:00"
+    },
+    {
+      "shop": "Outlet PC",
+      "category": "Piha & puutarha",
+      "name": "Grefusa El Piponazo Aguasal Auringonkukansiemenet Pussi 195 g (Vanh: 22/01/2027)",
+      "disc": 50,
+      "sale": 1.49,
+      "reg": 2.99,
+      "inStock": true,
+      "link": "https://outlet-pc.com/FI/products/grefusa-el-piponazo-aguasal-pipas-de-girasol-bolsa-195-g-cad-22-01-2027",
+      "img": "https://cdn.shopify.com/s/files/1/0680/4219/5247/files/20261113T091253708Z-544.jpg?v=1794600720&width=240&height=240&pad_color=ffffff",
+      "first_seen": "2026-12-10T16:01:11.305201+00:00"
+    },
+    {
+      "shop": "Säästökuoppa",
+      "category": "Elintarvikkeet",
+      "name": "LU Tuc Original 3x100g suolakeksi",
+      "disc": 50,
+      "sale": 1.5,
+      "reg": 2.99,
+      "inStock": true,
+      "link": "https://www.saastokuoppa.fi/elintarvike/lu-tuc-original-3x100g-suolakeksi/p/5410041030006/",
+      "img": "https://www.saastokuoppa.fi/storage/product_images/6/listaus_lutucoriginal3x100gsuolakeksi_5410041030006_65fe60a2a804_1.webp",
+      "first_seen": "2026-12-10T16:01:11.305201+00:00"
     },
     {
       "shop": "EMC24",
@@ -17795,30 +17807,6 @@
       "link": "https://www.emc24.fi/tuote/suutin-dell-orto-pieni-pyorea-koko-45",
       "img": "https://www.emc24.fi/wp-content/uploads/2026/11/t_1486-dellorto-jet-carburetor-parts-shop-20-300x300.jpg",
       "first_seen": "2026-12-03T07:51:50.071689+00:00"
-    },
-    {
-      "shop": "Kärkkäinen",
-      "category": "Muut",
-      "name": "TOPModel  BEAUTY and ME kynsifolio- & viilasetti",
-      "disc": 50,
-      "sale": 1.5,
-      "reg": 2.99,
-      "inStock": true,
-      "link": "https://www.karkkainen.com/verkkokauppa/topmodel-beauty-and-me-kynsifolio--viilasetti",
-      "img": "https://img.karkkainen.com/images/e_trim:4/c_pad%2Cf_auto%2Ch_234%2Cq_auto%2Cw_234/v1/tuotekuvat/4010070627751_1/topmodel-beauty-kynsifolio--viilasetti.jpg",
-      "first_seen": "2026-12-09T06:01:11.907915+00:00"
-    },
-    {
-      "shop": "Kärkkäinen",
-      "category": "Muut",
-      "name": "Viikari Kissa ristipistosetti",
-      "disc": 50,
-      "sale": 1.5,
-      "reg": 2.99,
-      "inStock": true,
-      "link": "https://www.karkkainen.com/verkkokauppa/viikari-kissa-ristipistosetti",
-      "img": "https://img.karkkainen.com/images/e_trim:4/c_pad%2Cf_auto%2Ch_234%2Cq_auto%2Cw_234/v1/tuotekuvat/6416570041468/viikari-kissa-ristipistosetti.jpg",
-      "first_seen": "2026-12-09T06:01:11.907915+00:00"
     },
     {
       "shop": "Kärkkäinen",
@@ -17867,6 +17855,30 @@
       "link": "https://www.karkkainen.com/verkkokauppa/carioca-oops-vihrea-lisamuste",
       "img": "https://img.karkkainen.com/images/e_trim:4/c_pad%2Cf_auto%2Ch_234%2Cq_auto%2Cw_234/v1/tuotekuvat/8003511440411_1/carioca-oops-vihrea-lisamuste.jpg",
       "first_seen": "2026-12-10T06:01:11.171805+00:00"
+    },
+    {
+      "shop": "Kärkkäinen",
+      "category": "Muut",
+      "name": "Sevi C Kameleontti eläinkirjain",
+      "disc": 50,
+      "sale": 1.5,
+      "reg": 2.99,
+      "inStock": true,
+      "link": "https://www.karkkainen.com/verkkokauppa/sevi-c-kameleontti-elainkirjain",
+      "img": "https://img.karkkainen.com/images/e_trim:4/c_pad%2Cf_auto%2Ch_234%2Cq_auto%2Cw_234/v1/tuotekuvat/8003444830037/sevi-c-kameleontti-elainkirjain.jpg",
+      "first_seen": "2026-12-10T16:01:11.305201+00:00"
+    },
+    {
+      "shop": "Kärkkäinen",
+      "category": "Muut",
+      "name": "Sevi Q Quokka eläinkirjain",
+      "disc": 50,
+      "sale": 1.5,
+      "reg": 2.99,
+      "inStock": true,
+      "link": "https://www.karkkainen.com/verkkokauppa/sevi-q-quokka-elainkirjain",
+      "img": "https://img.karkkainen.com/images/e_trim:4/c_pad%2Cf_auto%2Ch_234%2Cq_auto%2Cw_234/v1/tuotekuvat/8003444830174/sevi-q-quokka-elainkirjain.jpg",
+      "first_seen": "2026-12-10T16:01:11.305201+00:00"
     },
     {
       "shop": "Outlet PC",
@@ -18146,18 +18158,6 @@
     },
     {
       "shop": "Kärkkäinen",
-      "category": "Koti & sisustus",
-      "name": "Pillimuki kannella vekattu lajitelma 66 cl",
-      "disc": 50,
-      "sale": 1.75,
-      "reg": 3.5,
-      "inStock": true,
-      "link": "https://www.karkkainen.com/verkkokauppa/pillimuki-kannella-vekattu-lajitelma-66-cl",
-      "img": "https://img.karkkainen.com/images/e_trim:4/c_pad%2Cf_auto%2Ch_234%2Cq_auto%2Cw_234/v1/tuotekuvat/6410416549521/pillimuki-kannella-vekattu-lajitelma-66.jpg",
-      "first_seen": "2026-12-09T06:01:11.907915+00:00"
-    },
-    {
-      "shop": "Kärkkäinen",
       "category": "Muut",
       "name": "Pörrökynä Spots & Stripes",
       "disc": 50,
@@ -18219,18 +18219,6 @@
     {
       "shop": "Säästökuoppa",
       "category": "Kauneus & terveys",
-      "name": "Essence jelly GRIP EYESHADOW PRIMER 4ml",
-      "disc": 50,
-      "sale": 1.79,
-      "reg": 3.59,
-      "inStock": true,
-      "link": "https://www.saastokuoppa.fi/kauneus-ja-terveys/essence-jelly-grip-eyeshadow-primer-4ml/p/4059729541819/",
-      "img": "https://www.saastokuoppa.fi/storage/product_images/9/listaus_essencejellygripeyeshadowprimer_4059729541819_2b862d4da619_1.webp",
-      "first_seen": "2026-12-07T16:01:10.664645+00:00"
-    },
-    {
-      "shop": "Säästökuoppa",
-      "category": "Kauneus & terveys",
       "name": "Essence mattifying Compact Powder 02",
       "disc": 50,
       "sale": 1.79,
@@ -18266,18 +18254,6 @@
     },
     {
       "shop": "Kärkkäinen",
-      "category": "Muut",
-      "name": "Dino Danger kirjoitussetti",
-      "disc": 50,
-      "sale": 1.85,
-      "reg": 3.69,
-      "inStock": true,
-      "link": "https://www.karkkainen.com/verkkokauppa/dino-danger-kirjoitussetti-p1694789383462304",
-      "img": "https://img.karkkainen.com/images/e_trim:4/c_pad%2Cf_auto%2Ch_234%2Cq_auto%2Cw_234/v1/tuotekuvat/6416570052532/dino-danger-kirjoitussetti.jpg",
-      "first_seen": "2026-12-09T06:01:11.907915+00:00"
-    },
-    {
-      "shop": "Kärkkäinen",
       "category": "Työkalut & rakentaminen",
       "name": "Depend 7day 5 ml Hybridilakka",
       "disc": 50,
@@ -18285,7 +18261,7 @@
       "reg": 738.0,
       "inStock": true,
       "link": "https://www.karkkainen.com/verkkokauppa/depend-7day-5-ml-hybridilakka-kynsilakka-p1694789364916402",
-      "img": "https://img.karkkainen.com/images/e_trim:4/c_pad%2Cf_auto%2Ch_234%2Cq_auto%2Cw_234/v1/tuotekuvat/73207542/depend-7day-5mlsavy-7347-hybridilakka.jpg",
+      "img": "https://img.karkkainen.com/images/e_trim:4/c_pad%2Cf_auto%2Ch_234%2Cq_auto%2Cw_234/v1/tuotekuvat/73207535/depend-7day-5mlsavy-7346-hybridilakka.jpg",
       "first_seen": "2026-12-09T06:01:11.907915+00:00"
     },
     {
@@ -18807,18 +18783,6 @@
     {
       "shop": "Kärkkäinen",
       "category": "Muut",
-      "name": "Creativ Company 10 kpl A4 EVA-vaahtomuovi",
-      "disc": 50,
-      "sale": 2.0,
-      "reg": 3.99,
-      "inStock": true,
-      "link": "https://www.karkkainen.com/verkkokauppa/creativ-company-10-kpl-a4-eva-vaahtomuovi-softis",
-      "img": "https://img.karkkainen.com/images/e_trim:4/c_pad%2Cf_auto%2Ch_234%2Cq_auto%2Cw_234/v1/tuotekuvat/5707167428948/cc-10-kpl-a4-musta-softis.jpg",
-      "first_seen": "2026-12-09T06:01:11.907915+00:00"
-    },
-    {
-      "shop": "Kärkkäinen",
-      "category": "Muut",
       "name": "Ako puuhelmisetti",
       "disc": 50,
       "sale": 2.0,
@@ -18841,18 +18805,6 @@
       "first_seen": "2026-12-10T06:01:11.171805+00:00"
     },
     {
-      "shop": "Kärkkäinen",
-      "category": "Muut",
-      "name": "Organic Mimi 100ml After sun geeli",
-      "disc": 50,
-      "sale": 2.0,
-      "reg": 3.99,
-      "inStock": true,
-      "link": "https://www.karkkainen.com/verkkokauppa/organic-mimi-100ml-after-sun-geeli",
-      "img": "https://img.karkkainen.com/images/e_trim:4/c_pad%2Cf_auto%2Ch_234%2Cq_auto%2Cw_234/v1/tuotekuvat/08606032064243/organic-mimi-100ml-after-sun-geeli.jpg",
-      "first_seen": "2026-12-10T06:01:11.171805+00:00"
-    },
-    {
       "shop": "EMC24",
       "category": "Auto & moto",
       "name": "TENSIONER LIFTER GASKET",
@@ -18866,6 +18818,18 @@
     },
     {
       "shop": "Kärkkäinen",
+      "category": "Työkalut & rakentaminen",
+      "name": "Farnia 12mm silikonihelmi",
+      "disc": 50,
+      "sale": 2.15,
+      "reg": 4.29,
+      "inStock": true,
+      "link": "https://www.karkkainen.com/verkkokauppa/farnia-12mm-silikonihelmi",
+      "img": "https://img.karkkainen.com/images/e_trim:4/c_pad%2Cf_auto%2Ch_234%2Cq_auto%2Cw_234/v1/tuotekuvat/6430011679737/farnia-12mm-10kpl-valk-silikonihelmi.jpg",
+      "first_seen": "2026-12-09T06:01:11.907915+00:00"
+    },
+    {
+      "shop": "Kärkkäinen",
       "category": "Koti & sisustus",
       "name": "Städter Pilli 6cm pikkuleipämuotti",
       "disc": 50,
@@ -18875,18 +18839,6 @@
       "link": "https://www.karkkainen.com/verkkokauppa/stadter-pilli-6cm-pikkuleipamuotti",
       "img": "https://img.karkkainen.com/images/e_trim:4/c_pad%2Cf_auto%2Ch_234%2Cq_auto%2Cw_234/v1/tuotekuvat/4018598217102/stadter-pilli-6cm-pikkuleipamuotti.jpg",
       "first_seen": "2026-12-10T06:01:11.171805+00:00"
-    },
-    {
-      "shop": "Kärkkäinen",
-      "category": "Työkalut & rakentaminen",
-      "name": "Farnia 12mm silikonihelmi",
-      "disc": 50,
-      "sale": 2.15,
-      "reg": 4.29,
-      "inStock": true,
-      "link": "https://www.karkkainen.com/verkkokauppa/farnia-12mm-silikonihelmi",
-      "img": "https://img.karkkainen.com/images/e_trim:4/c_pad%2Cf_auto%2Ch_234%2Cq_auto%2Cw_234/v1/tuotekuvat/6430011679744/farnia-12mm-10kpl-vaal-pun-silikonihelmi.jpg",
-      "first_seen": "2026-12-09T06:01:11.907915+00:00"
     },
     {
       "shop": "EMC24",
@@ -18986,30 +18938,6 @@
     },
     {
       "shop": "Kärkkäinen",
-      "category": "Muut",
-      "name": "Copic Ciao tussikynä",
-      "disc": 50,
-      "sale": 2.45,
-      "reg": 4.89,
-      "inStock": true,
-      "link": "https://www.karkkainen.com/verkkokauppa/copic-ciao-tussikyna",
-      "img": "https://img.karkkainen.com/images/e_trim:4/c_pad%2Cf_auto%2Ch_234%2Cq_auto%2Cw_234/v1/tuotekuvat/4511338008232/copic-ciao-black-100.jpg",
-      "first_seen": "2026-12-09T06:01:11.907915+00:00"
-    },
-    {
-      "shop": "Kärkkäinen",
-      "category": "Muut",
-      "name": "H&S 21,5x20,5cm tarjotin",
-      "disc": 50,
-      "sale": 2.45,
-      "reg": 4.9,
-      "inStock": true,
-      "link": "https://www.karkkainen.com/verkkokauppa/h-s-21-5x20-5cm-tarjotin",
-      "img": "https://img.karkkainen.com/images/e_trim:4/c_pad%2Cf_auto%2Ch_234%2Cq_auto%2Cw_234/v1/tuotekuvat/8721037400794_1/h-s-a68900950-21-5x20-5cm-tarjotin.jpg",
-      "first_seen": "2026-12-09T06:01:11.907915+00:00"
-    },
-    {
-      "shop": "Kärkkäinen",
       "category": "Vapaa-aika & urheilu",
       "name": "Westin Twinteez V-Tail 15cm 14g 2kpl jigi",
       "disc": 50,
@@ -19022,14 +18950,14 @@
     },
     {
       "shop": "Kärkkäinen",
-      "category": "Muut",
-      "name": "Mikado Norway Quest jäämerilitka",
+      "category": "Vaatteet & kengät",
+      "name": "WM Xiaomi M365/Pro punainen laukkukoukku",
       "disc": 50,
       "sale": 2.45,
       "reg": 4.9,
       "inStock": true,
-      "link": "https://www.karkkainen.com/verkkokauppa/mikado-norway-quest-jaamerilitka",
-      "img": "https://img.karkkainen.com/images/e_trim:4/c_pad%2Cf_auto%2Ch_234%2Cq_auto%2Cw_234/v1/tuotekuvat/5900637753322/mikado-norway-quest-14-jaamerilitka.jpg",
+      "link": "https://www.karkkainen.com/verkkokauppa/wm-xiaomi-m365-pro-punainen-laukkukoukku",
+      "img": "https://img.karkkainen.com/images/e_trim:4/c_pad%2Cf_auto%2Ch_234%2Cq_auto%2Cw_234/v1/tuotekuvat/2050006140963_1/wm-xiaomi-m365-pro-pun-laukkukoukku.jpg",
       "first_seen": "2026-12-09T06:01:11.907915+00:00"
     },
     {
@@ -19043,18 +18971,6 @@
       "link": "https://www.karkkainen.com/verkkokauppa/fannik-ivalo-18cm-kynttilanjalka",
       "img": "https://img.karkkainen.com/images/e_trim:4/c_pad%2Cf_auto%2Ch_234%2Cq_auto%2Cw_234/v1/tuotekuvat/6410416510590/fannik-651059-ivalo-18cm-kynttilanjalka.jpg",
       "first_seen": "2026-12-10T06:01:11.171805+00:00"
-    },
-    {
-      "shop": "Kärkkäinen",
-      "category": "Vaatteet & kengät",
-      "name": "WM Xiaomi M365/Pro punainen laukkukoukku",
-      "disc": 50,
-      "sale": 2.45,
-      "reg": 4.9,
-      "inStock": true,
-      "link": "https://www.karkkainen.com/verkkokauppa/wm-xiaomi-m365-pro-punainen-laukkukoukku",
-      "img": "https://img.karkkainen.com/images/e_trim:4/c_pad%2Cf_auto%2Ch_234%2Cq_auto%2Cw_234/v1/tuotekuvat/2050006140963_1/wm-xiaomi-m365-pro-pun-laukkukoukku.jpg",
-      "first_seen": "2026-12-09T06:01:11.907915+00:00"
     },
     {
       "shop": "Kärkkäinen",
@@ -19091,6 +19007,18 @@
       "link": "https://www.saastokuoppa.fi/kauneus-ja-terveys/essence-the-nude-edition-eyeshadow-palette-10/p/4059729245854/",
       "img": "https://www.saastokuoppa.fi/storage/product_images/4/listaus_essencethenudeeditioneyeshadow_4059729245854_97df4956518a_1.webp",
       "first_seen": "2026-12-03T07:51:50.071689+00:00"
+    },
+    {
+      "shop": "Kärkkäinen",
+      "category": "Muut",
+      "name": "Unicorn liila penaali",
+      "disc": 50,
+      "sale": 2.5,
+      "reg": 4.99,
+      "inStock": true,
+      "link": "https://www.karkkainen.com/verkkokauppa/unicorn-liila-penaali",
+      "img": "https://img.karkkainen.com/images/e_trim:4/c_pad%2Cf_auto%2Ch_234%2Cq_auto%2Cw_234/v1/tuotekuvat/6416570040324/unicorn-liila-penaali.jpg",
+      "first_seen": "2026-12-10T06:01:11.171805+00:00"
     },
     {
       "shop": "Kärkkäinen",
@@ -19142,18 +19070,6 @@
     },
     {
       "shop": "Kärkkäinen",
-      "category": "Koti & sisustus",
-      "name": "Spiderman pyyhekumit 4kpl/pkt",
-      "disc": 50,
-      "sale": 2.5,
-      "reg": 4.99,
-      "inStock": true,
-      "link": "https://www.karkkainen.com/verkkokauppa/spiderman-pyyhekumit-4kpl-pkt",
-      "img": "https://img.karkkainen.com/images/e_trim:4/c_pad%2Cf_auto%2Ch_234%2Cq_auto%2Cw_234/v1/tuotekuvat/5903235668913/spiderman-pyyhekumit-4kpl-pkt.jpg",
-      "first_seen": "2026-12-09T06:01:11.907915+00:00"
-    },
-    {
-      "shop": "Kärkkäinen",
       "category": "Muut",
       "name": "Deluxebase Wild Stationery Unicorn kirjoitussetti",
       "disc": 50,
@@ -19163,6 +19079,18 @@
       "link": "https://www.karkkainen.com/verkkokauppa/deluxebase-wild-stationery-unicorn-kirjoitussetti",
       "img": "https://img.karkkainen.com/images/e_trim:4/c_pad%2Cf_auto%2Ch_234%2Cq_auto%2Cw_234/v1/tuotekuvat/5055727550555/deluxebase-unicorn-kirjoitussetti.jpg",
       "first_seen": "2026-12-08T06:24:42.257386+00:00"
+    },
+    {
+      "shop": "Kärkkäinen",
+      "category": "Koti & sisustus",
+      "name": "Spiderman pyyhekumit 4kpl/pkt",
+      "disc": 50,
+      "sale": 2.5,
+      "reg": 4.99,
+      "inStock": true,
+      "link": "https://www.karkkainen.com/verkkokauppa/spiderman-pyyhekumit-4kpl-pkt",
+      "img": "https://img.karkkainen.com/images/e_trim:4/c_pad%2Cf_auto%2Ch_234%2Cq_auto%2Cw_234/v1/tuotekuvat/5903235668913/spiderman-pyyhekumit-4kpl-pkt.jpg",
+      "first_seen": "2026-12-09T06:01:11.907915+00:00"
     },
     {
       "shop": "Kärkkäinen",
@@ -19227,18 +19155,6 @@
     {
       "shop": "Kärkkäinen",
       "category": "Muut",
-      "name": "Unicorn liila penaali",
-      "disc": 50,
-      "sale": 2.5,
-      "reg": 4.99,
-      "inStock": true,
-      "link": "https://www.karkkainen.com/verkkokauppa/unicorn-liila-penaali",
-      "img": "https://img.karkkainen.com/images/e_trim:4/c_pad%2Cf_auto%2Ch_234%2Cq_auto%2Cw_234/v1/tuotekuvat/6416570040324/unicorn-liila-penaali.jpg",
-      "first_seen": "2026-12-10T06:01:11.171805+00:00"
-    },
-    {
-      "shop": "Kärkkäinen",
-      "category": "Muut",
       "name": "Deluxebase Wild Stationery Set- Saturn kirjoitussetti",
       "disc": 50,
       "sale": 2.5,
@@ -19287,78 +19203,6 @@
     {
       "shop": "Kärkkäinen",
       "category": "Muut",
-      "name": "Deluxebase Wild Stationery Sea Turtle kirjoitussetti",
-      "disc": 50,
-      "sale": 2.5,
-      "reg": 4.99,
-      "inStock": true,
-      "link": "https://www.karkkainen.com/verkkokauppa/deluxebase-wild-stationery-sea-turtle-kirjoitussetti",
-      "img": "https://img.karkkainen.com/images/e_trim:4/c_pad%2Cf_auto%2Ch_234%2Cq_auto%2Cw_234/v1/tuotekuvat/5055727546411/deluxebase-sea-turtle-kirjoitussetti.jpg",
-      "first_seen": "2026-12-10T06:01:11.171805+00:00"
-    },
-    {
-      "shop": "Kärkkäinen",
-      "category": "Muut",
-      "name": "Deluxebase Wild Stationery Parrot kirjoitussetti",
-      "disc": 50,
-      "sale": 2.5,
-      "reg": 4.99,
-      "inStock": true,
-      "link": "https://www.karkkainen.com/verkkokauppa/deluxebase-wild-stationery-parrot-kirjoitussetti",
-      "img": "https://img.karkkainen.com/images/e_trim:4/c_pad%2Cf_auto%2Ch_234%2Cq_auto%2Cw_234/v1/tuotekuvat/5055727546343/deluxebase-parrot-kirjoitussetti.jpg",
-      "first_seen": "2026-12-10T06:01:11.171805+00:00"
-    },
-    {
-      "shop": "Kärkkäinen",
-      "category": "Muut",
-      "name": "Deluxebase Wild Stationery Set Pig kirjoitussetti",
-      "disc": 50,
-      "sale": 2.5,
-      "reg": 4.99,
-      "inStock": true,
-      "link": "https://www.karkkainen.com/verkkokauppa/deluxebase-wild-stationery-set-pig-kirjoitussetti",
-      "img": "https://img.karkkainen.com/images/e_trim:4/c_pad%2Cf_auto%2Ch_234%2Cq_auto%2Cw_234/v1/tuotekuvat/5055727546459/deluxebase-set--pig-kirjoitussetti.jpg",
-      "first_seen": "2026-12-10T06:01:11.171805+00:00"
-    },
-    {
-      "shop": "Kärkkäinen",
-      "category": "Muut",
-      "name": "Deluxebase Wild Stationery Giraffe kirjoitussetti",
-      "disc": 50,
-      "sale": 2.5,
-      "reg": 4.99,
-      "inStock": true,
-      "link": "https://www.karkkainen.com/verkkokauppa/deluxebase-wild-stationery-giraffe-kirjoitussetti",
-      "img": "https://img.karkkainen.com/images/e_trim:4/c_pad%2Cf_auto%2Ch_234%2Cq_auto%2Cw_234/v1/tuotekuvat/5055727546244/deluxebase-giraffe-kirjoitussetti.jpg",
-      "first_seen": "2026-12-10T06:01:11.171805+00:00"
-    },
-    {
-      "shop": "Kärkkäinen",
-      "category": "Muut",
-      "name": "Deluxebase Wild Stationery Dolphin kirjoitussetti",
-      "disc": 50,
-      "sale": 2.5,
-      "reg": 4.99,
-      "inStock": true,
-      "link": "https://www.karkkainen.com/verkkokauppa/deluxebase-wild-stationery-dolphin-kirjoitussetti",
-      "img": "https://img.karkkainen.com/images/e_trim:4/c_pad%2Cf_auto%2Ch_234%2Cq_auto%2Cw_234/v1/tuotekuvat/5055727546398/deluxebase-dolphin-kirjoitussetti.jpg",
-      "first_seen": "2026-12-10T06:01:11.171805+00:00"
-    },
-    {
-      "shop": "Kärkkäinen",
-      "category": "Muut",
-      "name": "Deluxebase Wild Stationery Zebra kirjoitussetti",
-      "disc": 50,
-      "sale": 2.5,
-      "reg": 4.99,
-      "inStock": true,
-      "link": "https://www.karkkainen.com/verkkokauppa/deluxebase-wild-stationery-zebra-kirjoitussetti",
-      "img": "https://img.karkkainen.com/images/e_trim:4/c_pad%2Cf_auto%2Ch_234%2Cq_auto%2Cw_234/v1/tuotekuvat/5055727546251/deluxebase-zebra-kirjoitussetti.jpg",
-      "first_seen": "2026-12-10T06:01:11.171805+00:00"
-    },
-    {
-      "shop": "Kärkkäinen",
-      "category": "Muut",
       "name": "Deluxebase Wild Stationery Lion kirjoitussetti",
       "disc": 50,
       "sale": 2.5,
@@ -19366,18 +19210,6 @@
       "inStock": true,
       "link": "https://www.karkkainen.com/verkkokauppa/deluxebase-wild-stationery-lion-kirjoitussetti",
       "img": "https://img.karkkainen.com/images/e_trim:4/c_pad%2Cf_auto%2Ch_234%2Cq_auto%2Cw_234/v1/tuotekuvat/5055727546275/deluxebase-lion-kirjoitussetti.jpg",
-      "first_seen": "2026-12-10T06:01:11.171805+00:00"
-    },
-    {
-      "shop": "Kärkkäinen",
-      "category": "Muut",
-      "name": "Deluxebase Wild Stationery Set Panda kirjoitussetti",
-      "disc": 50,
-      "sale": 2.5,
-      "reg": 4.99,
-      "inStock": true,
-      "link": "https://www.karkkainen.com/verkkokauppa/deluxebase-wild-stationery-set-panda-kirjoitussetti",
-      "img": "https://img.karkkainen.com/images/e_trim:4/c_pad%2Cf_auto%2Ch_234%2Cq_auto%2Cw_234/v1/tuotekuvat/5055727546374/deluxebase-set--panda-kirjoitussetti.jpg",
       "first_seen": "2026-12-10T06:01:11.171805+00:00"
     },
     {
@@ -19501,30 +19333,6 @@
       "first_seen": "2026-12-03T07:51:50.071689+00:00"
     },
     {
-      "shop": "Kärkkäinen",
-      "category": "Muut",
-      "name": "Patifix 200x45cm sisustuskalvo",
-      "disc": 50,
-      "sale": 2.65,
-      "reg": 5.3,
-      "inStock": true,
-      "link": "https://www.karkkainen.com/verkkokauppa/patifix-200x45cm-sisustuskalvo-p52911997268",
-      "img": "https://img.karkkainen.com/images/e_trim:4/c_pad%2Cf_auto%2Ch_234%2Cq_auto%2Cw_234/v1/tuotekuvat/8712187021083/patifix-24-5205-kuvio-200x45-sis-kalvo.jpg",
-      "first_seen": "2026-12-10T06:01:11.171805+00:00"
-    },
-    {
-      "shop": "Kärkkäinen",
-      "category": "Muut",
-      "name": "Lovely Bow On Top 3g luomiväri",
-      "disc": 50,
-      "sale": 2.67,
-      "reg": 5.34,
-      "inStock": true,
-      "link": "https://www.karkkainen.com/verkkokauppa/lovely-bow-on-top-3g-luomivari",
-      "img": "https://img.karkkainen.com/images/e_trim:4/c_pad%2Cf_auto%2Ch_234%2Cq_auto%2Cw_234/v1/tuotekuvat/5905309917415/lovely-bow-on-top-03-3g-luomivari.jpg",
-      "first_seen": "2026-12-10T06:01:11.171805+00:00"
-    },
-    {
       "shop": "EMC24",
       "category": "Auto & moto",
       "name": "NGK SYTYTYSTULPPA BPR6ES-11",
@@ -19544,9 +19352,21 @@
       "sale": 2.7,
       "reg": 5.39,
       "inStock": true,
-      "link": "https://www.karkkainen.com/verkkokauppa/patifix-200x45cm-puukalvo-p52911997259",
-      "img": "https://img.karkkainen.com/images/e_trim:4/c_pad%2Cf_auto%2Ch_234%2Cq_auto%2Cw_234/v1/tuotekuvat/8712187024329/patifix-22-3510-sinisavy-200x45-puukalvo.jpg",
-      "first_seen": "2026-12-09T06:01:11.907915+00:00"
+      "link": "https://www.karkkainen.com/verkkokauppa/patifix-200x45cm-puukalvo-p52911997278",
+      "img": "https://img.karkkainen.com/images/e_trim:4/c_pad%2Cf_auto%2Ch_234%2Cq_auto%2Cw_234/v1/tuotekuvat/8712187022950/patifix-22-3410-var-manty-200x45-puukalv.jpg",
+      "first_seen": "2026-12-10T16:01:11.305201+00:00"
+    },
+    {
+      "shop": "Kärkkäinen",
+      "category": "Muut",
+      "name": "Patifix 200x45cm sisustuskalvo",
+      "disc": 50,
+      "sale": 2.7,
+      "reg": 5.39,
+      "inStock": true,
+      "link": "https://www.karkkainen.com/verkkokauppa/patifix-200x45cm-sisustuskalvo-p52911997277",
+      "img": "https://img.karkkainen.com/images/e_trim:4/c_pad%2Cf_auto%2Ch_234%2Cq_auto%2Cw_234/v1/tuotekuvat/8712187024138/patifix-24-5035-hopeakuv-200x45-sis-kalv.jpg",
+      "first_seen": "2026-12-10T16:01:11.305201+00:00"
     },
     {
       "shop": "Kärkkäinen",
@@ -19802,18 +19622,6 @@
     },
     {
       "shop": "Kärkkäinen",
-      "category": "Muut",
-      "name": "Artist pouring setti",
-      "disc": 50,
-      "sale": 3.0,
-      "reg": 5.99,
-      "inStock": true,
-      "link": "https://www.karkkainen.com/verkkokauppa/artist-pouring-setti-p1694789354912914",
-      "img": "https://img.karkkainen.com/images/e_trim:4/c_pad%2Cf_auto%2Ch_234%2Cq_auto%2Cw_234/v1/tuotekuvat/8720573022897/artist-110731210-pouring-setti.jpg",
-      "first_seen": "2026-12-10T06:01:11.171805+00:00"
-    },
-    {
-      "shop": "Kärkkäinen",
       "category": "Kauneus & terveys",
       "name": "TOPModel BEAUTY and ME pehmeä hiuspanta",
       "disc": 50,
@@ -19823,6 +19631,30 @@
       "link": "https://www.karkkainen.com/verkkokauppa/topmodel-beauty-and-me-pehmea-hiuspanta-p1694789347713535",
       "img": "https://img.karkkainen.com/images/e_trim:4/c_pad%2Cf_auto%2Ch_234%2Cq_auto%2Cw_234/v1/tuotekuvat/4010070668914_1/topmodel-beauty-0412823-pehmea-hiuspanta.jpg",
       "first_seen": "2026-12-09T06:01:11.907915+00:00"
+    },
+    {
+      "shop": "Kärkkäinen",
+      "category": "Muut",
+      "name": "Jurassic World kirjoitussetti",
+      "disc": 50,
+      "sale": 3.0,
+      "reg": 5.99,
+      "inStock": true,
+      "link": "https://www.karkkainen.com/verkkokauppa/jurassic-world-kirjoitussetti",
+      "img": "https://img.karkkainen.com/images/e_trim:4/c_pad%2Cf_auto%2Ch_234%2Cq_auto%2Cw_234/v1/tuotekuvat/4043946327929/jurassic-world-0212-kirjoitussetti.jpg",
+      "first_seen": "2026-12-10T06:01:11.171805+00:00"
+    },
+    {
+      "shop": "Kärkkäinen",
+      "category": "Muut",
+      "name": "Artist pouring setti",
+      "disc": 50,
+      "sale": 3.0,
+      "reg": 5.99,
+      "inStock": true,
+      "link": "https://www.karkkainen.com/verkkokauppa/artist-pouring-setti-p1694789354912914",
+      "img": "https://img.karkkainen.com/images/e_trim:4/c_pad%2Cf_auto%2Ch_234%2Cq_auto%2Cw_234/v1/tuotekuvat/8720573022897/artist-110731210-pouring-setti.jpg",
+      "first_seen": "2026-12-10T06:01:11.171805+00:00"
     },
     {
       "shop": "Kärkkäinen",
@@ -19838,18 +19670,6 @@
     },
     {
       "shop": "Kärkkäinen",
-      "category": "Muut",
-      "name": "Happy Traveler Karhun siluetti puumagneetti",
-      "disc": 50,
-      "sale": 3.0,
-      "reg": 5.99,
-      "inStock": true,
-      "link": "https://www.karkkainen.com/verkkokauppa/happy-traveler-karhun-siluetti-puumagneetti",
-      "img": "https://img.karkkainen.com/images/e_trim:4/c_pad%2Cf_auto%2Ch_234%2Cq_auto%2Cw_234/v1/tuotekuvat/6430080073122_1/ht-karhun-siluetti-puumagneetti.jpg",
-      "first_seen": "2026-12-09T06:01:11.907915+00:00"
-    },
-    {
-      "shop": "Kärkkäinen",
       "category": "Vaatteet & kengät",
       "name": "Ibero matkalaukkutägi",
       "disc": 50,
@@ -19859,6 +19679,18 @@
       "link": "https://www.karkkainen.com/verkkokauppa/ibero-matkalaukkutagi",
       "img": "https://img.karkkainen.com/images/e_trim:4/c_pad%2Cf_auto%2Ch_234%2Cq_auto%2Cw_234/v1/tuotekuvat/6413890090510/ibero-59051-nimilappu.jpg",
       "first_seen": "2026-12-10T06:01:11.171805+00:00"
+    },
+    {
+      "shop": "Kärkkäinen",
+      "category": "Muut",
+      "name": "Happy Traveler Karhun siluetti puumagneetti",
+      "disc": 50,
+      "sale": 3.0,
+      "reg": 5.99,
+      "inStock": true,
+      "link": "https://www.karkkainen.com/verkkokauppa/happy-traveler-karhun-siluetti-puumagneetti",
+      "img": "https://img.karkkainen.com/images/e_trim:4/c_pad%2Cf_auto%2Ch_234%2Cq_auto%2Cw_234/v1/tuotekuvat/6430080073122_1/ht-karhun-siluetti-puumagneetti.jpg",
+      "first_seen": "2026-12-09T06:01:11.907915+00:00"
     },
     {
       "shop": "Kärkkäinen",
@@ -19887,30 +19719,6 @@
     {
       "shop": "Kärkkäinen",
       "category": "Muut",
-      "name": "Jurassic World kirjoitussetti",
-      "disc": 50,
-      "sale": 3.0,
-      "reg": 5.99,
-      "inStock": true,
-      "link": "https://www.karkkainen.com/verkkokauppa/jurassic-world-kirjoitussetti",
-      "img": "https://img.karkkainen.com/images/e_trim:4/c_pad%2Cf_auto%2Ch_234%2Cq_auto%2Cw_234/v1/tuotekuvat/4043946327929/jurassic-world-0212-kirjoitussetti.jpg",
-      "first_seen": "2026-12-10T06:01:11.171805+00:00"
-    },
-    {
-      "shop": "Kärkkäinen",
-      "category": "Muut",
-      "name": "3D LiveLife Pictures Baby Red Panda juliste",
-      "disc": 50,
-      "sale": 3.0,
-      "reg": 5.99,
-      "inStock": true,
-      "link": "https://www.karkkainen.com/verkkokauppa/3d-livelife-pictures-baby-red-panda-juliste",
-      "img": "https://img.karkkainen.com/images/e_trim:4/c_pad%2Cf_auto%2Ch_234%2Cq_auto%2Cw_234/v1/tuotekuvat/5055727542796_1/3d-livelife-baby-red-panda-juliste.jpg",
-      "first_seen": "2026-12-10T06:01:11.171805+00:00"
-    },
-    {
-      "shop": "Kärkkäinen",
-      "category": "Muut",
       "name": "Happy Traveler Hirven varjo puumagneetti",
       "disc": 50,
       "sale": 3.0,
@@ -19923,14 +19731,14 @@
     {
       "shop": "Kärkkäinen",
       "category": "Muut",
-      "name": "Goo Jit Zu Meteor Madness Slingers figuuri (lajitelma)",
+      "name": "3D LiveLife Pictures Greener Pastures juliste",
       "disc": 50,
       "sale": 3.0,
       "reg": 5.99,
       "inStock": true,
-      "link": "https://www.karkkainen.com/verkkokauppa/goo-jit-zu-meteor-madness-slingers-figuuri-lajitelma-",
-      "img": "https://img.karkkainen.com/images/e_trim:4/c_pad%2Cf_auto%2Ch_234%2Cq_auto%2Cw_234/v1/tuotekuvat/630996430965_1/goo-jit-zu-meteor-madness-figuurisetti.jpg",
-      "first_seen": "2026-12-09T16:01:08.073985+00:00"
+      "link": "https://www.karkkainen.com/verkkokauppa/3d-livelife-pictures-greener-pastures-juliste",
+      "img": "https://img.karkkainen.com/images/e_trim:4/c_pad%2Cf_auto%2Ch_234%2Cq_auto%2Cw_234/v1/tuotekuvat/5055727534876_1/3d-livelife-greener-pastures-juliste.jpg",
+      "first_seen": "2026-12-10T06:01:11.171805+00:00"
     },
     {
       "shop": "Kärkkäinen",
@@ -19942,18 +19750,6 @@
       "inStock": true,
       "link": "https://www.karkkainen.com/verkkokauppa/robotti-penaali",
       "img": "https://img.karkkainen.com/images/e_trim:4/c_pad%2Cf_auto%2Ch_234%2Cq_auto%2Cw_234/v1/tuotekuvat/6416570039885/robotti-penaali.jpg",
-      "first_seen": "2026-12-10T06:01:11.171805+00:00"
-    },
-    {
-      "shop": "Kärkkäinen",
-      "category": "Muut",
-      "name": "Happy Traveler Poro pompula puumagneetti",
-      "disc": 50,
-      "sale": 3.0,
-      "reg": 5.99,
-      "inStock": true,
-      "link": "https://www.karkkainen.com/verkkokauppa/happy-traveler-poro-pompula-puumagneetti",
-      "img": "https://img.karkkainen.com/images/e_trim:4/c_pad%2Cf_auto%2Ch_234%2Cq_auto%2Cw_234/v1/tuotekuvat/6430080073153_1/ht-poro-pompula-puumagneetti.jpg",
       "first_seen": "2026-12-10T06:01:11.171805+00:00"
     },
     {
@@ -19971,37 +19767,13 @@
     {
       "shop": "Kärkkäinen",
       "category": "Muut",
-      "name": "3D LiveLife Pictures Greener Pastures juliste",
-      "disc": 50,
-      "sale": 3.0,
-      "reg": 5.99,
-      "inStock": true,
-      "link": "https://www.karkkainen.com/verkkokauppa/3d-livelife-pictures-greener-pastures-juliste",
-      "img": "https://img.karkkainen.com/images/e_trim:4/c_pad%2Cf_auto%2Ch_234%2Cq_auto%2Cw_234/v1/tuotekuvat/5055727534876_1/3d-livelife-greener-pastures-juliste.jpg",
-      "first_seen": "2026-12-10T06:01:11.171805+00:00"
-    },
-    {
-      "shop": "Kärkkäinen",
-      "category": "Kauneus & terveys",
-      "name": "AmandaB Furry valkoinen 2 kpl hiussoljet",
-      "disc": 50,
-      "sale": 3.0,
-      "reg": 5.99,
-      "inStock": true,
-      "link": "https://www.karkkainen.com/verkkokauppa/amandab-furry-valkoinen-2-kpl-hiussoljet",
-      "img": "https://img.karkkainen.com/images/e_trim:4/c_pad%2Cf_auto%2Ch_234%2Cq_auto%2Cw_234/v1/tuotekuvat/6420254349337/amandab-furry-valkoinen-2-kpl-hiussoljet.jpg",
-      "first_seen": "2026-12-10T06:01:11.171805+00:00"
-    },
-    {
-      "shop": "Kärkkäinen",
-      "category": "Muut",
       "name": "GeeTee CR-MO lieriötuurna",
       "disc": 50,
       "sale": 3.25,
       "reg": 5.0,
       "inStock": true,
       "link": "https://www.karkkainen.com/verkkokauppa/geetee-cr-mo-lieriotuurna",
-      "img": "https://img.karkkainen.com/images/e_trim:4/c_pad%2Cf_auto%2Ch_234%2Cq_auto%2Cw_234/v1/tuotekuvat/4711200661880/geetee-lieriotuurna-7mm-cr-mo.jpg",
+      "img": "https://img.karkkainen.com/images/e_trim:4/c_pad%2Cf_auto%2Ch_234%2Cq_auto%2Cw_234/v1/tuotekuvat/4711200661866/geetee-lieriotuurna-2mm-cr-mo.jpg",
       "first_seen": "2026-12-09T06:01:11.907915+00:00"
     },
     {
@@ -20139,18 +19911,6 @@
     {
       "shop": "Kärkkäinen",
       "category": "Muut",
-      "name": "Bullpadel Frame protector 3kpl kehyssuoja",
-      "disc": 50,
-      "sale": 3.5,
-      "reg": 6.99,
-      "inStock": true,
-      "link": "https://www.karkkainen.com/verkkokauppa/bullpadel-frame-protector-3kpl-kehyssuoja",
-      "img": "https://img.karkkainen.com/images/e_trim:4/c_pad%2Cf_auto%2Ch_234%2Cq_auto%2Cw_234/v1/tuotekuvat/8432959175539/bullpadel-frame-protector-kehyssuoja.jpg",
-      "first_seen": "2026-12-10T06:01:11.171805+00:00"
-    },
-    {
-      "shop": "Kärkkäinen",
-      "category": "Muut",
       "name": "VMC Resin Octps 2 kpl värikoukku",
       "disc": 50,
       "sale": 3.5,
@@ -20163,13 +19923,13 @@
     {
       "shop": "Kärkkäinen",
       "category": "Muut",
-      "name": "Organic Mimi 100ml After sun voide",
+      "name": "Bullpadel Frame protector 3kpl kehyssuoja",
       "disc": 50,
       "sale": 3.5,
       "reg": 6.99,
       "inStock": true,
-      "link": "https://www.karkkainen.com/verkkokauppa/organic-mimi-100ml-after-sun-voide",
-      "img": "https://img.karkkainen.com/images/e_trim:4/c_pad%2Cf_auto%2Ch_234%2Cq_auto%2Cw_234/v1/tuotekuvat/08606032064250/organic-mimi-100ml-after-sun-voide.jpg",
+      "link": "https://www.karkkainen.com/verkkokauppa/bullpadel-frame-protector-3kpl-kehyssuoja",
+      "img": "https://img.karkkainen.com/images/e_trim:4/c_pad%2Cf_auto%2Ch_234%2Cq_auto%2Cw_234/v1/tuotekuvat/8432959175539/bullpadel-frame-protector-kehyssuoja.jpg",
       "first_seen": "2026-12-10T06:01:11.171805+00:00"
     },
     {
@@ -20354,18 +20114,6 @@
     },
     {
       "shop": "Outlet PC",
-      "category": "Elektroniikka",
-      "name": "Pakkaus Goodies BBQ Crocodile Puffs Uunissa paistetut maissisnacksit 9 x 30 g (Yhteensä 270 g) (Vanh: 18/01/2027)",
-      "disc": 50,
-      "sale": 3.99,
-      "reg": 7.99,
-      "inStock": true,
-      "link": "https://outlet-pc.com/FI/products/pack-goodies-bbq-crocodile-puffs-snacks-de-maiz-horneado-9-x-30-g-total-270-g-cad-18-01-2027",
-      "img": "https://cdn.shopify.com/s/files/1/0680/4219/5247/files/20260921T083429727Z-462.png?v=1790018158&width=240&height=240&pad_color=ffffff",
-      "first_seen": "2026-12-03T18:35:13.278332+00:00"
-    },
-    {
-      "shop": "Outlet PC",
       "category": "Elintarvikkeet",
       "name": "Cesar Kuivaruoka aikuisille koirille, kanaa, lohta ja vihanneksia 1,4 kg (Vanh: 12/06/2027)",
       "disc": 50,
@@ -20470,18 +20218,6 @@
       "inStock": true,
       "link": "https://www.karkkainen.com/verkkokauppa/led-energie-messinki-kohdevalo",
       "img": "https://img.karkkainen.com/images/e_trim:4/c_pad%2Cf_auto%2Ch_234%2Cq_auto%2Cw_234/v1/tuotekuvat/6430039735859/led-energie-mess-kiuasvalo.jpg",
-      "first_seen": "2026-12-10T06:01:11.171805+00:00"
-    },
-    {
-      "shop": "Kärkkäinen",
-      "category": "Muut",
-      "name": "TOPModel soiva 3D taskuvärityskirja",
-      "disc": 50,
-      "sale": 4.0,
-      "reg": 7.99,
-      "inStock": true,
-      "link": "https://www.karkkainen.com/verkkokauppa/topmodel-soiva-3d-taskuvarityskirja-p1694789346068864",
-      "img": "https://img.karkkainen.com/images/e_trim:4/c_pad%2Cf_auto%2Ch_234%2Cq_auto%2Cw_234/v1/tuotekuvat/4010070674922_1/topmodel-0412903-3d-taskuvarityskirja.jpg",
       "first_seen": "2026-12-10T06:01:11.171805+00:00"
     },
     {
@@ -20738,27 +20474,15 @@
     },
     {
       "shop": "Kärkkäinen",
-      "category": "Muut",
-      "name": "Monogram Lilo & Stitch Movie Bag Clip",
+      "category": "Elektroniikka",
+      "name": "Swissten Samsung Galaxy A15/A15 5G kameran linssin suojalasi",
       "disc": 50,
       "sale": 4.5,
       "reg": 8.99,
       "inStock": true,
-      "link": "https://www.karkkainen.com/verkkokauppa/monogram-lilo-stitch-movie-bag-clip",
-      "img": "https://img.karkkainen.com/images/e_trim:4/c_pad%2Cf_auto%2Ch_234%2Cq_auto%2Cw_234/v1/tuotekuvat/77764840609/monogram-lilo-stitch-moviei-bag-clip.jpg",
-      "first_seen": "2026-12-10T06:01:11.171805+00:00"
-    },
-    {
-      "shop": "Kärkkäinen",
-      "category": "Muut",
-      "name": "Villeroy & Boch Organic valkoinen 17,5cm kahvikupin alunen",
-      "disc": 50,
-      "sale": 4.6,
-      "reg": 9.2,
-      "inStock": true,
-      "link": "https://www.karkkainen.com/verkkokauppa/villeroy-boch-organic-valkoinen-17-5cm-kahvikupin-alunen",
-      "img": "https://img.karkkainen.com/images/e_trim:4/c_pad%2Cf_auto%2Ch_234%2Cq_auto%2Cw_234/v1/tuotekuvat/4003686381629_1/v-b-organic-valk-17-5cm-kupin-alunen.jpg",
-      "first_seen": "2026-12-10T06:01:11.171805+00:00"
+      "link": "https://www.karkkainen.com/verkkokauppa/swissten-samsung-galaxy-a15-a15-5g-kameran-linssin-suojalasi",
+      "img": "https://img.karkkainen.com/images/e_trim:4/c_pad%2Cf_auto%2Ch_234%2Cq_auto%2Cw_234/v1/tuotekuvat/8595217486881/swissten-galaxy-a15-a15-5g-linssinsuoja.jpg",
+      "first_seen": "2026-12-10T16:01:11.305201+00:00"
     },
     {
       "shop": "Kärkkäinen",
@@ -20794,18 +20518,6 @@
       "inStock": true,
       "link": "https://www.emc24.fi/tuote/fr-cover-l-stripe",
       "img": "https://www.emc24.fi/wp-content/uploads/2024/01/sym-logo-1000x1000-1-300x300.png",
-      "first_seen": "2026-12-03T07:51:50.071689+00:00"
-    },
-    {
-      "shop": "Säästökuoppa",
-      "category": "Kauneus & terveys",
-      "name": "Biozell Prof Men Muotoilutahna 100ml",
-      "disc": 50,
-      "sale": 4.95,
-      "reg": 9.95,
-      "inStock": true,
-      "link": "https://www.saastokuoppa.fi/kauneus-ja-terveys/biozell-prof-men-muotoilutahna-100ml/p/6414400081653/",
-      "img": "https://www.saastokuoppa.fi/storage/product_images/3/listaus_biozellprofmenmuotoilutahna100ml_6414400081653_f401531122f3_1.webp",
       "first_seen": "2026-12-03T07:51:50.071689+00:00"
     },
     {
@@ -20937,7 +20649,7 @@
       "reg": 9.9,
       "inStock": true,
       "link": "https://www.karkkainen.com/verkkokauppa/viikari-puuhelmet-amparissa",
-      "img": "https://img.karkkainen.com/images/e_trim:4/c_pad%2Cf_auto%2Ch_234%2Cq_auto%2Cw_234/v1/tuotekuvat/6416570035443/viikari-lilan-savyiset-puuhelmet.jpg",
+      "img": "https://img.karkkainen.com/images/e_trim:4/c_pad%2Cf_auto%2Ch_234%2Cq_auto%2Cw_234/v1/tuotekuvat/6416570035436/viikari-varisekoitus-puuhelmet.jpg",
       "first_seen": "2026-12-09T06:01:11.907915+00:00"
     },
     {
@@ -21230,6 +20942,30 @@
     },
     {
       "shop": "Säästökuoppa",
+      "category": "Muut",
+      "name": "Pukin jalat koriste",
+      "disc": 50,
+      "sale": 5.0,
+      "reg": 9.95,
+      "inStock": true,
+      "link": "https://www.saastokuoppa.fi/tuote/pukin-jalat-koriste/p/6410416199849/",
+      "img": "https://www.saastokuoppa.fi/storage/product_images/9/listaus_pukinjalatkoriste_6410416199849_60114ebd10e2_1.webp",
+      "first_seen": "2026-12-10T16:01:11.305201+00:00"
+    },
+    {
+      "shop": "Säästökuoppa",
+      "category": "Muut",
+      "name": "Pukki postilaatikolla 21cm",
+      "disc": 50,
+      "sale": 5.0,
+      "reg": 9.95,
+      "inStock": true,
+      "link": "https://www.saastokuoppa.fi/tuote/pukki-postilaatikolla-21cm/p/8719987724220/",
+      "img": "https://www.saastokuoppa.fi/storage/product_images/0/listaus_pukkipostilaatikolla21cm_8719987724220_c75bed64b41e_1.webp",
+      "first_seen": "2026-12-10T16:01:11.305201+00:00"
+    },
+    {
+      "shop": "Säästökuoppa",
       "category": "Vapaa-aika & urheilu",
       "name": "Särmikkäät helmet täytöpakkaus",
       "disc": 50,
@@ -21291,37 +21027,13 @@
     {
       "shop": "Kärkkäinen",
       "category": "Muut",
-      "name": "Sena Runa: Paperifiligraani",
-      "disc": 50,
-      "sale": 5.0,
-      "reg": 9.99,
-      "inStock": true,
-      "link": "https://www.karkkainen.com/verkkokauppa/sena-runa-paperifiligraani",
-      "img": "https://img.karkkainen.com/images/e_trim:4/c_pad%2Cf_auto%2Ch_234%2Cq_auto%2Cw_234/v1/tuotekuvat/9789523415386/paperifiligraani.jpg",
-      "first_seen": "2026-12-09T06:01:11.907915+00:00"
-    },
-    {
-      "shop": "Kärkkäinen",
-      "category": "Muut",
       "name": "Jasu Sinkki 7 cm 13 g kevyttasuri",
       "disc": 50,
       "sale": 5.0,
       "reg": 10.0,
       "inStock": true,
       "link": "https://www.karkkainen.com/verkkokauppa/jasu-sinkki-7-cm-13-g-kevyttasuri",
-      "img": "https://img.karkkainen.com/images/e_trim:4/c_pad%2Cf_auto%2Ch_234%2Cq_auto%2Cw_234/v1/tuotekuvat/6430079381368/jasu-sinkki-7-cm-13-g-br-kevyttasuri.jpg",
-      "first_seen": "2026-12-10T06:01:11.171805+00:00"
-    },
-    {
-      "shop": "Kärkkäinen",
-      "category": "Muut",
-      "name": "MR.Manu 65 mm 23,9 g tasapaino",
-      "disc": 50,
-      "sale": 5.0,
-      "reg": 10.0,
-      "inStock": true,
-      "link": "https://www.karkkainen.com/verkkokauppa/mr-manu-65-mm-23-9-g-tasapaino",
-      "img": "https://img.karkkainen.com/images/e_trim:4/c_pad%2Cf_auto%2Ch_234%2Cq_auto%2Cw_234/v1/tuotekuvat/6438239039852/mr-manu-65mm-tasapainopilkki-005.jpg",
+      "img": "https://img.karkkainen.com/images/e_trim:4/c_pad%2Cf_auto%2Ch_234%2Cq_auto%2Cw_234/v1/tuotekuvat/6430079381375/jasu-sinkki-7-cm-13-g-bg-kevyttasuri.jpg",
       "first_seen": "2026-12-10T06:01:11.171805+00:00"
     },
     {
@@ -21334,6 +21046,42 @@
       "inStock": true,
       "link": "https://www.karkkainen.com/verkkokauppa/4living-joy-seinahylly",
       "img": "https://img.karkkainen.com/images/e_trim:4/c_pad%2Cf_auto%2Ch_234%2Cq_auto%2Cw_234/v1/tuotekuvat/6410416438313/4living-643831-joy-30x13x20-vpu-seinahyl.jpg",
+      "first_seen": "2026-12-09T06:01:11.907915+00:00"
+    },
+    {
+      "shop": "Kärkkäinen",
+      "category": "Muut",
+      "name": "Sena Runa: Paperifiligraani",
+      "disc": 50,
+      "sale": 5.0,
+      "reg": 9.99,
+      "inStock": true,
+      "link": "https://www.karkkainen.com/verkkokauppa/sena-runa-paperifiligraani",
+      "img": "https://img.karkkainen.com/images/e_trim:4/c_pad%2Cf_auto%2Ch_234%2Cq_auto%2Cw_234/v1/tuotekuvat/9789523415386/paperifiligraani.jpg",
+      "first_seen": "2026-12-09T06:01:11.907915+00:00"
+    },
+    {
+      "shop": "Kärkkäinen",
+      "category": "Muut",
+      "name": "MR.Manu 65 mm 23,9 g tasapaino",
+      "disc": 50,
+      "sale": 5.0,
+      "reg": 10.0,
+      "inStock": true,
+      "link": "https://www.karkkainen.com/verkkokauppa/mr-manu-65-mm-23-9-g-tasapaino",
+      "img": "https://img.karkkainen.com/images/e_trim:4/c_pad%2Cf_auto%2Ch_234%2Cq_auto%2Cw_234/v1/tuotekuvat/6438239039883/mr-manu-65mm-tasapainopilkki-008.jpg",
+      "first_seen": "2026-12-10T06:01:11.171805+00:00"
+    },
+    {
+      "shop": "Kärkkäinen",
+      "category": "Muut",
+      "name": "Crayola puuhakirja Lilo & Stitch",
+      "disc": 50,
+      "sale": 5.0,
+      "reg": 9.99,
+      "inStock": true,
+      "link": "https://www.karkkainen.com/verkkokauppa/crayola-puuhakirja-lilo-stitch",
+      "img": "https://img.karkkainen.com/images/e_trim:4/c_pad%2Cf_auto%2Ch_234%2Cq_auto%2Cw_234/v1/tuotekuvat/071662408657/crayola-lilo-stitch-puuhakirja.jpg",
       "first_seen": "2026-12-09T06:01:11.907915+00:00"
     },
     {
@@ -21370,18 +21118,6 @@
       "inStock": true,
       "link": "https://www.karkkainen.com/verkkokauppa/kelly-fletcher-kirjottu-kissa-ja-muita-kodin-kirjontatoita",
       "img": "https://img.karkkainen.com/images/e_trim:4/c_pad%2Cf_auto%2Ch_234%2Cq_auto%2Cw_234/v1/tuotekuvat/9789518838718/fletcher-kirjottu-kissa-ja-muita-kodin.jpg",
-      "first_seen": "2026-12-09T06:01:11.907915+00:00"
-    },
-    {
-      "shop": "Kärkkäinen",
-      "category": "Muut",
-      "name": "Crayola puuhakirja Lilo & Stitch",
-      "disc": 50,
-      "sale": 5.0,
-      "reg": 9.99,
-      "inStock": true,
-      "link": "https://www.karkkainen.com/verkkokauppa/crayola-puuhakirja-lilo-stitch",
-      "img": "https://img.karkkainen.com/images/e_trim:4/c_pad%2Cf_auto%2Ch_234%2Cq_auto%2Cw_234/v1/tuotekuvat/071662408657/crayola-lilo-stitch-puuhakirja.jpg",
       "first_seen": "2026-12-09T06:01:11.907915+00:00"
     },
     {
@@ -21549,7 +21285,7 @@
       "reg": 84.5,
       "inStock": true,
       "link": "https://www.karkkainen.com/verkkokauppa/milani-keep-it-full-nourishing-tayteloittava-huulikiilto",
-      "img": "https://img.karkkainen.com/images/e_trim:4/c_pad%2Cf_auto%2Ch_234%2Cq_auto%2Cw_234/v1/tuotekuvat/717489590105/milani-lip-plumper-10-huulikiilto.jpg",
+      "img": "https://img.karkkainen.com/images/e_trim:4/c_pad%2Cf_auto%2Ch_234%2Cq_auto%2Cw_234/v1/tuotekuvat/717489590044/milani-lip-plumper-04-huulikiilto.jpg",
       "first_seen": "2026-12-10T06:01:11.171805+00:00"
     },
     {
@@ -21674,6 +21410,18 @@
     },
     {
       "shop": "Kärkkäinen",
+      "category": "Muut",
+      "name": "Patifix 150x45cm ikkunakalvo",
+      "disc": 50,
+      "sale": 5.5,
+      "reg": 10.99,
+      "inStock": true,
+      "link": "https://www.karkkainen.com/verkkokauppa/patifix-150x45cm-ikkunakalvo",
+      "img": "https://img.karkkainen.com/images/e_trim:4/c_pad%2Cf_auto%2Ch_234%2Cq_auto%2Cw_234/v1/tuotekuvat/8712187021830/patifix-35-2905-static-150x45-ikkunakalv.jpg",
+      "first_seen": "2026-12-10T16:01:11.305201+00:00"
+    },
+    {
+      "shop": "Kärkkäinen",
       "category": "Koti & sisustus",
       "name": "Aina Aava kori",
       "disc": 50,
@@ -21683,18 +21431,6 @@
       "link": "https://www.karkkainen.com/verkkokauppa/aina-aava-kori",
       "img": "https://img.karkkainen.com/images/e_trim:4/c_pad%2Cf_auto%2Ch_234%2Cq_auto%2Cw_234/v1/tuotekuvat/6438014245515/aina-aava-18x16-cm-nat-kori.jpg",
       "first_seen": "2026-12-09T06:01:11.907915+00:00"
-    },
-    {
-      "shop": "Kärkkäinen",
-      "category": "Auto & moto",
-      "name": "NGK CR10EK sytytystulppa",
-      "disc": 50,
-      "sale": 5.5,
-      "reg": 10.99,
-      "inStock": true,
-      "link": "https://www.karkkainen.com/verkkokauppa/ngk-cr10ek-sytytystulppa-hehkutulppa",
-      "img": "https://img.karkkainen.com/images/e_trim:4/c_pad%2Cf_auto%2Ch_234%2Cq_auto%2Cw_234/v1/tuotekuvat/087295123607/ngk-cr10ek-sytytystulppa.jpg",
-      "first_seen": "2026-12-10T06:01:11.171805+00:00"
     },
     {
       "shop": "EMC24",
@@ -21719,18 +21455,6 @@
       "link": "https://www.emc24.fi/tuote/s-logo-40mmpoly",
       "img": "https://www.emc24.fi/wp-content/uploads/2024/01/sym-logo-1000x1000-1-300x300.png",
       "first_seen": "2026-12-03T07:51:50.071689+00:00"
-    },
-    {
-      "shop": "Kärkkäinen",
-      "category": "Muut",
-      "name": "Milani Fruit Fetish huuliöljy",
-      "disc": 50,
-      "sale": 5.85,
-      "reg": 975.0,
-      "inStock": true,
-      "link": "https://www.karkkainen.com/verkkokauppa/milani-fruit-fetish-huulioljy",
-      "img": "https://img.karkkainen.com/images/e_trim:4/c_pad%2Cf_auto%2Ch_234%2Cq_auto%2Cw_234/v1/tuotekuvat/717489591034/milani-fruit-fetish-140-huulioljy.jpg",
-      "first_seen": "2026-12-09T06:01:11.907915+00:00"
     },
     {
       "shop": "EMC24",
@@ -21843,18 +21567,6 @@
     {
       "shop": "Kärkkäinen",
       "category": "Muut",
-      "name": "Brainrot Album + 1 foilpack Wave 3 keräilykortit",
-      "disc": 50,
-      "sale": 6.0,
-      "reg": 11.99,
-      "inStock": true,
-      "link": "https://www.karkkainen.com/verkkokauppa/brainrot-album-1-foilpack-wave-3-kerailykortit",
-      "img": "https://img.karkkainen.com/images/e_trim:4/c_pad%2Cf_auto%2Ch_234%2Cq_auto%2Cw_234/v1/tuotekuvat/8056126060574/brainrot-album-1-foilpack-wave-3.jpg",
-      "first_seen": "2026-12-10T06:01:11.171805+00:00"
-    },
-    {
-      "shop": "Kärkkäinen",
-      "category": "Muut",
       "name": "Monster High Monster Pet avaimenperä",
       "disc": 50,
       "sale": 6.0,
@@ -21862,6 +21574,18 @@
       "inStock": true,
       "link": "https://www.karkkainen.com/verkkokauppa/monster-high-monster-pet-avaimenpera",
       "img": "https://img.karkkainen.com/images/e_trim:4/c_pad%2Cf_auto%2Ch_234%2Cq_auto%2Cw_234/v1/tuotekuvat/194735258352_1/monster-high-monster-pet-avaimenpera.jpg",
+      "first_seen": "2026-12-10T06:01:11.171805+00:00"
+    },
+    {
+      "shop": "Kärkkäinen",
+      "category": "Muut",
+      "name": "Brainrot Album + 1 foilpack Wave 3 keräilykortit",
+      "disc": 50,
+      "sale": 6.0,
+      "reg": 11.99,
+      "inStock": true,
+      "link": "https://www.karkkainen.com/verkkokauppa/brainrot-album-1-foilpack-wave-3-kerailykortit",
+      "img": "https://img.karkkainen.com/images/e_trim:4/c_pad%2Cf_auto%2Ch_234%2Cq_auto%2Cw_234/v1/tuotekuvat/8056126060574/brainrot-album-1-foilpack-wave-3.jpg",
       "first_seen": "2026-12-10T06:01:11.171805+00:00"
     },
     {
@@ -22142,18 +21866,6 @@
     },
     {
       "shop": "Kärkkäinen",
-      "category": "Vapaa-aika & urheilu",
-      "name": "Hello Kitty EVA 3D kerhoreppu",
-      "disc": 50,
-      "sale": 6.5,
-      "reg": 12.99,
-      "inStock": true,
-      "link": "https://www.karkkainen.com/verkkokauppa/hello-kitty-eva-3d-kerhoreppu",
-      "img": "https://img.karkkainen.com/images/e_trim:4/c_pad%2Cf_auto%2Ch_234%2Cq_auto%2Cw_234/v1/tuotekuvat/3801030150492_1/hello-kitty-eva-3d-kerhoreppu.jpg",
-      "first_seen": "2026-12-09T06:01:11.907915+00:00"
-    },
-    {
-      "shop": "Kärkkäinen",
       "category": "Muut",
       "name": "Crayola Color Wonder Ryhmä Hau",
       "disc": 50,
@@ -22162,6 +21874,18 @@
       "inStock": true,
       "link": "https://www.karkkainen.com/verkkokauppa/crayola-color-wonder-ryhma-hau",
       "img": "https://img.karkkainen.com/images/e_trim:4/c_pad%2Cf_auto%2Ch_234%2Cq_auto%2Cw_234/v1/tuotekuvat/071662028145/crayola-color-ryhma-hau-varityssetti.jpg",
+      "first_seen": "2026-12-09T06:01:11.907915+00:00"
+    },
+    {
+      "shop": "Kärkkäinen",
+      "category": "Vapaa-aika & urheilu",
+      "name": "Hello Kitty EVA 3D kerhoreppu",
+      "disc": 50,
+      "sale": 6.5,
+      "reg": 12.99,
+      "inStock": true,
+      "link": "https://www.karkkainen.com/verkkokauppa/hello-kitty-eva-3d-kerhoreppu",
+      "img": "https://img.karkkainen.com/images/e_trim:4/c_pad%2Cf_auto%2Ch_234%2Cq_auto%2Cw_234/v1/tuotekuvat/3801030150492_1/hello-kitty-eva-3d-kerhoreppu.jpg",
       "first_seen": "2026-12-09T06:01:11.907915+00:00"
     },
     {
@@ -22199,30 +21923,6 @@
       "link": "https://www.karkkainen.com/verkkokauppa/h-s-pituusmitta-p1694789343473436",
       "img": "https://img.karkkainen.com/images/e_trim:4/c_pad%2Cf_auto%2Ch_234%2Cq_auto%2Cw_234/v1/tuotekuvat/8720573421928/h-s-a35860270-140cm-laj-pituusmitta.jpg",
       "first_seen": "2026-12-09T16:01:08.073985+00:00"
-    },
-    {
-      "shop": "Kärkkäinen",
-      "category": "Muut",
-      "name": "Organic Mimi SPF30 100ml aurinkovoide kasvoille ja vartalolle",
-      "disc": 50,
-      "sale": 6.5,
-      "reg": 12.99,
-      "inStock": true,
-      "link": "https://www.karkkainen.com/verkkokauppa/organic-mimi-spf30-100ml-aurinkovoide-kasvoille-ja-vartalolle",
-      "img": "https://img.karkkainen.com/images/e_trim:4/c_pad%2Cf_auto%2Ch_234%2Cq_auto%2Cw_234/v1/tuotekuvat/08606032064229/organic-mimi-spf30-100ml-aurinkovoide.jpg",
-      "first_seen": "2026-12-10T06:01:11.171805+00:00"
-    },
-    {
-      "shop": "Kärkkäinen",
-      "category": "Lelut & pelit",
-      "name": "Breakeez Cakes leikkisetti",
-      "disc": 50,
-      "sale": 6.5,
-      "reg": 12.99,
-      "inStock": true,
-      "link": "https://www.karkkainen.com/verkkokauppa/breakeez-cakes-leikkisetti",
-      "img": "https://img.karkkainen.com/images/e_trim:4/c_pad%2Cf_auto%2Ch_234%2Cq_auto%2Cw_234/v1/tuotekuvat/8421134928206_1/breakeez-cakes-leikkisetti.jpg",
-      "first_seen": "2026-12-10T06:01:11.171805+00:00"
     },
     {
       "shop": "EMC24",
@@ -22269,7 +21969,7 @@
       "reg": 13.1,
       "inStock": true,
       "link": "https://www.karkkainen.com/verkkokauppa/design-letters-ekozen-lasten-muki",
-      "img": "https://img.karkkainen.com/images/e_trim:4/c_pad%2Cf_auto%2Ch_234%2Cq_auto%2Cw_234/v1/tuotekuvat/5710498186807/design-letters-ekozen-p-lasten-muki.jpg",
+      "img": "https://img.karkkainen.com/images/e_trim:4/c_pad%2Cf_auto%2Ch_234%2Cq_auto%2Cw_234/v1/tuotekuvat/5710498186920/design-letters-ekozen-d-lasten-muki.jpg",
       "first_seen": "2026-12-09T06:01:11.907915+00:00"
     },
     {
@@ -22454,6 +22154,18 @@
     },
     {
       "shop": "Kärkkäinen",
+      "category": "Vapaa-aika & urheilu",
+      "name": "Lurjus 7,5 cm 18 g pystypilkki",
+      "disc": 50,
+      "sale": 7.45,
+      "reg": 14.9,
+      "inStock": true,
+      "link": "https://www.karkkainen.com/verkkokauppa/lurjus-7-5-cm-18-g-pystypilkki",
+      "img": "https://img.karkkainen.com/images/e_trim:4/c_pad%2Cf_auto%2Ch_234%2Cq_auto%2Cw_234/v1/tuotekuvat/6430025659916_1/lurjus-7-5cm-hopea-pystypilkki.jpg",
+      "first_seen": "2026-12-10T16:01:11.305201+00:00"
+    },
+    {
+      "shop": "Kärkkäinen",
       "category": "Kauneus & terveys",
       "name": "Together Health B Complex 30 kaps ravintolisä",
       "disc": 50,
@@ -22499,6 +22211,18 @@
       "link": "https://www.karkkainen.com/verkkokauppa/swissten-soft-joy-samsung-galaxy-a14-silikonisuoja",
       "img": "https://img.karkkainen.com/images/e_trim:4/c_pad%2Cf_auto%2Ch_234%2Cq_auto%2Cw_234/v1/tuotekuvat/8595217481169/swissten-sj-galaxy-a14-mu-silikonisuoja.jpg",
       "first_seen": "2026-12-09T06:01:11.907915+00:00"
+    },
+    {
+      "shop": "Kärkkäinen",
+      "category": "Työkalut & rakentaminen",
+      "name": "Swissten Soft Joy Samsung Galaxy A35 silikonisuoja",
+      "disc": 50,
+      "sale": 7.45,
+      "reg": 14.9,
+      "inStock": true,
+      "link": "https://www.karkkainen.com/verkkokauppa/swissten-soft-joy-samsung-galaxy-a35-silikonisuoja-p1694789344989787",
+      "img": "https://img.karkkainen.com/images/e_trim:4/c_pad%2Cf_auto%2Ch_234%2Cq_auto%2Cw_234/v1/tuotekuvat/8595217484580/swissten-sj-galaxy-a35-mu-silikonisuoja.jpg",
+      "first_seen": "2026-12-10T16:01:11.305201+00:00"
     },
     {
       "shop": "Säästökuoppa",
@@ -22586,18 +22310,6 @@
     },
     {
       "shop": "Kärkkäinen",
-      "category": "Elektroniikka",
-      "name": "Swissten Apple iWatch 38-41mm urheiluranneke",
-      "disc": 50,
-      "sale": 7.5,
-      "reg": 14.99,
-      "inStock": true,
-      "link": "https://www.karkkainen.com/verkkokauppa/swissten-apple-iwatch-38-41mm-urheiluranneke",
-      "img": "https://img.karkkainen.com/images/e_trim:4/c_pad%2Cf_auto%2Ch_234%2Cq_auto%2Cw_234/v1/tuotekuvat/8595217485082/swissten-apple-38-41mm-va-mu-sportrannek.jpg",
-      "first_seen": "2026-12-10T06:01:11.171805+00:00"
-    },
-    {
-      "shop": "Kärkkäinen",
       "category": "Kauneus & terveys",
       "name": "L300 Matte Moist Niacinamide Light 60 ml kasvovoide",
       "disc": 50,
@@ -22634,6 +22346,30 @@
     },
     {
       "shop": "Kärkkäinen",
+      "category": "Työkalut & rakentaminen",
+      "name": "Swissten Soft Joy Apple iPhone 15 Plus silikonisuoja",
+      "disc": 50,
+      "sale": 7.5,
+      "reg": 14.99,
+      "inStock": true,
+      "link": "https://www.karkkainen.com/verkkokauppa/swissten-soft-joy-apple-iphone-15-plus-silikonisuoja",
+      "img": "https://img.karkkainen.com/images/e_trim:4/c_pad%2Cf_auto%2Ch_234%2Cq_auto%2Cw_234/v1/tuotekuvat/8595217483309/swissten-soft-joy-iphone-15-plus-mu-suoj.jpg",
+      "first_seen": "2026-12-09T06:01:11.907915+00:00"
+    },
+    {
+      "shop": "Kärkkäinen",
+      "category": "Elektroniikka",
+      "name": "Swissten Apple iPhone 14 suojakuori",
+      "disc": 50,
+      "sale": 7.5,
+      "reg": 14.99,
+      "inStock": true,
+      "link": "https://www.karkkainen.com/verkkokauppa/swissten-apple-iphone-14-suojakuori-1694789347138639",
+      "img": "https://img.karkkainen.com/images/e_trim:4/c_pad%2Cf_auto%2Ch_234%2Cq_auto%2Cw_234/v1/tuotekuvat/8595217480032/swissten-iphone-14-suojakuori-punainen.jpg",
+      "first_seen": "2026-12-10T16:01:11.305201+00:00"
+    },
+    {
+      "shop": "Kärkkäinen",
       "category": "Muut",
       "name": "Taba World Stackers puristeltava squishy (lajitelma)",
       "disc": 50,
@@ -22655,18 +22391,6 @@
       "link": "https://www.karkkainen.com/verkkokauppa/funko-pop-sonic-the-hedgehog---e-123-omega",
       "img": "https://img.karkkainen.com/images/e_trim:4/c_pad%2Cf_auto%2Ch_234%2Cq_auto%2Cw_234/v1/tuotekuvat/889698838511/funko-pop-sonic-e-123-omega.jpg",
       "first_seen": "2026-12-10T06:01:11.171805+00:00"
-    },
-    {
-      "shop": "Kärkkäinen",
-      "category": "Työkalut & rakentaminen",
-      "name": "Swissten Soft Joy Apple iPhone 15 Plus silikonisuoja",
-      "disc": 50,
-      "sale": 7.5,
-      "reg": 14.99,
-      "inStock": true,
-      "link": "https://www.karkkainen.com/verkkokauppa/swissten-soft-joy-apple-iphone-15-plus-silikonisuoja",
-      "img": "https://img.karkkainen.com/images/e_trim:4/c_pad%2Cf_auto%2Ch_234%2Cq_auto%2Cw_234/v1/tuotekuvat/8595217483309/swissten-soft-joy-iphone-15-plus-mu-suoj.jpg",
-      "first_seen": "2026-12-09T06:01:11.907915+00:00"
     },
     {
       "shop": "Kärkkäinen",
@@ -22850,18 +22574,6 @@
     },
     {
       "shop": "Kärkkäinen",
-      "category": "Muut",
-      "name": "Hansgrohe pikaliitinsetti käsisuihkuille",
-      "disc": 50,
-      "sale": 8.45,
-      "reg": 16.9,
-      "inStock": true,
-      "link": "https://www.karkkainen.com/verkkokauppa/hansgrohe-pikaliitinsetti-kasisuihkuille",
-      "img": "https://img.karkkainen.com/images/e_trim:4/c_pad%2Cf_auto%2Ch_234%2Cq_auto%2Cw_234/v1/tuotekuvat/4011097116969_1/hansgrohe-pikaliitinsetti-kasisuihkuille.jpg",
-      "first_seen": "2026-12-09T06:01:11.907915+00:00"
-    },
-    {
-      "shop": "Kärkkäinen",
       "category": "Koti & sisustus",
       "name": "Sini Musta biojäteastia 4l",
       "disc": 50,
@@ -22871,30 +22583,6 @@
       "link": "https://www.karkkainen.com/verkkokauppa/sini-musta-biojateastia-4l",
       "img": "https://img.karkkainen.com/images/e_trim:4/c_pad%2Cf_auto%2Ch_234%2Cq_auto%2Cw_234/v1/tuotekuvat/6423800030758/sini-valkoinen-biojateastia-4l.jpg",
       "first_seen": "2026-12-09T16:01:08.073985+00:00"
-    },
-    {
-      "shop": "Kärkkäinen",
-      "category": "Koti & sisustus",
-      "name": "Petsie vaihtoharjat (2 kpl)",
-      "disc": 50,
-      "sale": 8.45,
-      "reg": 16.9,
-      "inStock": true,
-      "link": "https://www.karkkainen.com/verkkokauppa/petsie-vaihtoharjat-2-kpl-",
-      "img": "https://img.karkkainen.com/images/e_trim:4/c_pad%2Cf_auto%2Ch_234%2Cq_auto%2Cw_234/v1/tuotekuvat/8607000428340/petsie-s-vaihtoharjat-2kpl-.jpg",
-      "first_seen": "2026-12-09T16:01:08.073985+00:00"
-    },
-    {
-      "shop": "Kärkkäinen",
-      "category": "Elektroniikka",
-      "name": "Deuter Mesh Sack 5 Papaya-Black säilytyspussi",
-      "disc": 50,
-      "sale": 8.45,
-      "reg": 16.9,
-      "inStock": true,
-      "link": "https://www.karkkainen.com/verkkokauppa/deuter-mesh-sack-5-papaya-black-sailytyspussi",
-      "img": "https://img.karkkainen.com/images/e_trim:4/c_pad%2Cf_auto%2Ch_234%2Cq_auto%2Cw_234/v1/tuotekuvat/4046051108421/deuter-mesh-sack-5-papaya-black.jpg",
-      "first_seen": "2026-12-10T06:01:11.171805+00:00"
     },
     {
       "shop": "Kärkkäinen",
@@ -22919,6 +22607,18 @@
       "link": "https://www.karkkainen.com/verkkokauppa/stranger-things-core-pehmo-lajitelma-",
       "img": "https://img.karkkainen.com/images/e_trim:4/c_pad%2Cf_auto%2Ch_234%2Cq_auto%2Cw_234/v1/tuotekuvat/5710948467555_1/stranger-things-core-pehmo.jpg",
       "first_seen": "2026-12-10T06:01:11.171805+00:00"
+    },
+    {
+      "shop": "Kärkkäinen",
+      "category": "Muut",
+      "name": "WM Xiaomi M365/Pro punainen takalokasuoja",
+      "disc": 50,
+      "sale": 8.5,
+      "reg": 16.99,
+      "inStock": true,
+      "link": "https://www.karkkainen.com/verkkokauppa/wm-xiaomi-m365-pro-punainen-takalokasuoja",
+      "img": "https://img.karkkainen.com/images/e_trim:4/c_pad%2Cf_auto%2Ch_234%2Cq_auto%2Cw_234/v1/tuotekuvat/2050006140628_1/wm-xiaomi-m365-pro-pun-takalokasuoja.jpg",
+      "first_seen": "2026-12-10T16:01:11.305201+00:00"
     },
     {
       "shop": "EMC24",
@@ -22955,18 +22655,6 @@
       "link": "https://www.emc24.fi/tuote/miw-ilmansuodatin-k2145",
       "img": "https://www.emc24.fi/wp-content/uploads/2021/05/264449_1-300x300.jpg",
       "first_seen": "2026-12-03T07:51:50.071689+00:00"
-    },
-    {
-      "shop": "Kärkkäinen",
-      "category": "Muut",
-      "name": "Milani Baked Blush poskipuna",
-      "disc": 50,
-      "sale": 8.95,
-      "reg": 17.9,
-      "inStock": true,
-      "link": "https://www.karkkainen.com/verkkokauppa/milani-baked-blush-poskipuna",
-      "img": "https://img.karkkainen.com/images/e_trim:4/c_pad%2Cf_auto%2Ch_234%2Cq_auto%2Cw_234/v1/tuotekuvat/717489821032/milani-baked-03-berry-amore-poskipun.jpg",
-      "first_seen": "2026-12-09T06:01:11.907915+00:00"
     },
     {
       "shop": "Kärkkäinen",
@@ -23049,7 +22737,7 @@
       "reg": 18.2,
       "inStock": true,
       "link": "https://www.karkkainen.com/verkkokauppa/design-letters-valkoinen-posliinikuppi",
-      "img": "https://img.karkkainen.com/images/e_trim:4/c_pad%2Cf_auto%2Ch_234%2Cq_auto%2Cw_234/v1/tuotekuvat/5710498720261/design-letters-valkoinen-w-posliinikuppi.jpg",
+      "img": "https://img.karkkainen.com/images/e_trim:4/c_pad%2Cf_auto%2Ch_234%2Cq_auto%2Cw_234/v1/tuotekuvat/5710498720049/design-letters-valkoinen-d-posliinikuppi.jpg",
       "first_seen": "2026-12-09T06:01:11.907915+00:00"
     },
     {
@@ -23169,7 +22857,7 @@
       "reg": 16.25,
       "inStock": true,
       "link": "https://www.karkkainen.com/verkkokauppa/milani-gilded-palette-luomivaripaletti",
-      "img": "https://img.karkkainen.com/images/e_trim:4/c_pad%2Cf_auto%2Ch_234%2Cq_auto%2Cw_234/v1/tuotekuvat/717489324106/milani-gilded-lust-light-luomivaripalet.jpg",
+      "img": "https://img.karkkainen.com/images/e_trim:4/c_pad%2Cf_auto%2Ch_234%2Cq_auto%2Cw_234/v1/tuotekuvat/717489324175/milani-gilded-flora-luomivaripaletti.jpg",
       "first_seen": "2026-12-10T06:01:11.171805+00:00"
     },
     {
@@ -23414,6 +23102,30 @@
     },
     {
       "shop": "Kärkkäinen",
+      "category": "Kauneus & terveys",
+      "name": "Beautyblender Play meikkisieni",
+      "disc": 50,
+      "sale": 10.0,
+      "reg": 19.99,
+      "inStock": true,
+      "link": "https://www.karkkainen.com/verkkokauppa/beautyblender-play-meikkisieni",
+      "img": "https://img.karkkainen.com/images/e_trim:4/c_pad%2Cf_auto%2Ch_234%2Cq_auto%2Cw_234/v1/tuotekuvat/815985029034_1/beautyblender-play-meikkisieni.jpg",
+      "first_seen": "2026-12-10T16:01:11.305201+00:00"
+    },
+    {
+      "shop": "Kärkkäinen",
+      "category": "Muut",
+      "name": "Reer Kuu yövalo",
+      "disc": 50,
+      "sale": 10.0,
+      "reg": 19.99,
+      "inStock": true,
+      "link": "https://www.karkkainen.com/verkkokauppa/reer-kuu-yovalo-lamppu",
+      "img": "https://img.karkkainen.com/images/e_trim:4/c_pad%2Cf_auto%2Ch_234%2Cq_auto%2Cw_234/v1/tuotekuvat/4013283521212/reer-kuu-yovalo.jpg",
+      "first_seen": "2026-12-10T06:01:11.171805+00:00"
+    },
+    {
+      "shop": "Kärkkäinen",
       "category": "Muut",
       "name": "Coruu Primadonna kaulakoru",
       "disc": 50,
@@ -23427,6 +23139,18 @@
     {
       "shop": "Kärkkäinen",
       "category": "Muut",
+      "name": "Coruu Muumipeikko korvakorut",
+      "disc": 50,
+      "sale": 10.0,
+      "reg": 19.99,
+      "inStock": true,
+      "link": "https://www.karkkainen.com/verkkokauppa/coruu-muumipeikko-korvakorut",
+      "img": "https://img.karkkainen.com/images/e_trim:4/c_pad%2Cf_auto%2Ch_234%2Cq_auto%2Cw_234/v1/tuotekuvat/6430066310456/coruu-muumipeikko-valk-korvakorut.jpg",
+      "first_seen": "2026-12-10T16:01:11.305201+00:00"
+    },
+    {
+      "shop": "Kärkkäinen",
+      "category": "Muut",
       "name": "Italian Brainrot 5cm figuurisetti",
       "disc": 50,
       "sale": 10.0,
@@ -23434,30 +23158,6 @@
       "inStock": true,
       "link": "https://www.karkkainen.com/verkkokauppa/italian-brainrot-5cm-figuurisetti",
       "img": "https://img.karkkainen.com/images/e_trim:4/c_pad%2Cf_auto%2Ch_234%2Cq_auto%2Cw_234/v1/tuotekuvat/4897014681389/italian-brainrot-5cm-figuurisetti.jpg",
-      "first_seen": "2026-12-10T06:01:11.171805+00:00"
-    },
-    {
-      "shop": "Kärkkäinen",
-      "category": "Elektroniikka",
-      "name": "Swissten Raptor Extreme Hard iPhone XR panssarilasi",
-      "disc": 50,
-      "sale": 10.0,
-      "reg": 19.99,
-      "inStock": true,
-      "link": "https://www.karkkainen.com/verkkokauppa/swissten-raptor-extreme-hard-iphone-xr-panssarilasi",
-      "img": "https://img.karkkainen.com/images/e_trim:4/c_pad%2Cf_auto%2Ch_234%2Cq_auto%2Cw_234/v1/tuotekuvat/8595217481718_1/raptor-iphone-xr-panssarilasi.jpg",
-      "first_seen": "2026-12-10T06:01:11.171805+00:00"
-    },
-    {
-      "shop": "Kärkkäinen",
-      "category": "Muut",
-      "name": "Reer Kuu yövalo",
-      "disc": 50,
-      "sale": 10.0,
-      "reg": 19.99,
-      "inStock": true,
-      "link": "https://www.karkkainen.com/verkkokauppa/reer-kuu-yovalo-lamppu",
-      "img": "https://img.karkkainen.com/images/e_trim:4/c_pad%2Cf_auto%2Ch_234%2Cq_auto%2Cw_234/v1/tuotekuvat/4013283521212/reer-kuu-yovalo.jpg",
       "first_seen": "2026-12-10T06:01:11.171805+00:00"
     },
     {
@@ -23673,7 +23373,7 @@
       "reg": 21.9,
       "inStock": true,
       "link": "https://www.karkkainen.com/verkkokauppa/luhta-home-naava-kylpyhuonematto",
-      "img": "https://img.karkkainen.com/images/e_trim:4/c_pad%2Cf_auto%2Ch_234%2Cq_auto%2Cw_234/v1/tuotekuvat/6413911121759/luhta-naava-50x80-255-ha-kph-matto.jpg",
+      "img": "https://img.karkkainen.com/images/e_trim:4/c_pad%2Cf_auto%2Ch_234%2Cq_auto%2Cw_234/v1/tuotekuvat/6413911121735/luhta-naava-50x80-091-tau-kph-matto.jpg",
       "first_seen": "2026-12-09T06:01:11.907915+00:00"
     },
     {
@@ -23771,18 +23471,6 @@
       "link": "https://www.emc24.fi/tuote/oxford-zero-g-moottoripyoratelineen-nostohaarukat-eteen",
       "img": "https://www.emc24.fi/wp-content/uploads/2023/12/61ade9cad320b7.94514393-300x300.jpg",
       "first_seen": "2026-12-03T07:51:50.071689+00:00"
-    },
-    {
-      "shop": "Kärkkäinen",
-      "category": "Vapaa-aika & urheilu",
-      "name": "Salon Bucket Hat Classic Musta kalastajanhattu",
-      "disc": 50,
-      "sale": 11.45,
-      "reg": 22.9,
-      "inStock": true,
-      "link": "https://www.karkkainen.com/verkkokauppa/salon-bucket-hat-classic-musta-kalastajanhattu",
-      "img": "https://img.karkkainen.com/images/e_trim:4/c_pad%2Cf_auto%2Ch_234%2Cq_auto%2Cw_234/v1/tuotekuvat/6419647046465/salon-bucket-hat-classic-musta-60.jpg",
-      "first_seen": "2026-12-10T06:01:11.171805+00:00"
     },
     {
       "shop": "Kärkkäinen",
@@ -24038,18 +23726,6 @@
     },
     {
       "shop": "Kärkkäinen",
-      "category": "Työkalut & rakentaminen",
-      "name": "GeeTee 1 kg litteävartinen pajavasara",
-      "disc": 50,
-      "sale": 12.45,
-      "reg": 24.9,
-      "inStock": true,
-      "link": "https://www.karkkainen.com/verkkokauppa/geetee-1-kg-litteavartinen-pajavasara",
-      "img": "https://img.karkkainen.com/images/e_trim:4/c_pad%2Cf_auto%2Ch_234%2Cq_auto%2Cw_234/v1/tuotekuvat/4711200655773/geetee-moska-1kg-litteavarsi-27-37-1.jpg",
-      "first_seen": "2026-12-10T06:01:11.171805+00:00"
-    },
-    {
-      "shop": "Kärkkäinen",
       "category": "Muut",
       "name": "Beautyblender The Sweetest Blend Bear Necessities puhdistussetti",
       "disc": 50,
@@ -24146,6 +23822,18 @@
     },
     {
       "shop": "Kärkkäinen",
+      "category": "Elintarvikkeet",
+      "name": "TEHO Valkosuklaa-Vanilja + Mg 14x0,33l palautusjuoma",
+      "disc": 50,
+      "sale": 12.95,
+      "reg": 25.9,
+      "inStock": true,
+      "link": "https://www.karkkainen.com/verkkokauppa/teho-valkosuklaa-vanilja-mg-14x0-33l-palautusjuoma-p1694789349433166",
+      "img": "https://img.karkkainen.com/images/e_trim:4/c_pad%2Cf_auto%2Ch_234%2Cq_auto%2Cw_234/v1/tuotekuvat/2050006430910/outlet-teho-sp-vsuk-va-14x0-33l-pal-juom.jpg",
+      "first_seen": "2026-12-10T06:01:11.171805+00:00"
+    },
+    {
+      "shop": "Kärkkäinen",
       "category": "Muut",
       "name": "Atom XPG LED 5W 300lm ladattava hakuvalo",
       "disc": 50,
@@ -24194,6 +23882,18 @@
     },
     {
       "shop": "Kärkkäinen",
+      "category": "Muut",
+      "name": "Happy Orange Tampere Kotiseutu musta sateenvarjo",
+      "disc": 50,
+      "sale": 12.95,
+      "reg": 25.9,
+      "inStock": true,
+      "link": "https://www.karkkainen.com/verkkokauppa/happy-orange-tampere-kotiseutu-musta-sateenvarjo",
+      "img": "https://img.karkkainen.com/images/e_trim:4/c_pad%2Cf_auto%2Ch_234%2Cq_auto%2Cw_234/v1/tuotekuvat/6430034961147_1/ho-tampere-kotiseutu-musta-sateenvarjo.jpg",
+      "first_seen": "2026-12-09T06:01:11.907915+00:00"
+    },
+    {
+      "shop": "Kärkkäinen",
       "category": "Vaatteet & kengät",
       "name": "4Living Flip kenkäteline",
       "disc": 50,
@@ -24218,15 +23918,15 @@
     },
     {
       "shop": "Kärkkäinen",
-      "category": "Muut",
-      "name": "Happy Orange Tampere Kotiseutu musta sateenvarjo",
+      "category": "Vapaa-aika & urheilu",
+      "name": "Trimm Thermal F makuupussinsuoja",
       "disc": 50,
       "sale": 12.95,
       "reg": 25.9,
       "inStock": true,
-      "link": "https://www.karkkainen.com/verkkokauppa/happy-orange-tampere-kotiseutu-musta-sateenvarjo",
-      "img": "https://img.karkkainen.com/images/e_trim:4/c_pad%2Cf_auto%2Ch_234%2Cq_auto%2Cw_234/v1/tuotekuvat/6430034961147_1/ho-tampere-kotiseutu-musta-sateenvarjo.jpg",
-      "first_seen": "2026-12-09T06:01:11.907915+00:00"
+      "link": "https://www.karkkainen.com/verkkokauppa/trimm-thermal-f-makuupussinsuoja",
+      "img": "https://img.karkkainen.com/images/e_trim:4/c_pad%2Cf_auto%2Ch_234%2Cq_auto%2Cw_234/v1/tuotekuvat/8595225527880_1/trimm-thermal-f-makuupussinsuoja.jpg",
+      "first_seen": "2026-12-10T06:01:11.171805+00:00"
     },
     {
       "shop": "Kärkkäinen",
@@ -24238,30 +23938,6 @@
       "inStock": true,
       "link": "https://www.karkkainen.com/verkkokauppa/finbullet-90-600mm-putkiavain",
       "img": "https://img.karkkainen.com/images/e_trim:4/c_pad%2Cf_auto%2Ch_234%2Cq_auto%2Cw_234/v1/tuotekuvat/6438152043189_1/fb-90-600mm-putkiavain.jpg",
-      "first_seen": "2026-12-10T06:01:11.171805+00:00"
-    },
-    {
-      "shop": "Kärkkäinen",
-      "category": "Elintarvikkeet",
-      "name": "TEHO Valkosuklaa-Vanilja + Mg 14x0,33l palautusjuoma",
-      "disc": 50,
-      "sale": 12.95,
-      "reg": 25.9,
-      "inStock": true,
-      "link": "https://www.karkkainen.com/verkkokauppa/teho-valkosuklaa-vanilja-mg-14x0-33l-palautusjuoma-p1694789349433166",
-      "img": "https://img.karkkainen.com/images/e_trim:4/c_pad%2Cf_auto%2Ch_234%2Cq_auto%2Cw_234/v1/tuotekuvat/2050006430910/outlet-teho-sp-vsuk-va-14x0-33l-pal-juom.jpg",
-      "first_seen": "2026-12-10T06:01:11.171805+00:00"
-    },
-    {
-      "shop": "Kärkkäinen",
-      "category": "Vapaa-aika & urheilu",
-      "name": "Trimm Thermal F makuupussinsuoja",
-      "disc": 50,
-      "sale": 12.95,
-      "reg": 25.9,
-      "inStock": true,
-      "link": "https://www.karkkainen.com/verkkokauppa/trimm-thermal-f-makuupussinsuoja",
-      "img": "https://img.karkkainen.com/images/e_trim:4/c_pad%2Cf_auto%2Ch_234%2Cq_auto%2Cw_234/v1/tuotekuvat/8595225527880_1/trimm-thermal-f-makuupussinsuoja.jpg",
       "first_seen": "2026-12-10T06:01:11.171805+00:00"
     },
     {
@@ -24590,18 +24266,6 @@
     },
     {
       "shop": "Kärkkäinen",
-      "category": "Piha & puutarha",
-      "name": "Easy Camp Double White hyttysverkko",
-      "disc": 50,
-      "sale": 14.95,
-      "reg": 29.9,
-      "inStock": true,
-      "link": "https://www.karkkainen.com/verkkokauppa/easy-camp-double-white-hyttysverkko",
-      "img": "https://img.karkkainen.com/images/e_trim:4/c_pad%2Cf_auto%2Ch_234%2Cq_auto%2Cw_234/v1/tuotekuvat/5709388155221_1/easy-camp-double-white-hyttysverkko.jpg",
-      "first_seen": "2026-12-10T06:01:11.171805+00:00"
-    },
-    {
-      "shop": "Kärkkäinen",
       "category": "Muut",
       "name": "Deuter Light drypack 30 graphite kuivapussi",
       "disc": 50,
@@ -24611,42 +24275,6 @@
       "link": "https://www.karkkainen.com/verkkokauppa/deuter-light-drypack-30-graphite-kuivapussi",
       "img": "https://img.karkkainen.com/images/e_trim:4/c_pad%2Cf_auto%2Ch_234%2Cq_auto%2Cw_234/v1/tuotekuvat/4046051108407/deuter-light-drypack-30-graphite.jpg",
       "first_seen": "2026-12-09T16:01:08.073985+00:00"
-    },
-    {
-      "shop": "Kärkkäinen",
-      "category": "Muut",
-      "name": "Figure'd Art numeromaalaus  King of Dance",
-      "disc": 50,
-      "sale": 14.95,
-      "reg": 29.9,
-      "inStock": true,
-      "link": "https://www.karkkainen.com/verkkokauppa/figure-d-art-numeromaalaus-king-of-dance",
-      "img": "https://img.karkkainen.com/images/e_trim:4/c_pad%2Cf_auto%2Ch_234%2Cq_auto%2Cw_234/v1/tuotekuvat/3666624118704/numeromaalaus-kehyst-king-of-dance.jpg",
-      "first_seen": "2026-12-09T16:01:08.073985+00:00"
-    },
-    {
-      "shop": "Kärkkäinen",
-      "category": "Muut",
-      "name": "Speedo Hydropure Optical uimalasit",
-      "disc": 50,
-      "sale": 14.95,
-      "reg": 29.9,
-      "inStock": true,
-      "link": "https://www.karkkainen.com/verkkokauppa/speedo-hydropure-optical-uimalasit",
-      "img": "https://img.karkkainen.com/images/e_trim:4/c_pad%2Cf_auto%2Ch_234%2Cq_auto%2Cw_234/v1/tuotekuvat/5053744585376/speedo-hydropure-optical-uimalasi-5.jpg",
-      "first_seen": "2026-12-10T06:01:11.171805+00:00"
-    },
-    {
-      "shop": "Kärkkäinen",
-      "category": "Muut",
-      "name": "Figure'd Art numeromaalaus  Reggae Street",
-      "disc": 50,
-      "sale": 14.95,
-      "reg": 29.9,
-      "inStock": true,
-      "link": "https://www.karkkainen.com/verkkokauppa/figure-d-art-numeromaalaus-reggae-street",
-      "img": "https://img.karkkainen.com/images/e_trim:4/c_pad%2Cf_auto%2Ch_234%2Cq_auto%2Cw_234/v1/tuotekuvat/3666624115567/numeromaalaus-kehyst-reggae-street.jpg",
-      "first_seen": "2026-12-10T06:01:11.171805+00:00"
     },
     {
       "shop": "Outlet PC",
@@ -24901,18 +24529,6 @@
       "first_seen": "2026-12-03T07:51:50.071689+00:00"
     },
     {
-      "shop": "Kärkkäinen",
-      "category": "Koti & sisustus",
-      "name": "Villeroy & Boch Rose Garden 29cm lautanen",
-      "disc": 50,
-      "sale": 16.2,
-      "reg": 32.4,
-      "inStock": true,
-      "link": "https://www.karkkainen.com/verkkokauppa/villeroy-boch-rose-garden-29cm-lautanen",
-      "img": "https://img.karkkainen.com/images/e_trim:4/c_pad%2Cf_auto%2Ch_234%2Cq_auto%2Cw_234/v1/tuotekuvat/4003686420489_1/v-b-rose-garden-29cm-lautanen.jpg",
-      "first_seen": "2026-12-10T06:01:11.171805+00:00"
-    },
-    {
       "shop": "EMC24",
       "category": "Auto & moto",
       "name": "JT TAKARATAS 51 hampainen JTR251.51SC, Yamaha YZ-F",
@@ -25105,18 +24721,6 @@
       "first_seen": "2026-12-03T07:51:50.071689+00:00"
     },
     {
-      "shop": "Kärkkäinen",
-      "category": "Vapaa-aika & urheilu",
-      "name": "JanSport Superbreak One Graphite Grey reppu",
-      "disc": 50,
-      "sale": 19.0,
-      "reg": 38.0,
-      "inStock": true,
-      "link": "https://www.karkkainen.com/verkkokauppa/jansport-superbreak-one-graphite-grey-reppu",
-      "img": "https://img.karkkainen.com/images/e_trim:4/c_pad%2Cf_auto%2Ch_234%2Cq_auto%2Cw_234/v1/tuotekuvat/196011458036/jansport-superbreak-grey-ek0a5bagn601.jpg",
-      "first_seen": "2026-12-10T06:01:11.171805+00:00"
-    },
-    {
       "shop": "EMC24",
       "category": "Auto & moto",
       "name": "AIR/C. ELEMENT COMP Symphony 50SR",
@@ -25163,6 +24767,30 @@
       "link": "https://www.karkkainen.com/verkkokauppa/salon-bucket-hat-camo-lierihattu",
       "img": "https://img.karkkainen.com/images/e_trim:4/c_pad%2Cf_auto%2Ch_234%2Cq_auto%2Cw_234/v1/tuotekuvat/6419647017861_1/salon-bucket-hat-camo-58-lierihattu.jpg",
       "first_seen": "2026-12-09T06:01:11.907915+00:00"
+    },
+    {
+      "shop": "EMC24",
+      "category": "Auto & moto",
+      "name": "Parts+ SYTYTYSPUOLA, Suzuki 125-800cc/ Yamaha 50-660cc ATV (71-195046, 71-195069)",
+      "disc": 50,
+      "sale": 19.9,
+      "reg": 39.5,
+      "inStock": true,
+      "link": "https://www.emc24.fi/tuote/parts-sytytyspuola-suzuki-125-800cc-yamaha-50-660cc-atv-71-195046-71-195069-2",
+      "img": "https://www.emc24.fi/wp-content/uploads/2026/02/48C-05001-090-300x300.jpg",
+      "first_seen": "2026-12-10T16:01:11.305201+00:00"
+    },
+    {
+      "shop": "EMC24",
+      "category": "Auto & moto",
+      "name": "Parts+ SYTYTYSPUOLA, Suzuki 125-800cc/ Yamaha 50-660cc ATV (71-195046, 71-195069)",
+      "disc": 50,
+      "sale": 19.9,
+      "reg": 39.5,
+      "inStock": true,
+      "link": "https://www.emc24.fi/tuote/parts-sytytyspuola-suzuki-125-800cc-yamaha-50-660cc-atv-71-195046-71-195069",
+      "img": "https://www.emc24.fi/wp-content/uploads/2026/02/48C-05001-120-300x300.jpg",
+      "first_seen": "2026-12-10T16:01:11.305201+00:00"
     },
     {
       "shop": "Motonet",
@@ -25270,30 +24898,6 @@
       "inStock": true,
       "link": "https://www.karkkainen.com/verkkokauppa/uni-pin-18-kpl-kuitukarkikyna-lahjarasiassa",
       "img": "https://img.karkkainen.com/images/e_trim:4/c_pad%2Cf_auto%2Ch_234%2Cq_auto%2Cw_234/v1/tuotekuvat/3296280048666_1/uni-pin-18kpl-kuitukarkikyna-lahjarasia.jpg",
-      "first_seen": "2026-12-10T06:01:11.171805+00:00"
-    },
-    {
-      "shop": "Kärkkäinen",
-      "category": "Muut",
-      "name": "Wave BT125 Bluetooth Handsfree",
-      "disc": 50,
-      "sale": 19.95,
-      "reg": 39.9,
-      "inStock": true,
-      "link": "https://www.karkkainen.com/verkkokauppa/wave-bt125-bluetooth-handsfree",
-      "img": "https://img.karkkainen.com/images/e_trim:4/c_pad%2Cf_auto%2Ch_234%2Cq_auto%2Cw_234/v1/tuotekuvat/6418312150384/wave-bt125-bluetooth-handsfree.jpg",
-      "first_seen": "2026-12-10T06:01:11.171805+00:00"
-    },
-    {
-      "shop": "Kärkkäinen",
-      "category": "Auto & moto",
-      "name": "GP ReCyko B631 Universal USB-akkulaturi",
-      "disc": 50,
-      "sale": 19.98,
-      "reg": 39.95,
-      "inStock": true,
-      "link": "https://www.karkkainen.com/verkkokauppa/gp-recyko-b631-universal-usb-akkulaturi",
-      "img": "https://img.karkkainen.com/images/e_trim:4/c_pad%2Cf_auto%2Ch_234%2Cq_auto%2Cw_234/v1/tuotekuvat/4891199204210_1/gp-recyko-b631-universal-laturi.jpg",
       "first_seen": "2026-12-10T06:01:11.171805+00:00"
     },
     {
@@ -25418,18 +25022,6 @@
     },
     {
       "shop": "Kärkkäinen",
-      "category": "Muut",
-      "name": "Alpenheat Lämpösukan akku",
-      "disc": 50,
-      "sale": 20.95,
-      "reg": 41.9,
-      "inStock": true,
-      "link": "https://www.karkkainen.com/verkkokauppa/alpenheat-lamposukan-akku",
-      "img": "https://img.karkkainen.com/images/e_trim:4/c_pad%2Cf_auto%2Ch_234%2Cq_auto%2Cw_234/v1/tuotekuvat/9120045425277/alpenheat-lamposukan-akku-1kpl.jpg",
-      "first_seen": "2026-12-10T06:01:11.171805+00:00"
-    },
-    {
-      "shop": "Kärkkäinen",
       "category": "Työkalut & rakentaminen",
       "name": "Wave HDMI/USB3/USB-C telakka",
       "disc": 50,
@@ -25439,18 +25031,6 @@
       "link": "https://www.karkkainen.com/verkkokauppa/wave-hdmi-usb3-usb-c-telakka",
       "img": "https://img.karkkainen.com/images/e_trim:4/c_pad%2Cf_auto%2Ch_234%2Cq_auto%2Cw_234/v1/tuotekuvat/6418312139730/wave-usb-c-telakka-hdmi-usb3-usb-c.jpg",
       "first_seen": "2026-12-10T06:01:11.171805+00:00"
-    },
-    {
-      "shop": "EMC24",
-      "category": "Auto & moto",
-      "name": "AllBalls variaattorinakselin LAAKERI-/TIIVISTESARJA 14-1019, BPR – Lynx / Ski-Doo",
-      "disc": 50,
-      "sale": 21.0,
-      "reg": 42.0,
-      "inStock": true,
-      "link": "https://www.emc24.fi/tuote/allballs-variaattorinakselin-laakeri-tiivistesarja-ski-doo-2",
-      "img": "",
-      "first_seen": "2026-12-03T07:51:50.071689+00:00"
     },
     {
       "shop": "EMC24",
@@ -25909,18 +25489,6 @@
       "first_seen": "2026-12-03T07:51:50.071689+00:00"
     },
     {
-      "shop": "Kärkkäinen",
-      "category": "Vapaa-aika & urheilu",
-      "name": "Robens Ori Titanium retkikattila",
-      "disc": 50,
-      "sale": 27.45,
-      "reg": 54.9,
-      "inStock": true,
-      "link": "https://www.karkkainen.com/verkkokauppa/robens-ori-titanium-retkikattila",
-      "img": "https://img.karkkainen.com/images/e_trim:4/c_pad%2Cf_auto%2Ch_234%2Cq_auto%2Cw_234/v1/tuotekuvat/5709388126993_1/robens-ori-titanium-retkikattila.jpg",
-      "first_seen": "2026-12-10T06:01:11.171805+00:00"
-    },
-    {
       "shop": "Säästökuoppa",
       "category": "Työkalut & rakentaminen",
       "name": "Avanto Chest Light Classic Rintavalo",
@@ -26041,16 +25609,16 @@
       "first_seen": "2026-12-03T07:51:50.071689+00:00"
     },
     {
-      "shop": "Power",
-      "category": "Elektroniikka",
-      "name": "Samsung Galaxy S25 Edge Kindsuit -suojakuori, harmaa",
+      "shop": "Kärkkäinen",
+      "category": "Muut",
+      "name": "Pinguin Duo S keittosetti (Teräksinen)",
       "disc": 50,
-      "sale": 29.0,
-      "reg": 59.9,
+      "sale": 28.95,
+      "reg": 57.9,
       "inStock": true,
-      "link": "https://www.power.fi/puhelimet-ja-kamerat/puhelintarvikkeet/suojakuoret-ja-suojakotelot/suojakuoret/samsung-galaxy-s25-edge-kindsuit-suojakuori-harmaa/p-4074858",
-      "img": "https://media.power-cdn.net/images/h-e00b714aed28998ab3500b51c58df181/products/4074858/4074858_7_300x300_t_g.webp",
-      "first_seen": "2026-12-09T16:01:08.073985+00:00"
+      "link": "https://www.karkkainen.com/verkkokauppa/pinguin-duo-s-keittosetti-teraksinen-",
+      "img": "https://img.karkkainen.com/images/e_trim:4/c_pad%2Cf_auto%2Ch_234%2Cq_auto%2Cw_234/v1/tuotekuvat/8593628654288/pinguin-duo-s-keittosetti.jpg",
+      "first_seen": "2026-12-10T16:01:11.305201+00:00"
     },
     {
       "shop": "EMC24",
@@ -26113,6 +25681,18 @@
       "first_seen": "2026-12-09T06:01:11.907915+00:00"
     },
     {
+      "shop": "EMC24",
+      "category": "Työkalut & rakentaminen",
+      "name": "Motrix KATERUUVI-/NASTASARJA japanilaisiin moottoripyöriin",
+      "disc": 50,
+      "sale": 29.9,
+      "reg": 59.9,
+      "inStock": true,
+      "link": "https://www.emc24.fi/tuote/motrix-kateruuvi-nastasarja-japanilaisiin-moottoripyoriin",
+      "img": "https://www.emc24.fi/wp-content/uploads/2023/10/85K-A008-300x210.jpg",
+      "first_seen": "2026-12-10T16:01:11.305201+00:00"
+    },
+    {
       "shop": "Kärkkäinen",
       "category": "Muut",
       "name": "EcoFurn® tammi leikkuulauta",
@@ -26126,6 +25706,18 @@
     },
     {
       "shop": "Kärkkäinen",
+      "category": "Vaatteet & kengät",
+      "name": "Jobe 4 Buckle musta kelluntaliivi",
+      "disc": 50,
+      "sale": 29.95,
+      "reg": 59.9,
+      "inStock": true,
+      "link": "https://www.karkkainen.com/verkkokauppa/jobe-4-buckle-musta-kelluntaliivi",
+      "img": "https://img.karkkainen.com/images/e_trim:4/c_pad%2Cf_auto%2Ch_234%2Cq_auto%2Cw_234/v1/tuotekuvat/8718181286527_1/jobe-4-buckle-kelluntaliivi-must-s.jpg",
+      "first_seen": "2026-12-10T16:01:11.305201+00:00"
+    },
+    {
+      "shop": "Kärkkäinen",
       "category": "Auto & moto",
       "name": "Cellularline Selfie Compact 12\" LED-rengasvalo",
       "disc": 50,
@@ -26135,6 +25727,18 @@
       "link": "https://www.karkkainen.com/verkkokauppa/cellularline-selfie-compact-12-led-rengasvalo-rengasvalo",
       "img": "https://img.karkkainen.com/images/e_trim:4/c_pad%2Cf_auto%2Ch_234%2Cq_auto%2Cw_234/v1/tuotekuvat/8018080426179_1/cellularline-compact-bt-selfie-valo.jpg",
       "first_seen": "2026-12-10T06:01:11.171805+00:00"
+    },
+    {
+      "shop": "Kärkkäinen",
+      "category": "Lelut & pelit",
+      "name": "PS5 Digital Sterling Silver vaihtokuoret",
+      "disc": 50,
+      "sale": 29.95,
+      "reg": 59.9,
+      "inStock": true,
+      "link": "https://www.karkkainen.com/verkkokauppa/ps5-digital-sterling-silver-vaihtokuoret",
+      "img": "https://img.karkkainen.com/images/e_trim:4/c_pad%2Cf_auto%2Ch_234%2Cq_auto%2Cw_234/v1/tuotekuvat/711719577874_1/ps5-digital-cover-sterling-silver-c-ch-.jpg",
+      "first_seen": "2026-12-10T16:01:11.305201+00:00"
     },
     {
       "shop": "Kärkkäinen",
@@ -26473,18 +26077,6 @@
       "first_seen": "2026-12-09T06:01:11.907915+00:00"
     },
     {
-      "shop": "Kärkkäinen",
-      "category": "Piha & puutarha",
-      "name": "Crewsaver koiran kelluntaliivi",
-      "disc": 50,
-      "sale": 34.95,
-      "reg": 69.9,
-      "inStock": true,
-      "link": "https://www.karkkainen.com/verkkokauppa/crewsaver-koiran-kelluntaliivi-pelastusliivi",
-      "img": "https://img.karkkainen.com/images/e_trim:4/c_pad%2Cf_auto%2Ch_234%2Cq_auto%2Cw_234/v1/tuotekuvat/5028654999346_1/crewsaver-koiran-kelluntaliivi-m.jpg",
-      "first_seen": "2026-12-10T06:01:11.171805+00:00"
-    },
-    {
       "shop": "Outlet PC",
       "category": "Elintarvikkeet",
       "name": "Pakkaus: Cuca Sardiineja tulisessa kastikkeessa pack 25 x 120g (Yhteensä 3kg) (Vanh: 31/12/2028)",
@@ -26569,6 +26161,18 @@
       "first_seen": "2026-12-03T07:51:50.071689+00:00"
     },
     {
+      "shop": "Kärkkäinen",
+      "category": "Vapaa-aika & urheilu",
+      "name": "Silva Arc Jet S kompassi",
+      "disc": 50,
+      "sale": 37.45,
+      "reg": 74.9,
+      "inStock": true,
+      "link": "https://www.karkkainen.com/verkkokauppa/silva-arc-jet-s-kompassi",
+      "img": "https://img.karkkainen.com/images/e_trim:4/c_pad%2Cf_auto%2Ch_234%2Cq_auto%2Cw_234/v1/tuotekuvat/7318860201592/silva-arc-jet-s-right-kompassi.jpg",
+      "first_seen": "2026-12-10T16:01:11.305201+00:00"
+    },
+    {
       "shop": "EMC24",
       "category": "Elektroniikka",
       "name": "Parts+ Moottorikelkan kaasuttimen KORJAUSSARJA Polaris RMK 800 2003-05",
@@ -26630,18 +26234,6 @@
     },
     {
       "shop": "Kärkkäinen",
-      "category": "Vaatteet & kengät",
-      "name": "Panache Activate naisten kaarelliset urheiluliivit",
-      "disc": 50,
-      "sale": 39.5,
-      "reg": 79.0,
-      "inStock": true,
-      "link": "https://www.karkkainen.com/verkkokauppa/panache-activate-naisten-kaarelliset-urheiluliivit",
-      "img": "https://img.karkkainen.com/images/e_trim:4/c_pad%2Cf_auto%2Ch_234%2Cq_auto%2Cw_234/v1/tuotekuvat/5054383867663/panache-activate-bra-9441b-blk-cha-100-h.jpg",
-      "first_seen": "2026-12-10T06:01:11.171805+00:00"
-    },
-    {
-      "shop": "Kärkkäinen",
       "category": "Muut",
       "name": "Villeroy & Boch Manufacture Rock Home M hurrikaanilyhty",
       "disc": 50,
@@ -26685,7 +26277,7 @@
       "reg": 79.9,
       "inStock": true,
       "link": "https://www.karkkainen.com/verkkokauppa/halti-saime-miesten-tuulitakki",
-      "img": "https://img.karkkainen.com/images/e_trim:4/c_pad%2Cf_auto%2Ch_234%2Cq_auto%2Cw_234/v1/tuotekuvat/6438519775111/halti-saime-wind-jkt-m-065-0543-mmg-xl.jpg",
+      "img": "https://img.karkkainen.com/images/e_trim:4/c_pad%2Cf_auto%2Ch_234%2Cq_auto%2Cw_234/v1/tuotekuvat/6438519775111/halti-saime-wind-jkt-m-065-0543-mmg-m.jpg",
       "first_seen": "2026-12-09T06:01:11.907915+00:00"
     },
     {
@@ -26797,18 +26389,6 @@
       "first_seen": "2026-12-03T07:51:50.071689+00:00"
     },
     {
-      "shop": "Kärkkäinen",
-      "category": "Auto & moto",
-      "name": "Jobe Rumble 1h pinkki vesirengas",
-      "disc": 50,
-      "sale": 42.95,
-      "reg": 85.9,
-      "inStock": true,
-      "link": "https://www.karkkainen.com/verkkokauppa/jobe-rumble-1h-pinkki-vesirengas",
-      "img": "https://img.karkkainen.com/images/e_trim:4/c_pad%2Cf_auto%2Ch_234%2Cq_auto%2Cw_234/v1/tuotekuvat/8718181267564/jobe-rumble-vesirengas-1h-pinkki.jpg",
-      "first_seen": "2026-12-10T06:01:11.171805+00:00"
-    },
-    {
       "shop": "EMC24",
       "category": "Auto & moto",
       "name": "Alkuperäinen VAUHTIPYÖRÄ Aprilia/ Derbi/ Piaggio/ Vespa skootterit",
@@ -26871,13 +26451,13 @@
     {
       "shop": "Kärkkäinen",
       "category": "Muut",
-      "name": "Norma 6.5mm 120GR FMJ 100kpl luoti",
+      "name": "Revell 07452 Schlingmann HLF 20 Varus 4x4 pienoismalli",
       "disc": 50,
       "sale": 44.95,
       "reg": 89.9,
       "inStock": true,
-      "link": "https://www.karkkainen.com/verkkokauppa/norma-6-5mm-120gr-fmj-100kpl-luoti",
-      "img": "https://img.karkkainen.com/images/e_trim:4/c_pad%2Cf_auto%2Ch_234%2Cq_auto%2Cw_234/v1/tuotekuvat/7393923665146/norma-6-5mm-120gr-fmj-100kpl-luoti.jpg",
+      "link": "https://www.karkkainen.com/verkkokauppa/revell-07452-schlingmann-hlf-20-varus-4x4-pienoismalli-paloauto",
+      "img": "https://img.karkkainen.com/images/e_trim:4/c_pad%2Cf_auto%2Ch_234%2Cq_auto%2Cw_234/v1/tuotekuvat/4009803074528/revell-07452-schlingmann-hlf-20.jpg",
       "first_seen": "2026-12-10T06:01:11.171805+00:00"
     },
     {
@@ -26890,30 +26470,6 @@
       "inStock": true,
       "link": "https://www.karkkainen.com/verkkokauppa/peggy-sadetakki-lasten-sadetakki",
       "img": "https://img.karkkainen.com/images/e_trim:4/c_pad%2Cf_auto%2Ch_234%2Cq_auto%2Cw_234/v1/tuotekuvat/7312135892720/jacson-peggy-134-140-keltainen-sadetakki.jpg",
-      "first_seen": "2026-12-10T06:01:11.171805+00:00"
-    },
-    {
-      "shop": "Kärkkäinen",
-      "category": "Muut",
-      "name": "Revell 07452 Schlingmann HLF 20 Varus 4x4 pienoismalli",
-      "disc": 50,
-      "sale": 44.95,
-      "reg": 89.9,
-      "inStock": true,
-      "link": "https://www.karkkainen.com/verkkokauppa/revell-07452-schlingmann-hlf-20-varus-4x4-pienoismalli-paloauto",
-      "img": "https://img.karkkainen.com/images/e_trim:4/c_pad%2Cf_auto%2Ch_234%2Cq_auto%2Cw_234/v1/tuotekuvat/4009803074528/revell-07452-schlingmann-hlf-20.jpg",
-      "first_seen": "2026-12-10T06:01:11.171805+00:00"
-    },
-    {
-      "shop": "Kärkkäinen",
-      "category": "Auto & moto",
-      "name": "Jobe Rumble 1h vihreä vesirengas",
-      "disc": 50,
-      "sale": 44.95,
-      "reg": 89.9,
-      "inStock": true,
-      "link": "https://www.karkkainen.com/verkkokauppa/jobe-rumble-1h-vihrea-vesirengas-vesilelu",
-      "img": "https://img.karkkainen.com/images/e_trim:4/c_pad%2Cf_auto%2Ch_234%2Cq_auto%2Cw_234/v1/tuotekuvat/8718181267571/jobe-rumble-vesirengas-1h-vihrea.jpg",
       "first_seen": "2026-12-10T06:01:11.171805+00:00"
     },
     {
@@ -27081,7 +26637,7 @@
       "reg": 99.9,
       "inStock": true,
       "link": "https://www.karkkainen.com/verkkokauppa/adidas-gazelle-vapaa-ajan-kengat-p1694789357186440",
-      "img": "https://img.karkkainen.com/images/e_trim:4/c_pad%2Cf_auto%2Ch_234%2Cq_auto%2Cw_234/v1/tuotekuvat/4056566345389/adidas-gazelle-shoe-u-bb5476-4.jpg",
+      "img": "https://img.karkkainen.com/images/e_trim:4/c_pad%2Cf_auto%2Ch_234%2Cq_auto%2Cw_234/v1/tuotekuvat/4056566345389/adidas-gazelle-shoe-u-bb5476-4-5.jpg",
       "first_seen": "2026-12-09T06:01:11.907915+00:00"
     },
     {
@@ -27093,7 +26649,7 @@
       "reg": 99.9,
       "inStock": true,
       "link": "https://www.karkkainen.com/verkkokauppa/salon-sailor-hat-waterproof-hattu",
-      "img": "https://img.karkkainen.com/images/e_trim:4/c_pad%2Cf_auto%2Ch_234%2Cq_auto%2Cw_234/v1/tuotekuvat/6419647033465_1/salon-sailor-hat-waterproof-vihrea-59.jpg",
+      "img": "https://img.karkkainen.com/images/e_trim:4/c_pad%2Cf_auto%2Ch_234%2Cq_auto%2Cw_234/v1/tuotekuvat/6419647033465_1/salon-sailor-hat-waterproof-vihrea-62.jpg",
       "first_seen": "2026-12-09T06:01:11.907915+00:00"
     },
     {
@@ -27242,18 +26798,6 @@
     },
     {
       "shop": "Kärkkäinen",
-      "category": "Auto & moto",
-      "name": "Horze Atmos Metallic II  musta ratsastuskypärä",
-      "disc": 50,
-      "sale": 54.5,
-      "reg": 109.0,
-      "inStock": true,
-      "link": "https://www.karkkainen.com/verkkokauppa/horze-atmos-metallic-ii-musta-ratsastuskypara",
-      "img": "https://img.karkkainen.com/images/e_trim:4/c_pad%2Cf_auto%2Ch_234%2Cq_auto%2Cw_234/v1/tuotekuvat/4063634439611/horze-atmos-metallic-ii-kypara-mu-52-54.jpg",
-      "first_seen": "2026-12-09T06:01:11.907915+00:00"
-    },
-    {
-      "shop": "Kärkkäinen",
       "category": "Elektroniikka",
       "name": "Mixx StreamQ langattomat TV-kuulokkeet",
       "disc": 50,
@@ -27287,18 +26831,6 @@
       "link": "https://www.emc24.fi/tuote/drag-specialties-pegs-passanger-footpegs-rubber-18-22-softail-50500609",
       "img": "https://www.emc24.fi/wp-content/uploads/2026/08/16201849-300x300.webp",
       "first_seen": "2026-12-03T07:51:50.071689+00:00"
-    },
-    {
-      "shop": "Kärkkäinen",
-      "category": "Vaatteet & kengät",
-      "name": "Lindstrands Bada ajokäsineet",
-      "disc": 50,
-      "sale": 54.95,
-      "reg": 109.9,
-      "inStock": true,
-      "link": "https://www.karkkainen.com/verkkokauppa/lindstrands-bada-ajokasineet",
-      "img": "https://img.karkkainen.com/images/e_trim:4/c_pad%2Cf_auto%2Ch_234%2Cq_auto%2Cw_234/v1/tuotekuvat/6438235204681_1/lindstrands-bada-musta-kasineet-13.jpg",
-      "first_seen": "2026-12-09T06:01:11.907915+00:00"
     },
     {
       "shop": "Outlet PC",
@@ -27362,15 +26894,15 @@
     },
     {
       "shop": "Kärkkäinen",
-      "category": "Muut",
-      "name": "Scott Fury Snow Cross orange/enhancer red chrome ajolasit",
+      "category": "Auto & moto",
+      "name": "Spinera Delta 54 1-hengen kolmiovetorengas setti",
       "disc": 50,
       "sale": 59.5,
       "reg": 119.0,
       "inStock": true,
-      "link": "https://www.karkkainen.com/verkkokauppa/scott-fury-snow-cross-orange-enhancer-red-chrome-ajolasit",
-      "img": "https://img.karkkainen.com/images/e_trim:4/c_pad%2Cf_auto%2Ch_234%2Cq_auto%2Cw_234/v1/tuotekuvat/7616185108696_1/scott-fury-snow-cross-orange-enhancer.jpg",
-      "first_seen": "2026-12-10T06:01:11.171805+00:00"
+      "link": "https://www.karkkainen.com/verkkokauppa/spinera-delta-54-1-hengen-kolmiovetorengas-setti",
+      "img": "https://img.karkkainen.com/images/e_trim:4/c_pad%2Cf_auto%2Ch_234%2Cq_auto%2Cw_234/v1/tuotekuvat/4260452065323_1/spinera-delta-54-1h-kolmiovetorengas-set.jpg",
+      "first_seen": "2026-12-09T06:01:11.907915+00:00"
     },
     {
       "shop": "Kärkkäinen",
@@ -27386,15 +26918,15 @@
     },
     {
       "shop": "Kärkkäinen",
-      "category": "Auto & moto",
-      "name": "Spinera Delta 54 1-hengen kolmiovetorengas setti",
+      "category": "Muut",
+      "name": "Scott Fury Snow Cross orange/enhancer red chrome ajolasit",
       "disc": 50,
       "sale": 59.5,
       "reg": 119.0,
       "inStock": true,
-      "link": "https://www.karkkainen.com/verkkokauppa/spinera-delta-54-1-hengen-kolmiovetorengas-setti",
-      "img": "https://img.karkkainen.com/images/e_trim:4/c_pad%2Cf_auto%2Ch_234%2Cq_auto%2Cw_234/v1/tuotekuvat/4260452065323_1/spinera-delta-54-1h-kolmiovetorengas-set.jpg",
-      "first_seen": "2026-12-09T06:01:11.907915+00:00"
+      "link": "https://www.karkkainen.com/verkkokauppa/scott-fury-snow-cross-orange-enhancer-red-chrome-ajolasit",
+      "img": "https://img.karkkainen.com/images/e_trim:4/c_pad%2Cf_auto%2Ch_234%2Cq_auto%2Cw_234/v1/tuotekuvat/7616185108696_1/scott-fury-snow-cross-orange-enhancer.jpg",
+      "first_seen": "2026-12-10T06:01:11.171805+00:00"
     },
     {
       "shop": "Kärkkäinen",
@@ -27454,18 +26986,6 @@
       "inStock": true,
       "link": "https://www.karkkainen.com/verkkokauppa/aluco-metallihopea-kupari-500x3050mm-sisustus--ja-valitilalevy",
       "img": "https://img.karkkainen.com/images/e_trim:4/c_pad%2Cf_auto%2Ch_234%2Cq_auto%2Cw_234/v1/tuotekuvat/6419972000347_1/aluco-metallihopea-kupari-50x305-levy.jpg",
-      "first_seen": "2026-12-09T06:01:11.907915+00:00"
-    },
-    {
-      "shop": "Kärkkäinen",
-      "category": "Muut",
-      "name": "Aluco shampanja hopea/harmaa 500x3050mm sisustus- ja välitilalevy",
-      "disc": 50,
-      "sale": 62.45,
-      "reg": 124.9,
-      "inStock": true,
-      "link": "https://www.karkkainen.com/verkkokauppa/aluco-shampanja-hopea-harmaa-500x3050mm-sisustus--ja-valitilalevy-valitilalaminaatti",
-      "img": "https://img.karkkainen.com/images/e_trim:4/c_pad%2Cf_auto%2Ch_234%2Cq_auto%2Cw_234/v1/tuotekuvat/6419972003058/aluco-hopea-harm-50x305cm-valitilalevy.jpg",
       "first_seen": "2026-12-09T06:01:11.907915+00:00"
     },
     {
@@ -27579,6 +27099,30 @@
     {
       "shop": "Kärkkäinen",
       "category": "Muut",
+      "name": "Scott Prospect Snow Cross racing black/white enhancer purple chrome ajolasit",
+      "disc": 50,
+      "sale": 69.5,
+      "reg": 139.0,
+      "inStock": true,
+      "link": "https://www.karkkainen.com/verkkokauppa/scott-prospect-snow-cross-racing-black-white-enhancer-purple-chrome-ajolasit",
+      "img": "https://img.karkkainen.com/images/e_trim:4/c_pad%2Cf_auto%2Ch_234%2Cq_auto%2Cw_234/v1/tuotekuvat/7615523637317/scott-prospect-snow-cross-racing-blk-wht.jpg",
+      "first_seen": "2026-12-10T06:01:11.171805+00:00"
+    },
+    {
+      "shop": "Kärkkäinen",
+      "category": "Muut",
+      "name": "Scott Prospect Snow Cross Retro blue/red enh blue chrome ajolasit",
+      "disc": 50,
+      "sale": 69.5,
+      "reg": 139.0,
+      "inStock": true,
+      "link": "https://www.karkkainen.com/verkkokauppa/scott-prospect-snow-cross-retro-blue-red-enh-blue-chrome-ajolasit",
+      "img": "https://img.karkkainen.com/images/e_trim:4/c_pad%2Cf_auto%2Ch_234%2Cq_auto%2Cw_234/v1/tuotekuvat/7615523017065/scott-prospect-snow-cross-retro-blue.jpg",
+      "first_seen": "2026-12-10T16:01:11.305201+00:00"
+    },
+    {
+      "shop": "Kärkkäinen",
+      "category": "Muut",
       "name": "Scott Prospect 2.0 SMB black/white clear ajolasit",
       "disc": 50,
       "sale": 69.5,
@@ -27599,18 +27143,6 @@
       "link": "https://www.karkkainen.com/verkkokauppa/scott-prospect-snow-cross-grey-yellow-enhancer-ajolasit",
       "img": "https://img.karkkainen.com/images/e_trim:4/c_pad%2Cf_auto%2Ch_234%2Cq_auto%2Cw_234/v1/tuotekuvat/7615523272860/scott-prospect-snow-cross-grey-yellow.jpg",
       "first_seen": "2026-12-09T06:01:11.907915+00:00"
-    },
-    {
-      "shop": "Kärkkäinen",
-      "category": "Muut",
-      "name": "Scott Prospect Snow Cross racing black/white enhancer purple chrome ajolasit",
-      "disc": 50,
-      "sale": 69.5,
-      "reg": 139.0,
-      "inStock": true,
-      "link": "https://www.karkkainen.com/verkkokauppa/scott-prospect-snow-cross-racing-black-white-enhancer-purple-chrome-ajolasit",
-      "img": "https://img.karkkainen.com/images/e_trim:4/c_pad%2Cf_auto%2Ch_234%2Cq_auto%2Cw_234/v1/tuotekuvat/7615523637317/scott-prospect-snow-cross-racing-blk-wht.jpg",
-      "first_seen": "2026-12-10T06:01:11.171805+00:00"
     },
     {
       "shop": "Kärkkäinen",
@@ -27662,18 +27194,6 @@
     },
     {
       "shop": "Kärkkäinen",
-      "category": "Muut",
-      "name": "Mr. Heater Little Buddy kaasulämmitin",
-      "disc": 50,
-      "sale": 74.5,
-      "reg": 149.0,
-      "inStock": true,
-      "link": "https://www.karkkainen.com/verkkokauppa/mr-heater-little-buddy-kaasulammitin-kyttayskoppilammitin",
-      "img": "https://img.karkkainen.com/images/e_trim:4/c_pad%2Cf_auto%2Ch_234%2Cq_auto%2Cw_234/v1/tuotekuvat/2050005044705_1/mr-heater-little-buddy-kaasulammitin.jpg",
-      "first_seen": "2026-12-09T06:01:11.907915+00:00"
-    },
-    {
-      "shop": "Kärkkäinen",
       "category": "Auto & moto",
       "name": "Lenz Think about ajohanskat",
       "disc": 50,
@@ -27687,38 +27207,14 @@
     {
       "shop": "Kärkkäinen",
       "category": "Muut",
-      "name": "GoPro HERO13 Black makrolinssi",
+      "name": "Mr. Heater Little Buddy kaasulämmitin",
       "disc": 50,
       "sale": 74.5,
       "reg": 149.0,
       "inStock": true,
-      "link": "https://www.karkkainen.com/verkkokauppa/gopro-hero13-black-makrolinssi",
-      "img": "https://img.karkkainen.com/images/e_trim:4/c_pad%2Cf_auto%2Ch_234%2Cq_auto%2Cw_234/v1/tuotekuvat/810116381418_1/gopro-hero13-black-makrolinssi.jpg",
-      "first_seen": "2026-12-10T06:01:11.171805+00:00"
-    },
-    {
-      "shop": "Kärkkäinen",
-      "category": "Auto & moto",
-      "name": "Scorpion EXO-491 Solid valkoinen umpikypärä",
-      "disc": 50,
-      "sale": 74.5,
-      "reg": 149.0,
-      "inStock": true,
-      "link": "https://www.karkkainen.com/verkkokauppa/scorpion-exo-491-solid-valkoinen-umpikypara",
-      "img": "https://img.karkkainen.com/images/e_trim:4/c_pad%2Cf_auto%2Ch_234%2Cq_auto%2Cw_234/v1/tuotekuvat/3399990121169_1/scorpion-exo-491-valkoinen-kypara-l.jpg",
+      "link": "https://www.karkkainen.com/verkkokauppa/mr-heater-little-buddy-kaasulammitin-kyttayskoppilammitin",
+      "img": "https://img.karkkainen.com/images/e_trim:4/c_pad%2Cf_auto%2Ch_234%2Cq_auto%2Cw_234/v1/tuotekuvat/2050005044705_1/mr-heater-little-buddy-kaasulammitin.jpg",
       "first_seen": "2026-12-09T06:01:11.907915+00:00"
-    },
-    {
-      "shop": "Kärkkäinen",
-      "category": "Muut",
-      "name": "DYMO Label Writer 550 etikettikirjoitin",
-      "disc": 50,
-      "sale": 74.95,
-      "reg": 149.9,
-      "inStock": true,
-      "link": "https://www.karkkainen.com/verkkokauppa/dymo-label-writer-550-etikettikirjoitin",
-      "img": "https://img.karkkainen.com/images/e_trim:4/c_pad%2Cf_auto%2Ch_234%2Cq_auto%2Cw_234/v1/tuotekuvat/3026981127229_1/dymo-label-writer-550-etikettikirjoitin.jpg",
-      "first_seen": "2026-12-10T06:01:11.171805+00:00"
     },
     {
       "shop": "EMC24",
@@ -27758,18 +27254,6 @@
     },
     {
       "shop": "Kärkkäinen",
-      "category": "Muut",
-      "name": "Iron Baltic Can-Am Outlander 500/700 (2023+) puskulevyn etuasennussarja",
-      "disc": 50,
-      "sale": 79.5,
-      "reg": 159.0,
-      "inStock": true,
-      "link": "https://www.karkkainen.com/verkkokauppa/iron-baltic-can-am-outlander-500-700-2023-puskulevyn-etuasennussarja",
-      "img": "https://img.karkkainen.com/images/e_trim:4/c_pad%2Cf_auto%2Ch_234%2Cq_auto%2Cw_234/v1/tuotekuvat/4743346512757_1/iron-baltic-03-14600-asennussarja.jpg",
-      "first_seen": "2026-12-10T06:01:11.171805+00:00"
-    },
-    {
-      "shop": "Kärkkäinen",
       "category": "Auto & moto",
       "name": "Lenz Scooter lämmitettävät ajohanskat",
       "disc": 50,
@@ -27777,7 +27261,7 @@
       "reg": 159.95,
       "inStock": true,
       "link": "https://www.karkkainen.com/verkkokauppa/lenz-scooter-lammitettavat-ajohanskat",
-      "img": "https://img.karkkainen.com/images/e_trim:4/c_pad%2Cf_auto%2Ch_234%2Cq_auto%2Cw_234/v1/tuotekuvat/9006729212091_1/lenz-scooter-ajohanska-xl.jpg",
+      "img": "https://img.karkkainen.com/images/e_trim:4/c_pad%2Cf_auto%2Ch_234%2Cq_auto%2Cw_234/v1/tuotekuvat/9006729212091_1/lenz-scooter-ajohanska-s.jpg",
       "first_seen": "2026-12-10T06:01:11.171805+00:00"
     },
     {
@@ -27815,18 +27299,6 @@
       "link": "https://www.emc24.fi/tuote/alkuperainen-tuulisuoja-vespa-primavera-2t-2013-17-4t-2017",
       "img": "https://www.emc24.fi/wp-content/uploads/2024/10/1B000812-300x300.jpg",
       "first_seen": "2026-12-03T07:51:50.071689+00:00"
-    },
-    {
-      "shop": "Kärkkäinen",
-      "category": "Vapaa-aika & urheilu",
-      "name": "Anar Suohtas metsästystakki",
-      "disc": 50,
-      "sale": 84.5,
-      "reg": 169.0,
-      "inStock": true,
-      "link": "https://www.karkkainen.com/verkkokauppa/anar-suohtas-metsastystakki",
-      "img": "https://img.karkkainen.com/images/e_trim:4/c_pad%2Cf_auto%2Ch_234%2Cq_auto%2Cw_234/v1/tuotekuvat/6438014199122/anar-suohtas-s-green-metsastystakki.jpg",
-      "first_seen": "2026-12-09T06:01:11.907915+00:00"
     },
     {
       "shop": "Moposport",
@@ -27933,7 +27405,7 @@
       "reg": 185.0,
       "inStock": true,
       "link": "https://www.karkkainen.com/verkkokauppa/stihl-dynamic-durotec-sz-metsurin-takki",
-      "img": "https://img.karkkainen.com/images/e_trim:4/c_pad%2Cf_auto%2Ch_234%2Cq_auto%2Cw_234/v1/tuotekuvat/886661642892_1/stihl-dynamic-durotec-sz-takki-xl.jpg",
+      "img": "https://img.karkkainen.com/images/e_trim:4/c_pad%2Cf_auto%2Ch_234%2Cq_auto%2Cw_234/v1/tuotekuvat/886661642892_1/stihl-dynamic-durotec-sz-takki-l.jpg",
       "first_seen": "2026-12-10T06:01:11.171805+00:00"
     },
     {
@@ -28031,6 +27503,18 @@
       "link": "https://www.emc24.fi/tuote/trw-clutch-super-kit-kytkinsarja-msk263",
       "img": "https://www.emc24.fi/wp-content/uploads/2026/08/TRW_moto_clutches_super_kit_01-300x300.jpg",
       "first_seen": "2026-12-03T07:51:50.071689+00:00"
+    },
+    {
+      "shop": "EMC24",
+      "category": "Auto & moto",
+      "name": "Duro DI2037 Frontier AT26X8R12 ATV RENGAS 46N 6PR TL E-hyv.",
+      "disc": 50,
+      "sale": 99.0,
+      "reg": 199.0,
+      "inStock": true,
+      "link": "https://www.emc24.fi/tuote/duro-di2037-frontier-at26x8r12-atv-rengas-46n-6pr-tl-e-hyv",
+      "img": "https://www.emc24.fi/wp-content/uploads/2021/09/DI2037_a-300x300.jpg",
+      "first_seen": "2026-12-10T16:01:11.305201+00:00"
     },
     {
       "shop": "Outlet PC",
@@ -28137,7 +27621,7 @@
       "reg": 199.0,
       "inStock": true,
       "link": "https://www.karkkainen.com/verkkokauppa/lindstrands-lugnet-musta-tekstiilitakki",
-      "img": "https://img.karkkainen.com/images/e_trim:4/c_pad%2Cf_auto%2Ch_234%2Cq_auto%2Cw_234/v1/tuotekuvat/6438235204896_1/lindstrands-lugnet-musta-mp-takki-54.jpg",
+      "img": "https://img.karkkainen.com/images/e_trim:4/c_pad%2Cf_auto%2Ch_234%2Cq_auto%2Cw_234/v1/tuotekuvat/6438235204896_1/lindstrands-lugnet-musta-mp-takki-58.jpg",
       "first_seen": "2026-12-09T06:01:11.907915+00:00"
     },
     {
@@ -28201,18 +27685,6 @@
       "first_seen": "2026-12-03T07:51:50.071689+00:00"
     },
     {
-      "shop": "Verkkokauppa.com",
-      "category": "Elektroniikka",
-      "name": "eLOAD SUKO sähköauton latauskaapeli, 3,7 kW, 16 A, 1-vaihe, Suko-Type2, 5 m",
-      "disc": 50,
-      "sale": 114.0,
-      "reg": 229.99,
-      "inStock": true,
-      "link": "https://www.verkkokauppa.com/fi/outlet/yksittaiskappaleet/1764461",
-      "img": "https://static.verkcdn.com/kuvastin/w:136/h:84/rt:fit/q:80/exar:1/sh:0.5/t:1/plain/images/42/2_756109-1050x1050.jpg",
-      "first_seen": "2026-12-10T06:01:11.171805+00:00"
-    },
-    {
       "shop": "EMC24",
       "category": "Auto & moto",
       "name": "Kappa KAATUMARAUDAT ylemmät, Honda CRF1000L Africa Twin 2016-19",
@@ -28223,18 +27695,6 @@
       "link": "https://www.emc24.fi/tuote/kappa-kaatumaraudat-ylemmat-honda-crf1000l-africa-twin-2016-19",
       "img": "https://www.emc24.fi/wp-content/uploads/2020/11/KNH1144-300x300.jpg",
       "first_seen": "2026-12-03T07:51:50.071689+00:00"
-    },
-    {
-      "shop": "Kärkkäinen",
-      "category": "Auto & moto",
-      "name": "Timeless SnowTrail Adventure kelkkakypärä",
-      "disc": 50,
-      "sale": 114.5,
-      "reg": 229.0,
-      "inStock": true,
-      "link": "https://www.karkkainen.com/verkkokauppa/timeless-snowtrail-adventure-kelkkakypara",
-      "img": "https://img.karkkainen.com/images/e_trim:4/c_pad%2Cf_auto%2Ch_234%2Cq_auto%2Cw_234/v1/tuotekuvat/6438131053406_1/timeless-snowtrail-adventure-kypara-s.jpg",
-      "first_seen": "2026-12-09T16:01:08.073985+00:00"
     },
     {
       "shop": "Kärkkäinen",
@@ -28250,26 +27710,26 @@
     },
     {
       "shop": "Kärkkäinen",
-      "category": "Koti & sisustus",
-      "name": "Aina Helmi matto",
+      "category": "Vaatteet & kengät",
+      "name": "Snowpeople Explore musta/pinkki naisten kelkkatakki",
       "disc": 50,
       "sale": 114.5,
       "reg": 229.0,
       "inStock": true,
-      "link": "https://www.karkkainen.com/verkkokauppa/aina-helmi-matto",
-      "img": "https://img.karkkainen.com/images/e_trim:4/c_pad%2Cf_auto%2Ch_234%2Cq_auto%2Cw_234/v1/tuotekuvat/6438014409962/aina-helmi-200x290-cm-pellava-matto.jpg",
-      "first_seen": "2026-12-10T06:01:11.171805+00:00"
+      "link": "https://www.karkkainen.com/verkkokauppa/snowpeople-explore-musta-pinkki-naisten-kelkkatakki",
+      "img": "https://img.karkkainen.com/images/e_trim:4/c_pad%2Cf_auto%2Ch_234%2Cq_auto%2Cw_234/v1/tuotekuvat/6438235237849_1/snowpeople-explore-w-bla-pink-takki-m.jpg",
+      "first_seen": "2026-12-09T06:01:11.907915+00:00"
     },
     {
       "shop": "Kärkkäinen",
-      "category": "Muut",
-      "name": "Snowpeople Rider musta/sininen nuorten kelkkahaalari",
+      "category": "Vaatteet & kengät",
+      "name": "Snowpeople Explore musta/hivis kelkkatakki",
       "disc": 50,
       "sale": 114.5,
       "reg": 229.0,
       "inStock": true,
-      "link": "https://www.karkkainen.com/verkkokauppa/snowpeople-rider-musta-sininen-nuorten-kelkkahaalari",
-      "img": "https://img.karkkainen.com/images/e_trim:4/c_pad%2Cf_auto%2Ch_234%2Cq_auto%2Cw_234/v1/tuotekuvat/6438235238242_1/snowpeople-rider-youth-black-blue-120.jpg",
+      "link": "https://www.karkkainen.com/verkkokauppa/snowpeople-explore-musta-hivis-kelkkatakki",
+      "img": "https://img.karkkainen.com/images/e_trim:4/c_pad%2Cf_auto%2Ch_234%2Cq_auto%2Cw_234/v1/tuotekuvat/6438235237672_1/snowpeople-explore-bla-hivis-takki-l.jpg",
       "first_seen": "2026-12-09T06:01:11.907915+00:00"
     },
     {
@@ -28281,55 +27741,19 @@
       "reg": 229.0,
       "inStock": true,
       "link": "https://www.karkkainen.com/verkkokauppa/snowpeople-ride-musta-pinkki-nuorten-kelkkahaalari",
-      "img": "https://img.karkkainen.com/images/e_trim:4/c_pad%2Cf_auto%2Ch_234%2Cq_auto%2Cw_234/v1/tuotekuvat/6438235238310_1/snowpeople-rider-youth-black-pink-130.jpg",
+      "img": "https://img.karkkainen.com/images/e_trim:4/c_pad%2Cf_auto%2Ch_234%2Cq_auto%2Cw_234/v1/tuotekuvat/6438235238310_1/snowpeople-rider-youth-black-pink-140.jpg",
       "first_seen": "2026-12-09T06:01:11.907915+00:00"
     },
     {
       "shop": "Kärkkäinen",
-      "category": "Vaatteet & kengät",
-      "name": "Snowpeople Explore musta/oranssi kelkkatakki",
+      "category": "Muut",
+      "name": "Snowpeople Rider musta/sininen nuorten kelkkahaalari",
       "disc": 50,
       "sale": 114.5,
       "reg": 229.0,
       "inStock": true,
-      "link": "https://www.karkkainen.com/verkkokauppa/snowpeople-explore-musta-oranssi-kelkkatakki",
-      "img": "https://img.karkkainen.com/images/e_trim:4/c_pad%2Cf_auto%2Ch_234%2Cq_auto%2Cw_234/v1/tuotekuvat/6438235237740_1/snowpeople-explore-bla-ora-takki-xs.jpg",
-      "first_seen": "2026-12-09T06:01:11.907915+00:00"
-    },
-    {
-      "shop": "Kärkkäinen",
-      "category": "Vaatteet & kengät",
-      "name": "Strikemaster Battle Bibs haalarihousut",
-      "disc": 50,
-      "sale": 114.5,
-      "reg": 229.0,
-      "inStock": true,
-      "link": "https://www.karkkainen.com/verkkokauppa/strikemaster-battle-bibs-haalarihousut",
-      "img": "https://img.karkkainen.com/images/e_trim:4/c_pad%2Cf_auto%2Ch_234%2Cq_auto%2Cw_234/v1/tuotekuvat/043253124222/strikemaster-battle-bibs-xxl-housut.jpg",
-      "first_seen": "2026-12-10T06:01:11.171805+00:00"
-    },
-    {
-      "shop": "Kärkkäinen",
-      "category": "Vaatteet & kengät",
-      "name": "Snowpeople Explore musta/hivis kelkkatakki",
-      "disc": 50,
-      "sale": 114.5,
-      "reg": 229.0,
-      "inStock": true,
-      "link": "https://www.karkkainen.com/verkkokauppa/snowpeople-explore-musta-hivis-kelkkatakki",
-      "img": "https://img.karkkainen.com/images/e_trim:4/c_pad%2Cf_auto%2Ch_234%2Cq_auto%2Cw_234/v1/tuotekuvat/6438235237672_1/snowpeople-explore-bla-hivis-takki-m.jpg",
-      "first_seen": "2026-12-09T06:01:11.907915+00:00"
-    },
-    {
-      "shop": "Kärkkäinen",
-      "category": "Vaatteet & kengät",
-      "name": "Snowpeople Explore musta/pinkki naisten kelkkatakki",
-      "disc": 50,
-      "sale": 114.5,
-      "reg": 229.0,
-      "inStock": true,
-      "link": "https://www.karkkainen.com/verkkokauppa/snowpeople-explore-musta-pinkki-naisten-kelkkatakki",
-      "img": "https://img.karkkainen.com/images/e_trim:4/c_pad%2Cf_auto%2Ch_234%2Cq_auto%2Cw_234/v1/tuotekuvat/6438235237849_1/snowpeople-explore-w-bla-pink-takki-s.jpg",
+      "link": "https://www.karkkainen.com/verkkokauppa/snowpeople-rider-musta-sininen-nuorten-kelkkahaalari",
+      "img": "https://img.karkkainen.com/images/e_trim:4/c_pad%2Cf_auto%2Ch_234%2Cq_auto%2Cw_234/v1/tuotekuvat/6438235238242_1/snowpeople-rider-youth-black-blue-130.jpg",
       "first_seen": "2026-12-09T06:01:11.907915+00:00"
     },
     {
@@ -28430,18 +27854,6 @@
     },
     {
       "shop": "Kärkkäinen",
-      "category": "Auto & moto",
-      "name": "SCORPION EXO-Covert FX Solid mattamusta umpikypärä",
-      "disc": 50,
-      "sale": 134.5,
-      "reg": 269.0,
-      "inStock": true,
-      "link": "https://www.karkkainen.com/verkkokauppa/scorpion-exo-covert-fx-solid-mattamusta-umpikypara",
-      "img": "https://img.karkkainen.com/images/e_trim:4/c_pad%2Cf_auto%2Ch_234%2Cq_auto%2Cw_234/v1/tuotekuvat/3399990111771_1/scorpion-exo-covert-fx-musta-kypara-m.jpg",
-      "first_seen": "2026-12-10T06:01:11.171805+00:00"
-    },
-    {
-      "shop": "Kärkkäinen",
       "category": "Muut",
       "name": "Karhu Vertigo X pesäpallomaila",
       "disc": 50,
@@ -28451,6 +27863,18 @@
       "link": "https://www.karkkainen.com/verkkokauppa/karhu-vertigo-x-pesapallomaila",
       "img": "https://img.karkkainen.com/images/e_trim:4/c_pad%2Cf_auto%2Ch_234%2Cq_auto%2Cw_234/v1/tuotekuvat/6430036375812/karhu-vertigo-x-600g--24.jpg",
       "first_seen": "2026-12-10T06:01:11.171805+00:00"
+    },
+    {
+      "shop": "Kärkkäinen",
+      "category": "Muut",
+      "name": "Karhu Vertigo L pesäpallomaila",
+      "disc": 50,
+      "sale": 139.5,
+      "reg": 279.0,
+      "inStock": true,
+      "link": "https://www.karkkainen.com/verkkokauppa/karhu-vertigo-l-pesapallomaila",
+      "img": "https://img.karkkainen.com/images/e_trim:4/c_pad%2Cf_auto%2Ch_234%2Cq_auto%2Cw_234/v1/tuotekuvat/6430036375904/karhu-vertigo-l-560g--24.jpg",
+      "first_seen": "2026-12-10T16:01:11.305201+00:00"
     },
     {
       "shop": "EMC24",
@@ -28491,25 +27915,13 @@
     {
       "shop": "Kärkkäinen",
       "category": "Auto & moto",
-      "name": "Scorpion Exo-Tech Solid mattamusta avattava kypärä",
-      "disc": 50,
-      "sale": 149.5,
-      "reg": 299.0,
-      "inStock": true,
-      "link": "https://www.karkkainen.com/verkkokauppa/scorpion-exo-tech-solid-mattamusta-avattava-kypara",
-      "img": "https://img.karkkainen.com/images/e_trim:4/c_pad%2Cf_auto%2Ch_234%2Cq_auto%2Cw_234/v1/tuotekuvat/3399990073468/scorpion-exo-tech-solid-mattamusta-l.jpg",
-      "first_seen": "2026-12-10T06:01:11.171805+00:00"
-    },
-    {
-      "shop": "Kärkkäinen",
-      "category": "Auto & moto",
       "name": "Scorpion EXO-1400 EVO II Air Solid mattamusta umpikypärä",
       "disc": 50,
       "sale": 149.5,
       "reg": 299.0,
       "inStock": true,
       "link": "https://www.karkkainen.com/verkkokauppa/scorpion-exo-1400-evo-ii-air-solid-mattamusta-umpikypara",
-      "img": "https://img.karkkainen.com/images/e_trim:4/c_pad%2Cf_auto%2Ch_234%2Cq_auto%2Cw_234/v1/tuotekuvat/3701629100283_1/scorpion-exo-1400-evo-ii-mus-kypara-xl.jpg",
+      "img": "https://img.karkkainen.com/images/e_trim:4/c_pad%2Cf_auto%2Ch_234%2Cq_auto%2Cw_234/v1/tuotekuvat/3701629100283_1/scorpion-exo-1400-evo-ii-mus-kypara-2xl.jpg",
       "first_seen": "2026-12-09T06:01:11.907915+00:00"
     },
     {
