@@ -458,10 +458,22 @@ def extract_cards_from_page(page, link_selector: str) -> list[dict]:
             const cardSet = new Set();
 
             const hasPrice = (t) => t.includes('€') || t.includes('EUR') || t.includes(',-') || /\\b\\d+,\\d{2}\\b/.test(t);
+            const hasStockCue = (t) =>
+                /loppuunmyyty|sold\\s*out|agotado|varastossa|hyllyssä|toimitus|click\\s*&\\s*collect/i.test(t || '') ||
+                /(?:^|\\s)(?:lisää(?:\\s+ostoskoriin)?|osta)(?=\\s|$)/i.test(t || '');
+            const normHref = (u) => {
+                try {
+                    const parsed = new URL(u, location.href);
+                    const prod = parsed.searchParams.get('product');
+                    return parsed.origin + parsed.pathname.replace(/\\/+$/, '') + (prod ? '?product=' + prod : '');
+                } catch {
+                    return u || '';
+                }
+            };
             const isBadTitle = (s) => {
                 const t = (s || '').trim();
                 if (!t || t.length < 3) return true;
-                if (/^(?:ale\\s*-?\\d+\\s*%|ale|-\\s*\\d+\\s*%|tarjous|outlet|varastontyhjennys|varaston-?\\s*tyhjennys|kanta-asiakastarjous|kanta-asiakasetu|kanta-asiakkaille|tallenna|lisää vertailuun|tuoteseloste|lisää|lisää ostoskoriin|katso tuote|loppuunmyyty|uusi tuote|avattu pakkaus|kunnostettu|vaurioitunut pakkaus|vahingoittunut pakkaus|kosmeettinen vika|myydyimmät|uutuus|loppu|sold out|click\\s*&\\s*collect.*|varastossa.*|säästä.*)$/i.test(t)) return true;
+                if (/^(?:ale\\s*-?\\d+\\s*%|ale|-\\s*\\d+\\s*%|tarjous|outlet|varastontyhjennys|varaston-?\\s*tyhjennys|kanta-asiakastarjous|kanta-asiakasetu|kanta-asiakkaille|tallenna|lisää vertailuun|tuoteseloste|lisää|lisää ostoskoriin|katso tuote|loppuunmyyty|agotado|uusi tuote|avattu pakkaus|kunnostettu|vaurioitunut pakkaus|vahingoittunut pakkaus|kosmeettinen vika|myydyimmät|uutuus|loppu|sold out|click\\s*&\\s*collect.*|varastossa.*|säästä.*)$/i.test(t)) return true;
                 if (/^[\\d\\s.,€-]+$/.test(t)) return true;
                 return false;
             };
@@ -472,13 +484,26 @@ def extract_cards_from_page(page, link_selector: str) -> list[dict]:
                     let el = a.parentElement;
                     for (let depth = 0; depth < 8 && el && el !== document.body; depth++) {
                         if (hasPrice(el.innerText || '')) {
-                            const uniqHrefs = new Set(Array.from(el.querySelectorAll(sel)).map(x => x.href));
+                            const uniqHrefs = new Set(Array.from(el.querySelectorAll(sel)).map(x => normHref(x.href)));
                             if (uniqHrefs.size === 1) {
                                 card = el;
                             }
                             break;
                         }
                         el = el.parentElement;
+                    }
+                }
+
+                // Laajenna korttia ylöspäin, jos Lisää / LOPPUUNMYYTY sijaitsee linkin ulkopuolella
+                if (card && !hasStockCue(card.innerText || '')) {
+                    let parent = card.parentElement;
+                    for (let step = 0; step < 4 && parent && !['BODY', 'HTML', 'MAIN', 'SECTION', 'UL', 'OL'].includes(parent.tagName); step++) {
+                        const uniqHrefs = new Set(Array.from(parent.querySelectorAll(sel)).map(x => normHref(x.href)));
+                        const parentText = (parent.innerText || '').trim();
+                        if (uniqHrefs.size !== 1 || parentText.length > 1500) break;
+                        card = parent;
+                        if (hasStockCue(parentText)) break;
+                        parent = parent.parentElement;
                     }
                 }
 
@@ -494,13 +519,22 @@ def extract_cards_from_page(page, link_selector: str) -> list[dict]:
                 const pwrPriceEl = card.querySelector('pwr-price');
                 const domPrice = pwrPriceEl ? (pwrPriceEl.innerText || '').trim() : '';
 
-                const cartBtn = Array.from(card.querySelectorAll('button')).find(b => {
+                const btns = Array.from(card.querySelectorAll('button, [role="button"]'));
+                const soldOutBtn = btns.find(b => {
+                    const label = ((b.innerText || '') + ' ' + (b.getAttribute('aria-label') || '')).trim();
+                    return /loppuunmyyty|sold\\s*out|agotado|ei\\s+saatavilla/i.test(label);
+                });
+                const cartBtn = btns.find(b => {
                     const label = ((b.innerText || '') + ' ' + (b.getAttribute('aria-label') || '')).trim();
                     return /^(?:lisää|osta)$/i.test(label) || /lisää\\s+ostoskoriin/i.test(label);
                 });
-                const canAddToCart = cartBtn
-                    ? (!cartBtn.disabled && cartBtn.getAttribute('aria-disabled') !== 'true')
-                    : null;
+
+                let canAddToCart = null;
+                if (soldOutBtn) {
+                    canAddToCart = false;
+                } else if (cartBtn) {
+                    canAddToCart = !cartBtn.disabled && cartBtn.getAttribute('aria-disabled') !== 'true';
+                }
 
                 let name = '';
                 const titleEl = card.querySelector('h2, h3, h4, [class*="name"], [class*="Name"], [class*="title"], [class*="Title"]');
@@ -775,19 +809,21 @@ def parse_extracted_items(
                 re.I,
             ))
             has_negative_stock = bool(re.search(
-                r"ei\s+varastossa|loppuunmyyty|tilapäisesti\s+loppu|loppu\s+verkkokaupasta|verkkokaupasta\s+loppu|ei\s+saatavilla|sold\s+out|\bloppu\b",
+                r"ei\s+varastossa|loppuunmyyty|agotado|tilapäisesti\s+loppu|loppu\s+verkkokaupasta|verkkokaupasta\s+loppu|ei\s+saatavilla|sold\s+out|\bloppu\b",
                 text,
                 re.I,
             ))
 
-            if can_add is True:
-                in_stock = True
-            elif can_add is False:
+            if can_add is False:
                 in_stock = False
-            elif has_positive_stock and not has_negative_stock:
+            elif can_add is True and not re.search(r"loppuunmyyty|agotado|sold\s*out", text, re.I):
                 in_stock = True
             elif has_negative_stock:
                 in_stock = False
+            elif shop_name == "Outlet PC":
+                in_stock = bool(re.search(r"\blisää\b", text, re.I))
+            elif has_positive_stock:
+                in_stock = True
             else:
                 in_stock = True
 
