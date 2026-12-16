@@ -450,6 +450,89 @@ def dismiss_cookies(page):
             continue
 
 
+def enable_outletpc_in_stock_filter(page) -> bool:
+    """Aktivoi Outlet PC:n oman 'Vain saatavilla olevat' -suodattimen."""
+    try:
+        before_url = page.url
+        avail_loc = page.get_by_text(re.compile(r"vain\s+saatavilla\s+olevat", re.I)).first
+        if not avail_loc.is_visible(timeout=1500):
+            for open_sel in (
+                'button:has-text("Suodattimet")',
+                'button:has-text("Suodata")',
+                '[role="button"]:has-text("Suodattimet")',
+            ):
+                try:
+                    btn = page.locator(open_sel).first
+                    if btn.is_visible(timeout=500):
+                        btn.click(timeout=1500)
+                        page.wait_for_timeout(800)
+                        break
+                except Exception:
+                    continue
+
+        clicked = page.evaluate(
+            """() => {
+                const walker = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT);
+                let node;
+                while ((node = walker.nextNode())) {
+                    if (/vain\\s+saatavilla\\s+olevat/i.test(node.textContent || '')) {
+                        let el = node.parentElement;
+                        for (let i = 0; i < 4 && el; i++) {
+                            const ctrl = el.querySelector('input[type="checkbox"], [role="switch"], [role="checkbox"], button');
+                            if (ctrl) {
+                                ctrl.click();
+                                return true;
+                            }
+                            el = el.parentElement;
+                        }
+                        if (node.parentElement) {
+                            node.parentElement.click();
+                            return true;
+                        }
+                    }
+                }
+                return false;
+            }"""
+        )
+
+        if not clicked:
+            print("[Outlet PC] 'Vain saatavilla olevat' -suodatinta ei löytynyt.")
+            return False
+
+        page.wait_for_timeout(3000)
+
+        is_checked = page.evaluate(
+            """() => {
+                const walker = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT);
+                let node;
+                while ((node = walker.nextNode())) {
+                    if (/vain\\s+saatavilla\\s+olevat/i.test(node.textContent || '')) {
+                        let el = node.parentElement;
+                        for (let i = 0; i < 4 && el; i++) {
+                            const inp = el.querySelector('input[type="checkbox"]');
+                            if (inp) return !!inp.checked;
+                            const sw = el.querySelector('[role="switch"], [role="checkbox"]');
+                            if (sw) return sw.getAttribute('aria-checked') === 'true';
+                            el = el.parentElement;
+                        }
+                    }
+                }
+                return false;
+            }"""
+        )
+
+        url_changed = page.url != before_url
+        active = bool(is_checked or url_changed)
+        print(
+            f"[Outlet PC] Suodatin 'Vain saatavilla olevat': active={active} "
+            f"(checked={is_checked}, url_changed={url_changed}) | URL: {page.url}"
+        )
+        return active
+    except Exception as e:
+        print(f"[Outlet PC] Suodattimen aktivointi epäonnistui: {e}")
+        return False
+
+
 def extract_cards_from_page(page, link_selector: str) -> list[dict]:
     return page.evaluate(
         """(sel) => {
@@ -460,7 +543,7 @@ def extract_cards_from_page(page, link_selector: str) -> list[dict]:
             const hasPrice = (t) => t.includes('€') || t.includes('EUR') || t.includes(',-') || /\\b\\d+,\\d{2}\\b/.test(t);
             const hasStockCue = (t) =>
                 /loppuunmyyty|sold\\s*out|agotado|varastossa|hyllyssä|toimitus|click\\s*&\\s*collect/i.test(t || '') ||
-                /(?:^|\\s)(?:lisää(?:\\s+ostoskoriin)?|osta)(?=\\s|$)/i.test(t || '');
+                /(?:^|\\s)(?:lisää(?:\\s+ostoskoriin)?|osta|add|añadir)(?=\\s|$)/i.test(t || '');
             const normHref = (u) => {
                 try {
                     const parsed = new URL(u, location.href);
@@ -494,10 +577,9 @@ def extract_cards_from_page(page, link_selector: str) -> list[dict]:
                     }
                 }
 
-                // Laajenna korttia ylöspäin, jos Lisää / LOPPUUNMYYTY sijaitsee linkin ulkopuolella
                 if (card && !hasStockCue(card.innerText || '')) {
                     let parent = card.parentElement;
-                    for (let step = 0; step < 4 && parent && !['BODY', 'HTML', 'MAIN', 'SECTION', 'UL', 'OL'].includes(parent.tagName); step++) {
+                    for (let step = 0; step < 6 && parent && !['BODY', 'HTML', 'MAIN', 'UL', 'OL'].includes(parent.tagName); step++) {
                         const uniqHrefs = new Set(Array.from(parent.querySelectorAll(sel)).map(x => normHref(x.href)));
                         const parentText = (parent.innerText || '').trim();
                         if (uniqHrefs.size !== 1 || parentText.length > 1500) break;
@@ -519,14 +601,24 @@ def extract_cards_from_page(page, link_selector: str) -> list[dict]:
                 const pwrPriceEl = card.querySelector('pwr-price');
                 const domPrice = pwrPriceEl ? (pwrPriceEl.innerText || '').trim() : '';
 
-                const btns = Array.from(card.querySelectorAll('button, [role="button"]'));
+                const btns = Array.from(card.querySelectorAll('button, input[type="submit"], [role="button"]'));
+                const btnTexts = btns
+                    .map(b => ((b.innerText || b.value || b.textContent || '').replace(/\\s+/g, ' ').trim()))
+                    .filter(Boolean);
+
                 const soldOutBtn = btns.find(b => {
-                    const label = ((b.innerText || '') + ' ' + (b.getAttribute('aria-label') || '')).trim();
-                    return /loppuunmyyty|sold\\s*out|agotado|ei\\s+saatavilla/i.test(label);
+                    const bt = (b.innerText || b.value || b.textContent || '').trim();
+                    const ba = (b.getAttribute('aria-label') || '').trim();
+                    return /loppuunmyyty|sold\\s*out|agotado|ei\\s+saatavilla/i.test(bt) ||
+                           /loppuunmyyty|sold\\s*out|agotado|ei\\s+saatavilla/i.test(ba);
                 });
                 const cartBtn = btns.find(b => {
-                    const label = ((b.innerText || '') + ' ' + (b.getAttribute('aria-label') || '')).trim();
-                    return /^(?:lisää|osta)$/i.test(label) || /lisää\\s+ostoskoriin/i.test(label);
+                    const bt = (b.innerText || b.value || b.textContent || '').replace(/\\s+/g, ' ').trim();
+                    const ba = (b.getAttribute('aria-label') || '').replace(/\\s+/g, ' ').trim();
+                    return /^(?:lisää|osta|add|añadir)$/i.test(bt) ||
+                           /lisää\\s+ostoskoriin|add\\s+to\\s+cart|añadir\\s+al\\s+carrito/i.test(bt) ||
+                           /^(?:lisää|osta|add|añadir)$/i.test(ba) ||
+                           /lisää\\s+ostoskoriin|add\\s+to\\s+cart|añadir/i.test(ba);
                 });
 
                 let canAddToCart = null;
@@ -560,7 +652,7 @@ def extract_cards_from_page(page, link_selector: str) -> list[dict]:
                     }
                 }
 
-                results.push({ href, name, img, text, canAddToCart, domPrice });
+                results.push({ href, name, img, text, canAddToCart, domPrice, btnTexts });
             }
             return results;
         }""",
@@ -598,6 +690,7 @@ def parse_extracted_items(
     seen_names: set,
     default_category: str = "Muut",
     force_category: bool = False,
+    assume_in_stock: bool = False,
 ) -> list[dict]:
     found = []
     unit_words = r"(?:kpl|pkt|paketti|pakettia|pr|paria|plo|pulloa|tlk|tölkkiä|rll|rullaa|pss|pussia|rasiaa|ltk)"
@@ -814,15 +907,11 @@ def parse_extracted_items(
                 re.I,
             ))
 
-            if can_add is False:
+            if has_negative_stock or can_add is False:
                 in_stock = False
-            elif can_add is True and not re.search(r"loppuunmyyty|agotado|sold\s*out", text, re.I):
+            elif assume_in_stock:
                 in_stock = True
-            elif has_negative_stock:
-                in_stock = False
-            elif shop_name == "Outlet PC":
-                in_stock = bool(re.search(r"\blisää\b", text, re.I))
-            elif has_positive_stock:
+            elif can_add is True or has_positive_stock:
                 in_stock = True
             else:
                 in_stock = True
@@ -959,6 +1048,10 @@ def scrape_playwright_shops() -> dict[str, list[dict]]:
                         page.wait_for_timeout(3500)
                         dismiss_cookies(page)
 
+                        filter_active = False
+                        if shop == "Outlet PC":
+                            filter_active = enable_outletpc_in_stock_filter(page)
+
                         prev_count = 0
                         stagnant = 0
                         for s_idx in range(max_scrolls):
@@ -1007,6 +1100,13 @@ def scrape_playwright_shops() -> dict[str, list[dict]]:
                         if shop == "Power":
                             sample = extracted[0]["text"].replace("\n", " | ")[:220]
                             print(f"[Power SAMPLE] domPrice={extracted[0].get('domPrice')!r} | {sample}")
+                        elif shop == "Outlet PC":
+                            sample = extracted[0]["text"].replace("\n", " | ")[:220]
+                            print(
+                                f"[Outlet PC SAMPLE] filter={filter_active} "
+                                f"canAdd={extracted[0].get('canAddToCart')} "
+                                f"btns={extracted[0].get('btnTexts')} | {sample}"
+                            )
 
                         new_items = parse_extracted_items(
                             extracted,
@@ -1016,13 +1116,14 @@ def scrape_playwright_shops() -> dict[str, list[dict]]:
                             seen_names,
                             default_category=default_cat,
                             force_category=force_cat,
+                            assume_in_stock=filter_active,
                         )
                         results_by_shop[shop].extend(new_items)
                         print(
                             f"[{shop}] Kortteja: {len(extracted)}, uusia ≥{MIN_DISCOUNT_SAVE}%: "
                             f"{len(new_items)} (yht. {len(results_by_shop[shop])})"
                         )
-                        if len(new_items) == 0 and shop != "Power":
+                        if len(new_items) == 0 and shop not in ("Power", "Outlet PC"):
                             sample = extracted[0]["text"].replace("\n", " | ")[:160]
                             print(f"[{shop} SAMPLE] {sample}")
                     except Exception as e:
