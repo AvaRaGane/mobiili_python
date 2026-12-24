@@ -1,15 +1,15 @@
 {
-  "updated_at": "2026-12-24T06:01:20.214307+00:00",
+  "updated_at": "2026-12-24T16:01:17.445518+00:00",
   "counts": {
     "Säästökuoppa": 599,
     "EMC24": 1053,
     "Moposport": 59,
-    "Kärkkäinen": 372,
-    "Verkkokauppa.com": 18,
-    "Motonet": 131,
+    "Kärkkäinen": 371,
+    "Verkkokauppa.com": 17,
+    "Motonet": 138,
     "Power": 32,
-    "Outlet PC": 652,
-    "total": 2916
+    "Outlet PC": 651,
+    "total": 2920
   },
   "items": [
     {
@@ -743,18 +743,6 @@
       "link": "https://outlet-pc.com/FI/products/sin-semillas-naukua-fbana17-mini-huerto-urbano-vintage-kit-de-cultivo-con-semillas-organicas-de-espana-de-lechuga-rabanos-pimientos-verdes-y-tomates-cherry-cad-02-2029",
       "img": "https://cdn.shopify.com/s/files/1/0680/4219/5247/files/81Vewo7Ql4L.jpg?v=1781637602&width=240&height=240&pad_color=ffffff",
       "first_seen": "2026-12-16T06:01:21.114786+00:00"
-    },
-    {
-      "shop": "Verkkokauppa.com",
-      "category": "Muut",
-      "name": "Insta360 X4 Air Premium Lens Guards linssisuoja",
-      "disc": 82,
-      "sale": 7.7,
-      "reg": 42.99,
-      "inStock": true,
-      "link": "https://www.verkkokauppa.com/fi/outlet/yksittaiskappaleet/1761470",
-      "img": "https://static.verkcdn.com/kuvastin/w:208/h:128/rt:fit/q:80/exar:1/sh:0.5/t:1/plain/images/8/2_1017443-423x800.jpg",
-      "first_seen": "2026-12-06T06:01:03.295867+00:00"
     },
     {
       "shop": "Outlet PC",
@@ -2870,27 +2858,15 @@
     },
     {
       "shop": "Motonet",
-      "category": "Muut",
-      "name": "Harju Hiili peitelevy 1-os musta",
-      "disc": 70,
-      "sale": 1.05,
-      "reg": 3.49,
-      "inStock": false,
-      "link": "https://www.motonet.fi/tuote/harju-hiili-peitelevy-1-os-musta?product=90-01795",
-      "img": "https://cdn.broman.group/api/image/v2/image/motonet/productcode/90-01795/300/300/80/FFFFFF00.webp",
-      "first_seen": "2026-12-24T06:01:20.214307+00:00"
-    },
-    {
-      "shop": "Motonet",
-      "category": "Muut",
-      "name": "Harju Hiili peitelevysetti himmentimeen musta",
+      "category": "Piha & puutarha",
+      "name": "Roastmaster grillialusta 5 kpl suorakaide",
       "disc": 70,
       "sale": 1.2,
       "reg": 3.99,
       "inStock": false,
-      "link": "https://www.motonet.fi/tuote/harju-hiili-peitelevysetti-himmentimeen-musta?product=90-01797",
-      "img": "https://cdn.broman.group/api/image/v2/image/motonet/productcode/90-01797/300/300/80/FFFFFF00.webp",
-      "first_seen": "2026-12-24T06:01:20.214307+00:00"
+      "link": "https://www.motonet.fi/tuote/roastmaster-grillialusta-5-kpl-suorakaide?product=85-00964",
+      "img": "https://cdn.broman.group/api/image/v2/image/motonet/productcode/85-00964/300/300/80/FFFFFF00.webp",
+      "first_seen": "2026-12-24T16:01:17.445518+00:00"
     },
     {
       "shop": "Outlet PC",
@@ -2939,6 +2915,18 @@
       "link": "https://www.karkkainen.com/verkkokauppa/minecraft-kuulakarkikyna-muotoilulla-topperilla",
       "img": "https://img.karkkainen.com/images/e_trim:4/c_pad%2Cf_auto%2Ch_234%2Cq_auto%2Cw_234/v1/tuotekuvat/0191537165390/aw-minecraft-kuulakarkikyna.jpg",
       "first_seen": "2026-12-18T16:01:32.702893+00:00"
+    },
+    {
+      "shop": "Motonet",
+      "category": "Muut",
+      "name": "Gamo Match luoti 5,5 mm 250 kpl",
+      "disc": 70,
+      "sale": 1.5,
+      "reg": 4.99,
+      "inStock": false,
+      "link": "https://www.motonet.fi/tuote/gamo-match-luoti-55-mm-250-kpl?product=55-12415",
+      "img": "https://cdn.broman.group/api/image/v2/image/motonet/productcode/55-12415/300/300/80/FFFFFF00.webp",
+      "first_seen": "2026-12-24T16:01:17.445518+00:00"
     },
     {
       "shop": "Motonet",
@@ -3013,30 +3001,6 @@
       "first_seen": "2026-12-24T06:01:20.214307+00:00"
     },
     {
-      "shop": "Motonet",
-      "category": "Muut",
-      "name": "Harju Hiili peitelevy 2-os 85 x 55 mm musta",
-      "disc": 70,
-      "sale": 1.8,
-      "reg": 5.99,
-      "inStock": false,
-      "link": "https://www.motonet.fi/tuote/harju-hiili-peitelevy-2-os-85-x-55-mm-musta?product=90-01799",
-      "img": "https://cdn.broman.group/api/image/v2/image/motonet/productcode/90-01799/300/300/80/FFFFFF00.webp",
-      "first_seen": "2026-12-24T06:01:20.214307+00:00"
-    },
-    {
-      "shop": "Motonet",
-      "category": "Työkalut & rakentaminen",
-      "name": "Wolfcraft® ruuvaustyökalu silmukkaruuveille ja kattokoukuille",
-      "disc": 70,
-      "sale": 2.1,
-      "reg": 6.99,
-      "inStock": false,
-      "link": "https://www.motonet.fi/tuote/wolfcraft-ruuvaustyokalu-silmukkaruuveille-ja-kattokoukuille?product=70-19028",
-      "img": "https://cdn.broman.group/api/image/v2/image/motonet/productcode/70-19028/300/300/80/FFFFFF00.webp",
-      "first_seen": "2026-12-24T06:01:20.214307+00:00"
-    },
-    {
       "shop": "Kärkkäinen",
       "category": "Muut",
       "name": "Harry Potter matka värityssetti",
@@ -3063,18 +3027,6 @@
     {
       "shop": "Motonet",
       "category": "Muut",
-      "name": "Super B ketjun venymämittari",
-      "disc": 70,
-      "sale": 2.4,
-      "reg": 7.99,
-      "inStock": false,
-      "link": "https://www.motonet.fi/tuote/super-b-ketjun-venymamittari?product=45-00239",
-      "img": "https://cdn.broman.group/api/image/v2/image/motonet/productcode/45-00239/300/300/80/FFFFFF00.webp",
-      "first_seen": "2026-12-24T06:01:20.214307+00:00"
-    },
-    {
-      "shop": "Motonet",
-      "category": "Muut",
       "name": "Forte MP-tavaraverkko 6-koukkua",
       "disc": 70,
       "sale": 2.4,
@@ -3083,6 +3035,18 @@
       "link": "https://www.motonet.fi/tuote/forte-mp-tavaraverkko-6-koukkua?product=38-6121",
       "img": "https://cdn.broman.group/api/image/v2/image/motonet/productcode/38-6121/300/300/80/FFFFFF00.webp",
       "first_seen": "2026-12-23T16:01:26.137337+00:00"
+    },
+    {
+      "shop": "Motonet",
+      "category": "Muut",
+      "name": "Super B ketjun venymämittari",
+      "disc": 70,
+      "sale": 2.4,
+      "reg": 7.99,
+      "inStock": false,
+      "link": "https://www.motonet.fi/tuote/super-b-ketjun-venymamittari?product=45-00239",
+      "img": "https://cdn.broman.group/api/image/v2/image/motonet/productcode/45-00239/300/300/80/FFFFFF00.webp",
+      "first_seen": "2026-12-24T06:01:20.214307+00:00"
     },
     {
       "shop": "Motonet",
@@ -3098,6 +3062,18 @@
     },
     {
       "shop": "Motonet",
+      "category": "Työkalut & rakentaminen",
+      "name": "Lodge ASAHH11 kädensuojus valurautapadalle silikoni musta",
+      "disc": 70,
+      "sale": 2.4,
+      "reg": 7.99,
+      "inStock": false,
+      "link": "https://www.motonet.fi/tuote/lodge-asahh11-kadensuojus-valurautapadalle-silikoni-musta?product=85-02458",
+      "img": "https://cdn.broman.group/api/image/v2/image/motonet/productcode/85-02458/300/300/80/FFFFFF00.webp",
+      "first_seen": "2026-12-24T16:01:17.445518+00:00"
+    },
+    {
+      "shop": "Motonet",
       "category": "Muut",
       "name": "Airam Dani solar-riippulyhty 4 kpl",
       "disc": 70,
@@ -3107,6 +3083,30 @@
       "link": "https://www.motonet.fi/tuote/airam-dani-solar-riippulyhty-4-kpl?product=90-02096",
       "img": "https://cdn.broman.group/api/image/v2/image/motonet/productcode/90-02096/300/300/80/FFFFFF00.webp",
       "first_seen": "2026-12-24T06:01:20.214307+00:00"
+    },
+    {
+      "shop": "Motonet",
+      "category": "Muut",
+      "name": "GAMO Rocket 4,5 mm luoti 150 kpl",
+      "disc": 70,
+      "sale": 2.7,
+      "reg": 8.99,
+      "inStock": false,
+      "link": "https://www.motonet.fi/tuote/gamo-rocket-45-mm-luoti-150-kpl?product=53-7286",
+      "img": "https://cdn.broman.group/api/image/v2/image/motonet/productcode/53-7286/300/300/80/FFFFFF00.webp",
+      "first_seen": "2026-12-24T16:01:17.445518+00:00"
+    },
+    {
+      "shop": "Motonet",
+      "category": "Muut",
+      "name": "GAMO Rocket 5,5 mm luoti 100 kpl",
+      "disc": 70,
+      "sale": 2.7,
+      "reg": 8.99,
+      "inStock": false,
+      "link": "https://www.motonet.fi/tuote/gamo-rocket-55-mm-luoti-100-kpl?product=53-7287",
+      "img": "https://cdn.broman.group/api/image/v2/image/motonet/productcode/53-7287/300/300/80/FFFFFF00.webp",
+      "first_seen": "2026-12-24T16:01:17.445518+00:00"
     },
     {
       "shop": "Kärkkäinen",
@@ -3411,14 +3411,38 @@
     {
       "shop": "Motonet",
       "category": "Muut",
-      "name": "Led Energie Neon Streamline LED-valoputki sininen 10 W IP20",
+      "name": "Gamo Red Fire 4,5 mm luoti 125 kpl",
       "disc": 70,
       "sale": 3.0,
       "reg": 9.99,
       "inStock": false,
-      "link": "https://www.motonet.fi/tuote/led-energie-neon-streamline-led-valoputki-sininen-10-w-ip20?product=90-01856",
-      "img": "https://cdn.broman.group/api/image/v2/image/motonet/productcode/90-01856/300/300/80/FFFFFF00.webp",
-      "first_seen": "2026-12-23T06:01:24.736738+00:00"
+      "link": "https://www.motonet.fi/tuote/gamo-red-fire-45-mm-luoti-125-kpl?product=53-7323",
+      "img": "https://cdn.broman.group/api/image/v2/image/motonet/productcode/53-7323/300/300/80/FFFFFF00.webp",
+      "first_seen": "2026-12-24T16:01:17.445518+00:00"
+    },
+    {
+      "shop": "Motonet",
+      "category": "Muut",
+      "name": "Led Energie Neon Streamline LED-valoputki pinkki 10 W IP20",
+      "disc": 70,
+      "sale": 3.0,
+      "reg": 9.99,
+      "inStock": false,
+      "link": "https://www.motonet.fi/tuote/led-energie-neon-streamline-led-valoputki-pinkki-10-w-ip20?product=90-01855",
+      "img": "https://cdn.broman.group/api/image/v2/image/motonet/productcode/90-01855/300/300/80/FFFFFF00.webp",
+      "first_seen": "2026-12-24T06:01:20.214307+00:00"
+    },
+    {
+      "shop": "Motonet",
+      "category": "Piha & puutarha",
+      "name": "Woodlander hyttys- ja punkkisukat",
+      "disc": 70,
+      "sale": 3.0,
+      "reg": 9.99,
+      "inStock": false,
+      "link": "https://www.motonet.fi/tuote/woodlander-hyttys-ja-punkkisukat?product=55-10760",
+      "img": "https://cdn.broman.group/api/image/v2/image/motonet/productcode/55-10760/300/300/80/FFFFFF00.webp",
+      "first_seen": "2026-12-24T16:01:17.445518+00:00"
     },
     {
       "shop": "Motonet",
@@ -3435,14 +3459,14 @@
     {
       "shop": "Motonet",
       "category": "Muut",
-      "name": "Led Energie Neon Streamline LED-valoputki pinkki 10 W IP20",
+      "name": "Led Energie Neon Streamline LED-valoputki sininen 10 W IP20",
       "disc": 70,
       "sale": 3.0,
       "reg": 9.99,
       "inStock": false,
-      "link": "https://www.motonet.fi/tuote/led-energie-neon-streamline-led-valoputki-pinkki-10-w-ip20?product=90-01855",
-      "img": "https://cdn.broman.group/api/image/v2/image/motonet/productcode/90-01855/300/300/80/FFFFFF00.webp",
-      "first_seen": "2026-12-24T06:01:20.214307+00:00"
+      "link": "https://www.motonet.fi/tuote/led-energie-neon-streamline-led-valoputki-sininen-10-w-ip20?product=90-01856",
+      "img": "https://cdn.broman.group/api/image/v2/image/motonet/productcode/90-01856/300/300/80/FFFFFF00.webp",
+      "first_seen": "2026-12-23T06:01:24.736738+00:00"
     },
     {
       "shop": "Motonet",
@@ -3729,7 +3753,7 @@
       "reg": 24.9,
       "inStock": true,
       "link": "https://www.karkkainen.com/verkkokauppa/aikuisten-olut-kuoripuku-rooliasu-kalja",
-      "img": "https://img.karkkainen.com/images/e_trim:4/c_pad%2Cf_auto%2Ch_234%2Cq_auto%2Cw_234/v1/tuotekuvat/194099149846/aikuisten-olut-kuoripuku-xl-rooliasu.jpg",
+      "img": "https://img.karkkainen.com/images/e_trim:4/c_pad%2Cf_auto%2Ch_234%2Cq_auto%2Cw_234/v1/tuotekuvat/194099149839/aikuisten-olut-kuoripuku-l-rooliasu.jpg",
       "first_seen": "2026-12-18T16:01:32.702893+00:00"
     },
     {
@@ -3783,18 +3807,6 @@
     {
       "shop": "Motonet",
       "category": "Muut",
-      "name": "Led Energie Court solar-valonheitin 150W 1200lm 4500K",
-      "disc": 70,
-      "sale": 8.97,
-      "reg": 29.9,
-      "inStock": false,
-      "link": "https://www.motonet.fi/tuote/led-energie-court-solar-valonheitin-150w-1200lm-4500k?product=90-02347",
-      "img": "https://cdn.broman.group/api/image/v2/image/motonet/productcode/90-02347/300/300/80/FFFFFF00.webp",
-      "first_seen": "2026-12-24T06:01:20.214307+00:00"
-    },
-    {
-      "shop": "Motonet",
-      "category": "Muut",
       "name": "Mustang muurinpohjapannu 45 cm",
       "disc": 70,
       "sale": 8.97,
@@ -3802,6 +3814,30 @@
       "inStock": false,
       "link": "https://www.motonet.fi/tuote/mustang-muurinpohjapannu-45-cm?product=42-1057",
       "img": "https://cdn.broman.group/api/image/v2/image/motonet/productcode/42-1057/300/300/80/FFFFFF00.webp",
+      "first_seen": "2026-12-24T06:01:20.214307+00:00"
+    },
+    {
+      "shop": "Motonet",
+      "category": "Vapaa-aika & urheilu",
+      "name": "Gerber ComplEAT retkiaterimet",
+      "disc": 70,
+      "sale": 8.97,
+      "reg": 29.9,
+      "inStock": false,
+      "link": "https://www.motonet.fi/tuote/gerber-compleat-retkiaterimet?product=55-08101",
+      "img": "https://cdn.broman.group/api/image/v2/image/motonet/productcode/55-08101/300/300/80/FFFFFF00.webp",
+      "first_seen": "2026-12-24T16:01:17.445518+00:00"
+    },
+    {
+      "shop": "Motonet",
+      "category": "Muut",
+      "name": "Led Energie Court solar-valonheitin 150W 1200lm 4500K",
+      "disc": 70,
+      "sale": 8.97,
+      "reg": 29.9,
+      "inStock": false,
+      "link": "https://www.motonet.fi/tuote/led-energie-court-solar-valonheitin-150w-1200lm-4500k?product=90-02347",
+      "img": "https://cdn.broman.group/api/image/v2/image/motonet/productcode/90-02347/300/300/80/FFFFFF00.webp",
       "first_seen": "2026-12-24T06:01:20.214307+00:00"
     },
     {
@@ -3846,7 +3882,7 @@
       "name": "That'So Face Up meikkisuihke",
       "disc": 70,
       "sale": 10.77,
-      "reg": 35.9,
+      "reg": 478.67,
       "inStock": true,
       "link": "https://www.karkkainen.com/verkkokauppa/that-so-face-up-meikkisuihke",
       "img": "https://img.karkkainen.com/images/e_trim:4/c_pad%2Cf_auto%2Ch_234%2Cq_auto%2Cw_234/v1/tuotekuvat/8057737285264/that-so-face-up-medium-nude-meikkisuihke.jpg",
@@ -3913,54 +3949,6 @@
       "first_seen": "2026-12-24T06:01:20.214307+00:00"
     },
     {
-      "shop": "Motonet",
-      "category": "Muut",
-      "name": "Wolfcraft® teräsrankapihdit",
-      "disc": 70,
-      "sale": 14.97,
-      "reg": 49.9,
-      "inStock": false,
-      "link": "https://www.motonet.fi/tuote/wolfcraft-terasrankapihdit?product=70-03841",
-      "img": "https://cdn.broman.group/api/image/v2/image/motonet/productcode/70-03841/300/300/80/FFFFFF00.webp",
-      "first_seen": "2026-12-23T06:01:24.736738+00:00"
-    },
-    {
-      "shop": "Motonet",
-      "category": "Muut",
-      "name": "Merikarttasarja A Viipuri-Helsinki 2016",
-      "disc": 70,
-      "sale": 16.47,
-      "reg": 54.9,
-      "inStock": false,
-      "link": "https://www.motonet.fi/tuote/merikarttasarja-a-viipuri-helsinki-2016?product=50-01357",
-      "img": "https://cdn.broman.group/api/image/v2/image/motonet/productcode/50-01357/300/300/80/FFFFFF00.webp",
-      "first_seen": "2026-12-24T06:01:20.214307+00:00"
-    },
-    {
-      "shop": "Motonet",
-      "category": "Muut",
-      "name": "100% Armega Deep Red kelkkalasit keltainen linssi",
-      "disc": 70,
-      "sale": 19.47,
-      "reg": 64.9,
-      "inStock": false,
-      "link": "https://www.motonet.fi/tuote/100percent-armega-deep-red-kelkkalasit-keltainen-linssi?product=40-20058",
-      "img": "https://cdn.broman.group/api/image/v2/image/motonet/productcode/40-20058/300/300/80/FFFFFF00.webp",
-      "first_seen": "2026-12-24T06:01:20.214307+00:00"
-    },
-    {
-      "shop": "Motonet",
-      "category": "Koti & sisustus",
-      "name": "100% Armega Complex kelkkalasit sininen peililinssi",
-      "disc": 70,
-      "sale": 20.97,
-      "reg": 69.9,
-      "inStock": false,
-      "link": "https://www.motonet.fi/tuote/100percent-armega-complex-kelkkalasit-sininen-peililinssi?product=40-20064",
-      "img": "https://cdn.broman.group/api/image/v2/image/motonet/productcode/40-20064/300/300/80/FFFFFF00.webp",
-      "first_seen": "2026-12-24T06:01:20.214307+00:00"
-    },
-    {
       "shop": "Outlet PC",
       "category": "Elintarvikkeet",
       "name": "Picart Select Adult Light Märkäruoka koirille kanalla ja kalkkunalla, pakkaus 24 x 400 g (Vanh: 30/06/2027)",
@@ -3995,18 +3983,6 @@
       "link": "https://outlet-pc.com/FI/products/itools-itmf49-maletin-de-herramientas-de-acero-al-carbono-49-piezas",
       "img": "https://cdn.shopify.com/s/files/1/0680/4219/5247/files/51pZNW7SwdL.jpg?v=1783020917&width=240&height=240&pad_color=ffffff",
       "first_seen": "2026-12-16T06:01:21.114786+00:00"
-    },
-    {
-      "shop": "Motonet",
-      "category": "Muut",
-      "name": "Vetokiilahihna, Variomatic 98-34047",
-      "disc": 70,
-      "sale": 41.7,
-      "reg": 139.0,
-      "inStock": false,
-      "link": "https://www.motonet.fi/tuote/vetokiilahihna-variomatic-98-34047?product=98-34047",
-      "img": "https://cdn.broman.group/api/image/v2/image/motonet/productcode/98-34047/300/300/80/FFFFFF00.webp",
-      "first_seen": "2026-12-24T06:01:20.214307+00:00"
     },
     {
       "shop": "Motonet",
@@ -6959,6 +6935,18 @@
       "link": "https://www.emc24.fi/tuote/sachs-kytkimen-painelevy-bmw-k-1-k-100-k-1100-3071086331",
       "img": "https://www.emc24.fi/wp-content/uploads/2026/08/SX_moto_img_clutch-pressure-plate-300x300.jpg",
       "first_seen": "2026-12-03T07:51:50.071689+00:00"
+    },
+    {
+      "shop": "Verkkokauppa.com",
+      "category": "Muut",
+      "name": "Traeger ModiFIRE Fish & Veggie Stainless Steel Grill Tray -kala- ja vihanneskori",
+      "disc": 61,
+      "sale": 54.0,
+      "reg": 138.99,
+      "inStock": true,
+      "link": "https://www.verkkokauppa.com/fi/outlet/yksittaiskappaleet/1771025",
+      "img": "https://static.verkcdn.com/kuvastin/w:136/h:84/rt:fit/q:80/exar:1/sh:0.5/t:1/plain/images/33/2_860905-1964x1240.jpg",
+      "first_seen": "2026-12-24T16:01:17.445518+00:00"
     },
     {
       "shop": "EMC24",
@@ -15074,18 +15062,6 @@
     },
     {
       "shop": "Outlet PC",
-      "category": "Lapset & vauvat",
-      "name": "Dodot Pants Koko 8 Vaippahousut 21 kpl 360° istuvuus Vuotosuoja Ultra-imukykyinen Vaurioitunut pakkaus",
-      "disc": 58,
-      "sale": 7.99,
-      "reg": 19.0,
-      "inStock": true,
-      "link": "https://outlet-pc.com/FI/products/dodot-pants-talla-8-panal-braguita-21-uds-ajuste-360-antifugas-ultra-absorbente-embalaje-deteriorado",
-      "img": "https://cdn.shopify.com/s/files/1/0680/4219/5247/files/81Y6QLvjvEL.jpg?v=1771618336&width=240&height=240&pad_color=ffffff",
-      "first_seen": "2026-12-24T06:01:20.214307+00:00"
-    },
-    {
-      "shop": "Outlet PC",
       "category": "Elintarvikkeet",
       "name": "PICART Select Adult Sterilised Kana ja nauta märkäruoka steriloiduille kissoille 24 x 95 g (Vanh: 20/09/2027)",
       "disc": 58,
@@ -15655,7 +15631,7 @@
       "disc": 56,
       "sale": 40.0,
       "reg": 89.95,
-      "inStock": true,
+      "inStock": false,
       "link": "https://www.saastokuoppa.fi/vaatteet/torstai-pitka-toppaliivi-musta-36/p/6438522761064/",
       "img": "https://www.saastokuoppa.fi/storage/product_images/4/listaus_torstaipitkatoppaliivimusta36_6438522761064_b762ac76cb6d_1.webp",
       "first_seen": "2026-12-03T07:51:50.071689+00:00"
@@ -16717,18 +16693,6 @@
       "first_seen": "2026-12-21T06:01:19.413079+00:00"
     },
     {
-      "shop": "Verkkokauppa.com",
-      "category": "Elektroniikka",
-      "name": "Unihertz Jelly Star -puhelin, 256/8 Gt, sininen",
-      "disc": 52,
-      "sale": 167.0,
-      "reg": 349.0,
-      "inStock": true,
-      "link": "https://www.verkkokauppa.com/fi/outlet/yksittaiskappaleet/1770176",
-      "img": "https://static.verkcdn.com/kuvastin/w:136/h:84/rt:fit/q:80/exar:1/sh:0.5/t:1/plain/images/20/2_905728-392x741.jpeg",
-      "first_seen": "2026-12-23T16:01:26.137337+00:00"
-    },
-    {
       "shop": "EMC24",
       "category": "Auto & moto",
       "name": "Parts+ Tuulisuojan kuminen KIINNITYSLENKKI (86-987), Yamaha/yleismalli",
@@ -17617,18 +17581,6 @@
       "first_seen": "2026-12-18T16:01:32.702893+00:00"
     },
     {
-      "shop": "Motonet",
-      "category": "Muut",
-      "name": "Tarra Pimp Ur Ride Warning Backseat driving",
-      "disc": 50,
-      "sale": 1.0,
-      "reg": 1.99,
-      "inStock": false,
-      "link": "https://www.motonet.fi/tuote/tarra-pimp-ur-ride-warning-backseat-driving?product=65-01576",
-      "img": "https://cdn.broman.group/api/image/v2/image/motonet/productcode/65-01576/300/300/80/FFFFFF00.webp",
-      "first_seen": "2026-12-24T06:01:20.214307+00:00"
-    },
-    {
       "shop": "EMC24",
       "category": "Auto & moto",
       "name": "O-RING 25X2.0MM",
@@ -17639,6 +17591,18 @@
       "link": "https://www.emc24.fi/tuote/o-ring-25x2-0mm",
       "img": "https://www.emc24.fi/wp-content/uploads/2024/01/sym-logo-1000x1000-1-300x300.png",
       "first_seen": "2026-12-03T07:51:50.071689+00:00"
+    },
+    {
+      "shop": "Motonet",
+      "category": "Elintarvikkeet",
+      "name": "Poppamies Rub One For All mausteseos ilman lisättyä suolaa 50 g",
+      "disc": 50,
+      "sale": 1.24,
+      "reg": 2.49,
+      "inStock": false,
+      "link": "https://www.motonet.fi/tuote/poppamies-rub-one-for-all-mausteseos-ilman-lisattya-suolaa-50-g?product=85-03380",
+      "img": "https://cdn.broman.group/api/image/v2/image/motonet/productcode/85-03380/300/300/80/FFFFFF00.webp",
+      "first_seen": "2026-12-24T16:01:17.445518+00:00"
     },
     {
       "shop": "EMC24",
@@ -17891,6 +17855,18 @@
       "link": "https://www.karkkainen.com/verkkokauppa/sevi-q-quokka-elainkirjain",
       "img": "https://img.karkkainen.com/images/e_trim:4/c_pad%2Cf_auto%2Ch_234%2Cq_auto%2Cw_234/v1/tuotekuvat/8003444830174/sevi-q-quokka-elainkirjain.jpg",
       "first_seen": "2026-12-18T16:01:32.702893+00:00"
+    },
+    {
+      "shop": "Motonet",
+      "category": "Piha & puutarha",
+      "name": "Roastmaster grillialusta 3 kpl pyöreä",
+      "disc": 50,
+      "sale": 1.5,
+      "reg": 2.99,
+      "inStock": false,
+      "link": "https://www.motonet.fi/tuote/roastmaster-grillialusta-3-kpl-pyorea?product=85-00965",
+      "img": "https://cdn.broman.group/api/image/v2/image/motonet/productcode/85-00965/300/300/80/FFFFFF00.webp",
+      "first_seen": "2026-12-24T16:01:17.445518+00:00"
     },
     {
       "shop": "Motonet",
@@ -19707,6 +19683,18 @@
     {
       "shop": "Motonet",
       "category": "Muut",
+      "name": "Mastercraft metalliviila latta 8\"",
+      "disc": 50,
+      "sale": 2.5,
+      "reg": 4.99,
+      "inStock": false,
+      "link": "https://www.motonet.fi/tuote/mastercraft-metalliviila-latta-8?product=70-13200",
+      "img": "https://cdn.broman.group/api/image/v2/image/motonet/productcode/70-13200/300/300/80/FFFFFF00.webp",
+      "first_seen": "2026-12-24T16:01:17.445518+00:00"
+    },
+    {
+      "shop": "Motonet",
+      "category": "Muut",
       "name": "Finbullet lateksisivellin 100 mm ja 120 mm",
       "disc": 50,
       "sale": 2.5,
@@ -20463,18 +20451,6 @@
     {
       "shop": "Motonet",
       "category": "Elintarvikkeet",
-      "name": "Marabou Maitosuklaa nappirulla 74 g (4 kpl)",
-      "disc": 50,
-      "sale": 2.99,
-      "reg": 5.96,
-      "inStock": false,
-      "link": "https://www.motonet.fi/tuote/marabou-maitosuklaa-nappirulla-74-g?product=86-03528",
-      "img": "https://cdn.broman.group/api/image/v2/image/motonet/productcode/86-03528/300/300/80/FFFFFF00.webp",
-      "first_seen": "2026-12-23T06:01:24.736738+00:00"
-    },
-    {
-      "shop": "Motonet",
-      "category": "Elintarvikkeet",
       "name": "Marabou Minttusuklaa nappirulla 78 g (4 kpl)",
       "disc": 50,
       "sale": 2.99,
@@ -20483,6 +20459,18 @@
       "link": "https://www.motonet.fi/tuote/marabou-minttusuklaa-nappirulla-78-g?product=86-03525",
       "img": "https://cdn.broman.group/api/image/v2/image/motonet/productcode/86-03525/300/300/80/FFFFFF00.webp",
       "first_seen": "2026-12-17T16:01:13.006792+00:00"
+    },
+    {
+      "shop": "Motonet",
+      "category": "Elintarvikkeet",
+      "name": "Marabou Maitosuklaa nappirulla 74 g (4 kpl)",
+      "disc": 50,
+      "sale": 2.99,
+      "reg": 5.96,
+      "inStock": false,
+      "link": "https://www.motonet.fi/tuote/marabou-maitosuklaa-nappirulla-74-g?product=86-03528",
+      "img": "https://cdn.broman.group/api/image/v2/image/motonet/productcode/86-03528/300/300/80/FFFFFF00.webp",
+      "first_seen": "2026-12-23T06:01:24.736738+00:00"
     },
     {
       "shop": "Outlet PC",
@@ -20655,18 +20643,6 @@
     {
       "shop": "Kärkkäinen",
       "category": "Muut",
-      "name": "3D LiveLife Pictures Seal Pups juliste",
-      "disc": 50,
-      "sale": 3.0,
-      "reg": 5.99,
-      "inStock": true,
-      "link": "https://www.karkkainen.com/verkkokauppa/3d-livelife-pictures-seal-pups-juliste",
-      "img": "https://img.karkkainen.com/images/e_trim:4/c_pad%2Cf_auto%2Ch_234%2Cq_auto%2Cw_234/v1/tuotekuvat/5055727542734_1/3d-livelife-seal-pups-juliste.jpg",
-      "first_seen": "2026-12-19T16:01:31.478721+00:00"
-    },
-    {
-      "shop": "Kärkkäinen",
-      "category": "Muut",
       "name": "3D LiveLife Pictures Greener Pastures juliste",
       "disc": 50,
       "sale": 3.0,
@@ -20822,15 +20798,15 @@
     },
     {
       "shop": "Motonet",
-      "category": "Auto & moto",
-      "name": "MTX Automotive kuormaliina räikällä, 500 kg, 25 mm x 5 m",
+      "category": "Muut",
+      "name": "Gamo G-Hammer luoti 5,5 mm 200 kpl",
       "disc": 50,
-      "sale": 3.0,
-      "reg": 5.99,
+      "sale": 3.24,
+      "reg": 6.49,
       "inStock": false,
-      "link": "https://www.motonet.fi/tuote/mtx-automotive-kuormaliina-raikalla-500-kg-25-mm-x-5-m?product=65-00868",
-      "img": "https://cdn.broman.group/api/image/v2/image/motonet/productcode/65-00868/300/300/80/FFFFFF00.webp",
-      "first_seen": "2026-12-24T06:01:20.214307+00:00"
+      "link": "https://www.motonet.fi/tuote/gamo-g-hammer-luoti-55-mm-200-kpl?product=55-13137",
+      "img": "https://cdn.broman.group/api/image/v2/image/motonet/productcode/55-13137/300/300/80/FFFFFF00.webp",
+      "first_seen": "2026-12-24T16:01:17.445518+00:00"
     },
     {
       "shop": "EMC24",
@@ -21483,6 +21459,18 @@
     {
       "shop": "Motonet",
       "category": "Muut",
+      "name": "Gamo aseöljy 60 ml",
+      "disc": 50,
+      "sale": 3.5,
+      "reg": 6.99,
+      "inStock": false,
+      "link": "https://www.motonet.fi/tuote/gamo-aseoljy-60-ml?product=55-12430",
+      "img": "https://cdn.broman.group/api/image/v2/image/motonet/productcode/55-12430/300/300/80/FFFFFF00.webp",
+      "first_seen": "2026-12-24T16:01:17.445518+00:00"
+    },
+    {
+      "shop": "Motonet",
+      "category": "Muut",
       "name": "Laattaviila puolipyöreä",
       "disc": 50,
       "sale": 3.5,
@@ -22079,6 +22067,18 @@
       "link": "https://www.motonet.fi/tuote/iceman-vesisailio-kokoonmeneva-15-l?product=42-2086",
       "img": "https://cdn.broman.group/api/image/v2/image/motonet/productcode/42-2086/300/300/80/FFFFFF00.webp",
       "first_seen": "2026-12-23T06:01:24.736738+00:00"
+    },
+    {
+      "shop": "Motonet",
+      "category": "Muut",
+      "name": "Weber savustuslastut siipikarja",
+      "disc": 50,
+      "sale": 4.0,
+      "reg": 7.99,
+      "inStock": false,
+      "link": "https://www.motonet.fi/tuote/weber-savustuslastut-siipikarja?product=85-00806",
+      "img": "https://cdn.broman.group/api/image/v2/image/motonet/productcode/85-00806/300/300/80/FFFFFF00.webp",
+      "first_seen": "2026-12-24T16:01:17.445518+00:00"
     },
     {
       "shop": "Motonet",
@@ -22755,18 +22755,6 @@
     {
       "shop": "Kärkkäinen",
       "category": "Elektroniikka",
-      "name": "Swissten Samsung Galaxy S23 FE kameran linssin suojalasi",
-      "disc": 50,
-      "sale": 4.5,
-      "reg": 8.99,
-      "inStock": true,
-      "link": "https://www.karkkainen.com/verkkokauppa/swissten-samsung-galaxy-s23-fe-kameran-linssin-suojalasi",
-      "img": "https://img.karkkainen.com/images/e_trim:4/c_pad%2Cf_auto%2Ch_234%2Cq_auto%2Cw_234/v1/tuotekuvat/8595217486805/swissten-galaxy-s23-fe-linssinsuoja.jpg",
-      "first_seen": "2026-12-18T16:01:32.702893+00:00"
-    },
-    {
-      "shop": "Kärkkäinen",
-      "category": "Elektroniikka",
       "name": "Swissten Samsung Galaxy A15/A15 5G kameran linssin suojalasi",
       "disc": 50,
       "sale": 4.5,
@@ -22774,6 +22762,18 @@
       "inStock": true,
       "link": "https://www.karkkainen.com/verkkokauppa/swissten-samsung-galaxy-a15-a15-5g-kameran-linssin-suojalasi",
       "img": "https://img.karkkainen.com/images/e_trim:4/c_pad%2Cf_auto%2Ch_234%2Cq_auto%2Cw_234/v1/tuotekuvat/8595217486881/swissten-galaxy-a15-a15-5g-linssinsuoja.jpg",
+      "first_seen": "2026-12-18T16:01:32.702893+00:00"
+    },
+    {
+      "shop": "Kärkkäinen",
+      "category": "Elektroniikka",
+      "name": "Swissten Samsung Galaxy S23 FE kameran linssin suojalasi",
+      "disc": 50,
+      "sale": 4.5,
+      "reg": 8.99,
+      "inStock": true,
+      "link": "https://www.karkkainen.com/verkkokauppa/swissten-samsung-galaxy-s23-fe-kameran-linssin-suojalasi",
+      "img": "https://img.karkkainen.com/images/e_trim:4/c_pad%2Cf_auto%2Ch_234%2Cq_auto%2Cw_234/v1/tuotekuvat/8595217486805/swissten-galaxy-s23-fe-linssinsuoja.jpg",
       "first_seen": "2026-12-18T16:01:32.702893+00:00"
     },
     {
@@ -23871,18 +23871,6 @@
     {
       "shop": "Motonet",
       "category": "Muut",
-      "name": "Wolfcraft maalinkaavin Pro 38 mm",
-      "disc": 50,
-      "sale": 5.0,
-      "reg": 9.99,
-      "inStock": false,
-      "link": "https://www.motonet.fi/tuote/wolfcraft-maalinkaavin-pro-38-mm?product=75-00959",
-      "img": "https://cdn.broman.group/api/image/v2/image/motonet/productcode/75-00959/300/300/80/FFFFFF00.webp",
-      "first_seen": "2026-12-23T06:01:24.736738+00:00"
-    },
-    {
-      "shop": "Motonet",
-      "category": "Muut",
       "name": "DZ Hardware Vilkku kirkas 12V 10W o/e tai v/t",
       "disc": 50,
       "sale": 5.0,
@@ -23895,18 +23883,6 @@
     {
       "shop": "Motonet",
       "category": "Työkalut & rakentaminen",
-      "name": "Fiskars PRO rautasahan varaterä 24 tpi 300 mm",
-      "disc": 50,
-      "sale": 5.0,
-      "reg": 9.99,
-      "inStock": false,
-      "link": "https://www.motonet.fi/tuote/fiskars-pro-rautasahan-varatera-24-tpi-300-mm?product=70-17512",
-      "img": "https://cdn.broman.group/api/image/v2/image/motonet/productcode/70-17512/300/300/80/FFFFFF00.webp",
-      "first_seen": "2026-12-23T06:01:24.736738+00:00"
-    },
-    {
-      "shop": "Motonet",
-      "category": "Työkalut & rakentaminen",
       "name": "Fiskars PRO PowerTooth® vetosahan varaterä 19 tpi 150 mm",
       "disc": 50,
       "sale": 5.0,
@@ -23914,6 +23890,30 @@
       "inStock": false,
       "link": "https://www.motonet.fi/tuote/fiskars-pro-powertooth-vetosahan-varatera-19-tpi-150-mm?product=70-17506",
       "img": "https://cdn.broman.group/api/image/v2/image/motonet/productcode/70-17506/300/300/80/FFFFFF00.webp",
+      "first_seen": "2026-12-23T06:01:24.736738+00:00"
+    },
+    {
+      "shop": "Motonet",
+      "category": "Muut",
+      "name": "Wolfcraft maalinkaavin Pro 38 mm",
+      "disc": 50,
+      "sale": 5.0,
+      "reg": 9.99,
+      "inStock": false,
+      "link": "https://www.motonet.fi/tuote/wolfcraft-maalinkaavin-pro-38-mm?product=75-00959",
+      "img": "https://cdn.broman.group/api/image/v2/image/motonet/productcode/75-00959/300/300/80/FFFFFF00.webp",
+      "first_seen": "2026-12-23T06:01:24.736738+00:00"
+    },
+    {
+      "shop": "Motonet",
+      "category": "Työkalut & rakentaminen",
+      "name": "Fiskars PRO rautasahan varaterä 24 tpi 300 mm",
+      "disc": 50,
+      "sale": 5.0,
+      "reg": 9.99,
+      "inStock": false,
+      "link": "https://www.motonet.fi/tuote/fiskars-pro-rautasahan-varatera-24-tpi-300-mm?product=70-17512",
+      "img": "https://cdn.broman.group/api/image/v2/image/motonet/productcode/70-17512/300/300/80/FFFFFF00.webp",
       "first_seen": "2026-12-23T06:01:24.736738+00:00"
     },
     {
@@ -24011,18 +24011,6 @@
       "link": "https://www.karkkainen.com/verkkokauppa/geetee-340-g-harjapaavasara",
       "img": "https://img.karkkainen.com/images/e_trim:4/c_pad%2Cf_auto%2Ch_234%2Cq_auto%2Cw_234/v1/tuotekuvat/4711200654820/geetee-harjapaavasara-340g.jpg",
       "first_seen": "2026-12-18T16:01:32.702893+00:00"
-    },
-    {
-      "shop": "Motonet",
-      "category": "Vapaa-aika & urheilu",
-      "name": "Nils Master Raptor pystypilkki 50 mm 5,6 g",
-      "disc": 50,
-      "sale": 5.45,
-      "reg": 10.9,
-      "inStock": false,
-      "link": "https://www.motonet.fi/tuote/nils-master-raptor-pystypilkki-50-mm-56-g?product=55-23876",
-      "img": "https://cdn.broman.group/api/image/v2/image/motonet/productcode/55-23876/300/300/80/FFFFFF00.webp",
-      "first_seen": "2026-12-24T06:01:20.214307+00:00"
     },
     {
       "shop": "Säästökuoppa",
@@ -24155,18 +24143,6 @@
       "link": "https://www.karkkainen.com/verkkokauppa/london-grace-nail-strengthener",
       "img": "https://img.karkkainen.com/images/e_trim:4/c_pad%2Cf_auto%2Ch_234%2Cq_auto%2Cw_234/v1/tuotekuvat/5060696790574/london-grace-nail-strengthener.jpg",
       "first_seen": "2026-12-23T06:01:24.736738+00:00"
-    },
-    {
-      "shop": "Motonet",
-      "category": "Työkalut & rakentaminen",
-      "name": "Wolfcraft® oksaporanterä 20 mm",
-      "disc": 50,
-      "sale": 5.95,
-      "reg": 11.9,
-      "inStock": false,
-      "link": "https://www.motonet.fi/tuote/wolfcraft-oksaporantera-20-mm?product=70-03835",
-      "img": "https://cdn.broman.group/api/image/v2/image/motonet/productcode/70-03835/300/300/80/FFFFFF00.webp",
-      "first_seen": "2026-12-24T06:01:20.214307+00:00"
     },
     {
       "shop": "Säästökuoppa",
@@ -24589,6 +24565,42 @@
       "first_seen": "2026-12-18T16:01:32.702893+00:00"
     },
     {
+      "shop": "Motonet",
+      "category": "Piha & puutarha",
+      "name": "Roastmaster grillipannu RST",
+      "disc": 50,
+      "sale": 6.45,
+      "reg": 12.9,
+      "inStock": false,
+      "link": "https://www.motonet.fi/tuote/roastmaster-grillipannu-rst?product=85-02813",
+      "img": "https://cdn.broman.group/api/image/v2/image/motonet/productcode/85-02813/300/300/80/FFFFFF00.webp",
+      "first_seen": "2026-12-24T16:01:17.445518+00:00"
+    },
+    {
+      "shop": "Motonet",
+      "category": "Muut",
+      "name": "Gamo PBA Raptor lyijytön luoti 4,5 mm 100 kpl",
+      "disc": 50,
+      "sale": 6.45,
+      "reg": 12.9,
+      "inStock": false,
+      "link": "https://www.motonet.fi/tuote/gamo-pba-raptor-lyijyton-luoti-45-mm-100-kpl?product=55-18680",
+      "img": "https://cdn.broman.group/api/image/v2/image/motonet/productcode/55-18680/300/300/80/FFFFFF00.webp",
+      "first_seen": "2026-12-24T16:01:17.445518+00:00"
+    },
+    {
+      "shop": "Motonet",
+      "category": "Muut",
+      "name": "Gamo PBA Raptor lyijytön luoti 5,5 mm 50 kpl",
+      "disc": 50,
+      "sale": 6.45,
+      "reg": 12.9,
+      "inStock": false,
+      "link": "https://www.motonet.fi/tuote/gamo-pba-raptor-lyijyton-luoti-55-mm-50-kpl?product=55-18671",
+      "img": "https://cdn.broman.group/api/image/v2/image/motonet/productcode/55-18671/300/300/80/FFFFFF00.webp",
+      "first_seen": "2026-12-24T16:01:17.445518+00:00"
+    },
+    {
       "shop": "Säästökuoppa",
       "category": "Koti & sisustus",
       "name": "4living adventtikynttelikkö 8cm",
@@ -24907,7 +24919,7 @@
       "disc": 50,
       "sale": 6.47,
       "reg": 12.95,
-      "inStock": true,
+      "inStock": false,
       "link": "https://www.saastokuoppa.fi/tuote/valoverho-200led-1x2m-ip44-lammin-valk/p/6438159329330/",
       "img": "https://www.saastokuoppa.fi/storage/product_images/0/listaus_valoverho200led1x2mip44lammin.valk_6438159329330_66d4734fd023_1.webp",
       "first_seen": "2026-12-22T16:01:22.230636+00:00"
@@ -25334,6 +25346,18 @@
     },
     {
       "shop": "Motonet",
+      "category": "Muut",
+      "name": "Modestone GlowPad",
+      "disc": 50,
+      "sale": 7.45,
+      "reg": 14.9,
+      "inStock": false,
+      "link": "https://www.motonet.fi/tuote/modestone-glowpad?product=55-23873",
+      "img": "https://cdn.broman.group/api/image/v2/image/motonet/productcode/55-23873/300/300/80/FFFFFF00.webp",
+      "first_seen": "2026-12-23T16:01:26.137337+00:00"
+    },
+    {
+      "shop": "Motonet",
       "category": "Auto & moto",
       "name": "Super B jarrulevyn suoristustyökalu",
       "disc": 50,
@@ -25347,38 +25371,14 @@
     {
       "shop": "Motonet",
       "category": "Muut",
-      "name": "Modestone GlowPad",
+      "name": "Roastmaster grillaussetti",
       "disc": 50,
       "sale": 7.45,
       "reg": 14.9,
       "inStock": false,
-      "link": "https://www.motonet.fi/tuote/modestone-glowpad?product=55-23873",
-      "img": "https://cdn.broman.group/api/image/v2/image/motonet/productcode/55-23873/300/300/80/FFFFFF00.webp",
-      "first_seen": "2026-12-23T16:01:26.137337+00:00"
-    },
-    {
-      "shop": "Motonet",
-      "category": "Muut",
-      "name": "Wolfcraft EHZ Easy/PRO Pro Max pikapuristimen jatkokappale",
-      "disc": 50,
-      "sale": 7.45,
-      "reg": 14.9,
-      "inStock": false,
-      "link": "https://www.motonet.fi/tuote/wolfcraft-ehz-easypro-pro-max-pikapuristimen-jatkokappale?product=70-23192",
-      "img": "https://cdn.broman.group/api/image/v2/image/motonet/productcode/70-23192/300/300/80/FFFFFF00.webp",
-      "first_seen": "2026-12-23T06:01:24.736738+00:00"
-    },
-    {
-      "shop": "Motonet",
-      "category": "Työkalut & rakentaminen",
-      "name": "Fiskars PRO PowerTooth vetosahan varaterä 13 tpi 250 mm",
-      "disc": 50,
-      "sale": 7.45,
-      "reg": 14.9,
-      "inStock": false,
-      "link": "https://www.motonet.fi/tuote/fiskars-pro-powertooth-vetosahan-varatera-13-tpi-250-mm?product=70-17505",
-      "img": "https://cdn.broman.group/api/image/v2/image/motonet/productcode/70-17505/300/300/80/FFFFFF00.webp",
-      "first_seen": "2026-12-23T06:01:24.736738+00:00"
+      "link": "https://www.motonet.fi/tuote/roastmaster-grillaussetti?product=85-00946",
+      "img": "https://cdn.broman.group/api/image/v2/image/motonet/productcode/85-00946/300/300/80/FFFFFF00.webp",
+      "first_seen": "2026-12-24T16:01:17.445518+00:00"
     },
     {
       "shop": "Motonet",
@@ -25395,14 +25395,38 @@
     {
       "shop": "Motonet",
       "category": "Muut",
-      "name": "Zefal Kid MTB lokasuojasetti",
+      "name": "Wolfcraft EHZ Easy/PRO Pro Max pikapuristimen jatkokappale",
       "disc": 50,
       "sale": 7.45,
       "reg": 14.9,
       "inStock": false,
-      "link": "https://www.motonet.fi/tuote/zefal-kid-mtb-lokasuojasetti?product=45-02780",
-      "img": "https://cdn.broman.group/api/image/v2/image/motonet/productcode/45-02780/300/300/80/FFFFFF00.webp",
-      "first_seen": "2026-12-24T06:01:20.214307+00:00"
+      "link": "https://www.motonet.fi/tuote/wolfcraft-ehz-easypro-pro-max-pikapuristimen-jatkokappale?product=70-23192",
+      "img": "https://cdn.broman.group/api/image/v2/image/motonet/productcode/70-23192/300/300/80/FFFFFF00.webp",
+      "first_seen": "2026-12-23T06:01:24.736738+00:00"
+    },
+    {
+      "shop": "Motonet",
+      "category": "Piha & puutarha",
+      "name": "AX4 Suojapeite ruohonleikkurille M, musta",
+      "disc": 50,
+      "sale": 7.45,
+      "reg": 14.9,
+      "inStock": false,
+      "link": "https://www.motonet.fi/tuote/ax4-suojapeite-ruohonleikkurille-m-musta?product=85-01641",
+      "img": "https://cdn.broman.group/api/image/v2/image/motonet/productcode/85-01641/300/300/80/FFFFFF00.webp",
+      "first_seen": "2026-12-24T16:01:17.445518+00:00"
+    },
+    {
+      "shop": "Motonet",
+      "category": "Työkalut & rakentaminen",
+      "name": "Fiskars PRO PowerTooth vetosahan varaterä 13 tpi 250 mm",
+      "disc": 50,
+      "sale": 7.45,
+      "reg": 14.9,
+      "inStock": false,
+      "link": "https://www.motonet.fi/tuote/fiskars-pro-powertooth-vetosahan-varatera-13-tpi-250-mm?product=70-17505",
+      "img": "https://cdn.broman.group/api/image/v2/image/motonet/productcode/70-17505/300/300/80/FFFFFF00.webp",
+      "first_seen": "2026-12-23T06:01:24.736738+00:00"
     },
     {
       "shop": "Säästökuoppa",
@@ -26719,7 +26743,7 @@
       "disc": 50,
       "sale": 9.47,
       "reg": 18.95,
-      "inStock": true,
+      "inStock": false,
       "link": "https://www.saastokuoppa.fi/tuote/joulupukki-kiikkutuolissa-35cm/p/8721037627139/",
       "img": "https://www.saastokuoppa.fi/storage/product_images/9/listaus_joulupukkikiikkutuolissa35cm_8721037627139_cd866cefe9c0_1.webp",
       "first_seen": "2026-12-22T16:01:22.230636+00:00"
@@ -27026,6 +27050,54 @@
     },
     {
       "shop": "Motonet",
+      "category": "Elektroniikka",
+      "name": "Hama HDMI-kaapeli, HDMI uros - HDMI uros, \"Premium\", 4K, Ethernet, 1,5 m",
+      "disc": 50,
+      "sale": 9.95,
+      "reg": 19.9,
+      "inStock": false,
+      "link": "https://www.motonet.fi/tuote/hama-hdmi-kaapeli-hdmi-uros-hdmi-uros-premium-4k-ethernet-15-m?product=95-02084",
+      "img": "https://cdn.broman.group/api/image/v2/image/motonet/productcode/95-02084/300/300/80/FFFFFF00.webp",
+      "first_seen": "2026-12-24T16:01:17.445518+00:00"
+    },
+    {
+      "shop": "Motonet",
+      "category": "Muut",
+      "name": "Gamo neopreeninen asehihna oranssi",
+      "disc": 50,
+      "sale": 9.95,
+      "reg": 19.9,
+      "inStock": false,
+      "link": "https://www.motonet.fi/tuote/gamo-neopreeninen-asehihna-oranssi?product=55-12433",
+      "img": "https://cdn.broman.group/api/image/v2/image/motonet/productcode/55-12433/300/300/80/FFFFFF00.webp",
+      "first_seen": "2026-12-24T16:01:17.445518+00:00"
+    },
+    {
+      "shop": "Motonet",
+      "category": "Muut",
+      "name": "Gamo aseenpuhdistuspuikko neljällä puhdistuspäällä",
+      "disc": 50,
+      "sale": 9.95,
+      "reg": 19.9,
+      "inStock": false,
+      "link": "https://www.motonet.fi/tuote/gamo-aseenpuhdistuspuikko-neljalla-puhdistuspaalla?product=55-18903",
+      "img": "https://cdn.broman.group/api/image/v2/image/motonet/productcode/55-18903/300/300/80/FFFFFF00.webp",
+      "first_seen": "2026-12-24T16:01:17.445518+00:00"
+    },
+    {
+      "shop": "Motonet",
+      "category": "Muut",
+      "name": "Gamo aseenpuhdistuspuikko kahdella puhdistuspäällä",
+      "disc": 50,
+      "sale": 9.95,
+      "reg": 19.9,
+      "inStock": false,
+      "link": "https://www.motonet.fi/tuote/gamo-aseenpuhdistuspuikko-kahdella-puhdistuspaalla?product=55-18901",
+      "img": "https://cdn.broman.group/api/image/v2/image/motonet/productcode/55-18901/300/300/80/FFFFFF00.webp",
+      "first_seen": "2026-12-24T16:01:17.445518+00:00"
+    },
+    {
+      "shop": "Motonet",
       "category": "Muut",
       "name": "DZ Hardware Umpion kiinnikepari pituus 105mm",
       "disc": 50,
@@ -27059,18 +27131,6 @@
       "link": "https://www.motonet.fi/tuote/bahco-2421g-160-ergo-lattapihdit-160-mm?product=70-13186",
       "img": "https://cdn.broman.group/api/image/v2/image/motonet/productcode/70-13186/300/300/80/FFFFFF00.webp",
       "first_seen": "2026-12-23T06:01:24.736738+00:00"
-    },
-    {
-      "shop": "Motonet",
-      "category": "Muut",
-      "name": "RoadSport Pro-Fit 6400KT roiskeläppien kiinnikesarja",
-      "disc": 50,
-      "sale": 9.95,
-      "reg": 19.9,
-      "inStock": false,
-      "link": "https://www.motonet.fi/tuote/roadsport-pro-fit-6400kt-roiskelappien-kiinnikesarja?product=40-6400",
-      "img": "https://cdn.broman.group/api/image/v2/image/motonet/productcode/40-6400/300/300/80/FFFFFF00.webp",
-      "first_seen": "2026-12-24T06:01:20.214307+00:00"
     },
     {
       "shop": "Säästökuoppa",
@@ -27163,7 +27223,7 @@
       "disc": 50,
       "sale": 9.97,
       "reg": 19.95,
-      "inStock": true,
+      "inStock": false,
       "link": "https://www.saastokuoppa.fi/tuote/finnlumor-kynttelikko-harriet-5-haara/p/6410416391618/",
       "img": "https://www.saastokuoppa.fi/storage/product_images/8/listaus_finnlumorkynttelikkoharriet5-haara_6410416391618_7fee9bd5af70_2.webp",
       "first_seen": "2026-12-22T16:01:22.230636+00:00"
@@ -28178,6 +28238,18 @@
     },
     {
       "shop": "Motonet",
+      "category": "Vapaa-aika & urheilu",
+      "name": "Retki Vedensuodatuspilli",
+      "disc": 50,
+      "sale": 12.45,
+      "reg": 24.9,
+      "inStock": false,
+      "link": "https://www.motonet.fi/tuote/retki-vedensuodatuspilli?product=55-23070",
+      "img": "https://cdn.broman.group/api/image/v2/image/motonet/productcode/55-23070/300/300/80/FFFFFF00.webp",
+      "first_seen": "2026-12-24T16:01:17.445518+00:00"
+    },
+    {
+      "shop": "Motonet",
       "category": "Piha & puutarha",
       "name": "Easy cooking sähkögrilli 2000 W",
       "disc": 50,
@@ -28851,13 +28923,13 @@
     {
       "shop": "Motonet",
       "category": "Auto & moto",
-      "name": "Bahco 2800-150 lukkorengaspihdit sisä suora",
+      "name": "Bahco 2890-140 lukkorengaspihdit sisä taitettu",
       "disc": 50,
       "sale": 13.95,
       "reg": 27.9,
       "inStock": false,
-      "link": "https://www.motonet.fi/tuote/bahco-2800-150-lukkorengaspihdit-sisa-suora?product=76-3376",
-      "img": "https://cdn.broman.group/api/image/v2/image/motonet/productcode/76-3376/300/300/80/FFFFFF00.webp",
+      "link": "https://www.motonet.fi/tuote/bahco-2890-140-lukkorengaspihdit-sisa-taitettu?product=76-3379",
+      "img": "https://cdn.broman.group/api/image/v2/image/motonet/productcode/76-3379/300/300/80/FFFFFF00.webp",
       "first_seen": "2026-12-23T06:01:24.736738+00:00"
     },
     {
@@ -28875,26 +28947,14 @@
     {
       "shop": "Motonet",
       "category": "Auto & moto",
-      "name": "Bahco 2890-140 lukkorengaspihdit sisä taitettu",
+      "name": "Bahco 2800-150 lukkorengaspihdit sisä suora",
       "disc": 50,
       "sale": 13.95,
       "reg": 27.9,
       "inStock": false,
-      "link": "https://www.motonet.fi/tuote/bahco-2890-140-lukkorengaspihdit-sisa-taitettu?product=76-3379",
-      "img": "https://cdn.broman.group/api/image/v2/image/motonet/productcode/76-3379/300/300/80/FFFFFF00.webp",
+      "link": "https://www.motonet.fi/tuote/bahco-2800-150-lukkorengaspihdit-sisa-suora?product=76-3376",
+      "img": "https://cdn.broman.group/api/image/v2/image/motonet/productcode/76-3376/300/300/80/FFFFFF00.webp",
       "first_seen": "2026-12-23T06:01:24.736738+00:00"
-    },
-    {
-      "shop": "Motonet",
-      "category": "Muut",
-      "name": "Vulco-Flex-II haitarivesiletku ø50",
-      "disc": 50,
-      "sale": 13.95,
-      "reg": 27.9,
-      "inStock": false,
-      "link": "https://www.motonet.fi/tuote/vulco-flex-ii-haitarivesiletku-o50?product=40-12962",
-      "img": "https://cdn.broman.group/api/image/v2/image/motonet/productcode/40-12962/300/300/80/FFFFFF00.webp",
-      "first_seen": "2026-12-24T06:01:20.214307+00:00"
     },
     {
       "shop": "Säästökuoppa",
@@ -29258,6 +29318,18 @@
     },
     {
       "shop": "Motonet",
+      "category": "Työkalut & rakentaminen",
+      "name": "Fiskars PRO PowerArc yleisleikkurit",
+      "disc": 50,
+      "sale": 14.95,
+      "reg": 29.9,
+      "inStock": false,
+      "link": "https://www.motonet.fi/tuote/fiskars-pro-powerarc-yleisleikkurit?product=70-03119",
+      "img": "https://cdn.broman.group/api/image/v2/image/motonet/productcode/70-03119/300/300/80/FFFFFF00.webp",
+      "first_seen": "2026-12-24T16:01:17.445518+00:00"
+    },
+    {
+      "shop": "Motonet",
       "category": "Muut",
       "name": "Arctic Marine katkaisinpaneeli 4 katkaisinta 12 V automaattisulakkeilla",
       "disc": 50,
@@ -29271,14 +29343,38 @@
     {
       "shop": "Motonet",
       "category": "Muut",
-      "name": "Led Energie Slim LED-valonheitin 30W H-jalustalla",
+      "name": "Cellularline Facecam 360° jalusta",
       "disc": 50,
       "sale": 14.95,
       "reg": 29.9,
       "inStock": false,
-      "link": "https://www.motonet.fi/tuote/led-energie-slim-led-valonheitin-30w-h-jalustalla?product=90-02402",
-      "img": "https://cdn.broman.group/api/image/v2/image/motonet/productcode/90-02402/300/300/80/FFFFFF00.webp",
+      "link": "https://www.motonet.fi/tuote/cellularline-facecam-360-jalusta?product=95-02950",
+      "img": "https://cdn.broman.group/api/image/v2/image/motonet/productcode/95-02950/300/300/80/FFFFFF00.webp",
+      "first_seen": "2026-12-24T16:01:17.445518+00:00"
+    },
+    {
+      "shop": "Motonet",
+      "category": "Muut",
+      "name": "Weber brikettikorit 2 kpl",
+      "disc": 50,
+      "sale": 14.95,
+      "reg": 29.9,
+      "inStock": false,
+      "link": "https://www.motonet.fi/tuote/weber-brikettikorit-2-kpl?product=42-0341",
+      "img": "https://cdn.broman.group/api/image/v2/image/motonet/productcode/42-0341/300/300/80/FFFFFF00.webp",
       "first_seen": "2026-12-24T06:01:20.214307+00:00"
+    },
+    {
+      "shop": "Motonet",
+      "category": "Auto & moto",
+      "name": "Bahco 2800-180 lukkorengaspihdit sisä suora",
+      "disc": 50,
+      "sale": 14.95,
+      "reg": 29.9,
+      "inStock": false,
+      "link": "https://www.motonet.fi/tuote/bahco-2800-180-lukkorengaspihdit-sisa-suora?product=76-3377",
+      "img": "https://cdn.broman.group/api/image/v2/image/motonet/productcode/76-3377/300/300/80/FFFFFF00.webp",
+      "first_seen": "2026-12-23T06:01:24.736738+00:00"
     },
     {
       "shop": "Motonet",
@@ -29294,15 +29390,15 @@
     },
     {
       "shop": "Motonet",
-      "category": "Auto & moto",
-      "name": "Bahco 2800-180 lukkorengaspihdit sisä suora",
+      "category": "Piha & puutarha",
+      "name": "Lodge L8GP3 grillipannu valurauta 26 cm",
       "disc": 50,
       "sale": 14.95,
       "reg": 29.9,
       "inStock": false,
-      "link": "https://www.motonet.fi/tuote/bahco-2800-180-lukkorengaspihdit-sisa-suora?product=76-3377",
-      "img": "https://cdn.broman.group/api/image/v2/image/motonet/productcode/76-3377/300/300/80/FFFFFF00.webp",
-      "first_seen": "2026-12-23T06:01:24.736738+00:00"
+      "link": "https://www.motonet.fi/tuote/lodge-l8gp3-grillipannu-valurauta-26-cm?product=85-00314",
+      "img": "https://cdn.broman.group/api/image/v2/image/motonet/productcode/85-00314/300/300/80/FFFFFF00.webp",
+      "first_seen": "2026-12-24T16:01:17.445518+00:00"
     },
     {
       "shop": "Motonet",
@@ -29331,25 +29427,13 @@
     {
       "shop": "Motonet",
       "category": "Muut",
-      "name": "Wago geelirasia liittimille IPX8, 4 kpl",
+      "name": "Led Energie Slim LED-valonheitin 30W H-jalustalla",
       "disc": 50,
       "sale": 14.95,
       "reg": 29.9,
       "inStock": false,
-      "link": "https://www.motonet.fi/tuote/wago-geelirasia-liittimille-ipx8-4-kpl?product=90-01833",
-      "img": "https://cdn.broman.group/api/image/v2/image/motonet/productcode/90-01833/300/300/80/FFFFFF00.webp",
-      "first_seen": "2026-12-24T06:01:20.214307+00:00"
-    },
-    {
-      "shop": "Motonet",
-      "category": "Muut",
-      "name": "Weber brikettikorit 2 kpl",
-      "disc": 50,
-      "sale": 14.95,
-      "reg": 29.9,
-      "inStock": false,
-      "link": "https://www.motonet.fi/tuote/weber-brikettikorit-2-kpl?product=42-0341",
-      "img": "https://cdn.broman.group/api/image/v2/image/motonet/productcode/42-0341/300/300/80/FFFFFF00.webp",
+      "link": "https://www.motonet.fi/tuote/led-energie-slim-led-valonheitin-30w-h-jalustalla?product=90-02402",
+      "img": "https://cdn.broman.group/api/image/v2/image/motonet/productcode/90-02402/300/300/80/FFFFFF00.webp",
       "first_seen": "2026-12-24T06:01:20.214307+00:00"
     },
     {
@@ -30123,18 +30207,6 @@
     {
       "shop": "Motonet",
       "category": "Muut",
-      "name": "TRW-Lucas ohjaustanko Touring Classic low Ø22mm",
-      "disc": 50,
-      "sale": 17.45,
-      "reg": 34.9,
-      "inStock": false,
-      "link": "https://www.motonet.fi/tuote/trw-lucas-ohjaustanko-touring-classic-low-o22mm?product=38-1376",
-      "img": "https://cdn.broman.group/api/image/v2/image/motonet/productcode/38-1376/300/300/80/FFFFFF00.webp",
-      "first_seen": "2026-12-24T06:01:20.214307+00:00"
-    },
-    {
-      "shop": "Motonet",
-      "category": "Muut",
       "name": "TRW-Lucas ohjaustanko Dragbar kromi Ø22mm",
       "disc": 50,
       "sale": 17.45,
@@ -30142,6 +30214,18 @@
       "inStock": false,
       "link": "https://www.motonet.fi/tuote/trw-lucas-ohjaustanko-dragbar-kromi-o22mm?product=38-1358",
       "img": "https://cdn.broman.group/api/image/v2/image/motonet/productcode/38-1358/300/300/80/FFFFFF00.webp",
+      "first_seen": "2026-12-24T06:01:20.214307+00:00"
+    },
+    {
+      "shop": "Motonet",
+      "category": "Muut",
+      "name": "TRW-Lucas ohjaustanko Touring Classic low Ø22mm",
+      "disc": 50,
+      "sale": 17.45,
+      "reg": 34.9,
+      "inStock": false,
+      "link": "https://www.motonet.fi/tuote/trw-lucas-ohjaustanko-touring-classic-low-o22mm?product=38-1376",
+      "img": "https://cdn.broman.group/api/image/v2/image/motonet/productcode/38-1376/300/300/80/FFFFFF00.webp",
       "first_seen": "2026-12-24T06:01:20.214307+00:00"
     },
     {
@@ -30707,6 +30791,18 @@
       "link": "https://www.karkkainen.com/verkkokauppa/redcliffs-iglo-180x210x120cm-teltta",
       "img": "https://img.karkkainen.com/images/e_trim:4/c_pad%2Cf_auto%2Ch_234%2Cq_auto%2Cw_234/v1/tuotekuvat/8720573923101_1/redcliffs-iglo-180x210x120cm-teltta.jpg",
       "first_seen": "2026-12-18T16:01:32.702893+00:00"
+    },
+    {
+      "shop": "Motonet",
+      "category": "Elektroniikka",
+      "name": "Hama HDMI-kaapeli, HDMI uros - HDMI uros, \"Metal\", 8K, Ethernet, 2,0 m",
+      "disc": 50,
+      "sale": 19.95,
+      "reg": 39.9,
+      "inStock": false,
+      "link": "https://www.motonet.fi/tuote/hama-hdmi-kaapeli-hdmi-uros-hdmi-uros-metal-8k-ethernet-20-m?product=95-02823",
+      "img": "https://cdn.broman.group/api/image/v2/image/motonet/productcode/95-02823/300/300/80/FFFFFF00.webp",
+      "first_seen": "2026-12-24T16:01:17.445518+00:00"
     },
     {
       "shop": "Motonet",
@@ -31453,18 +31549,6 @@
       "first_seen": "2026-12-23T06:01:24.736738+00:00"
     },
     {
-      "shop": "Motonet",
-      "category": "Työkalut & rakentaminen",
-      "name": "Mastercraft penkkihiomakone 150 mm 240 W",
-      "disc": 50,
-      "sale": 24.95,
-      "reg": 49.9,
-      "inStock": false,
-      "link": "https://www.motonet.fi/tuote/mastercraft-penkkihiomakone-150-mm-240-w?product=70-13487",
-      "img": "https://cdn.broman.group/api/image/v2/image/motonet/productcode/70-13487/300/300/80/FFFFFF00.webp",
-      "first_seen": "2026-12-24T06:01:20.214307+00:00"
-    },
-    {
       "shop": "Säästökuoppa",
       "category": "Vaatteet & kengät",
       "name": "Joulupukki koriste jouluneuleessa 80cm Iso",
@@ -31726,18 +31810,6 @@
       "inStock": false,
       "link": "https://www.motonet.fi/tuote/trw-lucas-ohjaustanko-custom-cruiser-o254mm?product=38-1361",
       "img": "https://cdn.broman.group/api/image/v2/image/motonet/productcode/38-1361/300/300/80/FFFFFF00.webp",
-      "first_seen": "2026-12-24T06:01:20.214307+00:00"
-    },
-    {
-      "shop": "Motonet",
-      "category": "Muut",
-      "name": "Daiwa Sweepfire avokelasetti Daiwa J-Braid kuitusiimalla",
-      "disc": 50,
-      "sale": 27.45,
-      "reg": 54.9,
-      "inStock": false,
-      "link": "https://www.motonet.fi/tuote/daiwa-sweepfire-avokelasetti-daiwa-j-braid-kuitusiimalla?product=55-10926",
-      "img": "https://cdn.broman.group/api/image/v2/image/motonet/productcode/55-10926/300/300/80/FFFFFF00.webp",
       "first_seen": "2026-12-24T06:01:20.214307+00:00"
     },
     {
@@ -32050,42 +32122,6 @@
       "inStock": false,
       "link": "https://www.motonet.fi/tuote/trw-lucas-ohjaustanko-apehanger-musta-o254mm?product=38-1999",
       "img": "https://cdn.broman.group/api/image/v2/image/motonet/productcode/38-1999/300/300/80/FFFFFF00.webp",
-      "first_seen": "2026-12-24T06:01:20.214307+00:00"
-    },
-    {
-      "shop": "Motonet",
-      "category": "Muut",
-      "name": "RoadSport Pro-Fit 6417 roiskeläpät malli 7",
-      "disc": 50,
-      "sale": 29.95,
-      "reg": 59.9,
-      "inStock": false,
-      "link": "https://www.motonet.fi/tuote/roadsport-pro-fit-6417-roiskelapat-malli-7?product=40-6417",
-      "img": "https://cdn.broman.group/api/image/v2/image/motonet/productcode/40-6417/300/300/80/FFFFFF00.webp",
-      "first_seen": "2026-12-24T06:01:20.214307+00:00"
-    },
-    {
-      "shop": "Motonet",
-      "category": "Muut",
-      "name": "RoadSport Pro-Fit 6418 roiskeläpät malli 8",
-      "disc": 50,
-      "sale": 29.95,
-      "reg": 59.9,
-      "inStock": false,
-      "link": "https://www.motonet.fi/tuote/roadsport-pro-fit-6418-roiskelapat-malli-8?product=40-6418",
-      "img": "https://cdn.broman.group/api/image/v2/image/motonet/productcode/40-6418/300/300/80/FFFFFF00.webp",
-      "first_seen": "2026-12-24T06:01:20.214307+00:00"
-    },
-    {
-      "shop": "Motonet",
-      "category": "Muut",
-      "name": "RoadSport Pro-Fit 6416 roiskeläpät malli 6",
-      "disc": 50,
-      "sale": 29.95,
-      "reg": 59.9,
-      "inStock": false,
-      "link": "https://www.motonet.fi/tuote/roadsport-pro-fit-6416-roiskelapat-malli-6?product=40-6416",
-      "img": "https://cdn.broman.group/api/image/v2/image/motonet/productcode/40-6416/300/300/80/FFFFFF00.webp",
       "first_seen": "2026-12-24T06:01:20.214307+00:00"
     },
     {
@@ -32449,18 +32485,6 @@
       "first_seen": "2026-12-24T06:01:20.214307+00:00"
     },
     {
-      "shop": "Motonet",
-      "category": "Koti & sisustus",
-      "name": "100% Armega Black kelkkalasit hopea peililinssi",
-      "disc": 50,
-      "sale": 34.95,
-      "reg": 69.9,
-      "inStock": false,
-      "link": "https://www.motonet.fi/tuote/100percent-armega-black-kelkkalasit-hopea-peililinssi?product=40-20059",
-      "img": "https://cdn.broman.group/api/image/v2/image/motonet/productcode/40-20059/300/300/80/FFFFFF00.webp",
-      "first_seen": "2026-12-24T06:01:20.214307+00:00"
-    },
-    {
       "shop": "Säästökuoppa",
       "category": "Muut",
       "name": "Led-valosarja 3000led lämminvalkoinen Cluster lights",
@@ -32625,7 +32649,7 @@
       "reg": 79.0,
       "inStock": true,
       "link": "https://www.karkkainen.com/verkkokauppa/panache-activate-naisten-kaarelliset-urheiluliivit",
-      "img": "https://img.karkkainen.com/images/e_trim:4/c_pad%2Cf_auto%2Ch_234%2Cq_auto%2Cw_234/v1/tuotekuvat/5054383867663/panache-activate-bra-9441b-blk-cha-95-i.jpg",
+      "img": "https://img.karkkainen.com/images/e_trim:4/c_pad%2Cf_auto%2Ch_234%2Cq_auto%2Cw_234/v1/tuotekuvat/5054383867663/panache-activate-bra-9441b-blk-cha-100-i.jpg",
       "first_seen": "2026-12-23T06:01:24.736738+00:00"
     },
     {
@@ -32685,7 +32709,7 @@
       "reg": 79.9,
       "inStock": true,
       "link": "https://www.karkkainen.com/verkkokauppa/halti-saime-miesten-tuulitakki",
-      "img": "https://img.karkkainen.com/images/e_trim:4/c_pad%2Cf_auto%2Ch_234%2Cq_auto%2Cw_234/v1/tuotekuvat/6438519775111/halti-saime-wind-jkt-m-065-0543-mmg-xl.jpg",
+      "img": "https://img.karkkainen.com/images/e_trim:4/c_pad%2Cf_auto%2Ch_234%2Cq_auto%2Cw_234/v1/tuotekuvat/6438519775111/halti-saime-wind-jkt-m-065-0543-mmg-m.jpg",
       "first_seen": "2026-12-18T16:01:32.702893+00:00"
     },
     {
@@ -32930,6 +32954,18 @@
     },
     {
       "shop": "Motonet",
+      "category": "Muut",
+      "name": "SodaStream Art hiilihapotuslaite musta",
+      "disc": 50,
+      "sale": 44.95,
+      "reg": 89.9,
+      "inStock": false,
+      "link": "https://www.motonet.fi/tuote/sodastream-art-hiilihapotuslaite-musta?product=95-02545",
+      "img": "https://cdn.broman.group/api/image/v2/image/motonet/productcode/95-02545/300/300/80/FFFFFF00.webp",
+      "first_seen": "2026-12-24T16:01:17.445518+00:00"
+    },
+    {
+      "shop": "Motonet",
       "category": "Elektroniikka",
       "name": "Knipex® 13 66 180 T StriX® VDE kuorintapihdit kaapelileikkurilla putoamissuojattu 180 mm",
       "disc": 50,
@@ -33155,6 +33191,18 @@
       "link": "https://www.karkkainen.com/verkkokauppa/salon-sailor-hat-waterproof-hattu",
       "img": "https://img.karkkainen.com/images/e_trim:4/c_pad%2Cf_auto%2Ch_234%2Cq_auto%2Cw_234/v1/tuotekuvat/6419647033465_1/salon-sailor-hat-waterproof-vihrea-62.jpg",
       "first_seen": "2026-12-21T06:01:19.413079+00:00"
+    },
+    {
+      "shop": "Motonet",
+      "category": "Piha & puutarha",
+      "name": "George Foreman Indoor/Outdoor sähkögrilli",
+      "disc": 50,
+      "sale": 49.95,
+      "reg": 99.9,
+      "inStock": false,
+      "link": "https://www.motonet.fi/tuote/george-foreman-indooroutdoor-sahkogrilli?product=85-01003",
+      "img": "https://cdn.broman.group/api/image/v2/image/motonet/productcode/85-01003/300/300/80/FFFFFF00.webp",
+      "first_seen": "2026-12-24T16:01:17.445518+00:00"
     },
     {
       "shop": "Motonet",
@@ -33719,18 +33767,6 @@
       "link": "https://www.karkkainen.com/verkkokauppa/scott-prospect-snow-cross-retro-blue-red-enh-blue-chrome-ajolasit",
       "img": "https://img.karkkainen.com/images/e_trim:4/c_pad%2Cf_auto%2Ch_234%2Cq_auto%2Cw_234/v1/tuotekuvat/7615523017065/scott-prospect-snow-cross-retro-blue.jpg",
       "first_seen": "2026-12-23T06:01:24.736738+00:00"
-    },
-    {
-      "shop": "Motonet",
-      "category": "Vaatteet & kengät",
-      "name": "Airam Cool 40 Eco kylmälaukku 12 V / 230 V 40 l",
-      "disc": 50,
-      "sale": 69.5,
-      "reg": 139.0,
-      "inStock": false,
-      "link": "https://www.motonet.fi/tuote/airam-cool-40-eco-kylmalaukku-12-v-230-v-40-l?product=48-2164",
-      "img": "https://cdn.broman.group/api/image/v2/image/motonet/productcode/48-2164/300/300/80/FFFFFF00.webp",
-      "first_seen": "2026-12-24T06:01:20.214307+00:00"
     },
     {
       "shop": "EMC24",
@@ -34571,6 +34607,18 @@
       "link": "https://www.motonet.fi/tuote/bahco-34-hylsysarja-20-osaa?product=70-22530",
       "img": "https://cdn.broman.group/api/image/v2/image/motonet/productcode/70-22530/300/300/80/FFFFFF00.webp",
       "first_seen": "2026-12-23T06:01:24.736738+00:00"
+    },
+    {
+      "shop": "Motonet",
+      "category": "Muut",
+      "name": "HALO XLR1500 etäisyysmittari",
+      "disc": 50,
+      "sale": 124.5,
+      "reg": 249.0,
+      "inStock": false,
+      "link": "https://www.motonet.fi/tuote/halo-xlr1500-etaisyysmittari?product=55-10325",
+      "img": "https://cdn.broman.group/api/image/v2/image/motonet/productcode/55-10325/300/300/80/FFFFFF00.webp",
+      "first_seen": "2026-12-24T16:01:17.445518+00:00"
     },
     {
       "shop": "Kärkkäinen",
